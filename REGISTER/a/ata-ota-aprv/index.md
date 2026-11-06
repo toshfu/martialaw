@@ -20,6 +20,9 @@ Fundstelle
 Geändert durch
 :   Art. 8z6 G v. 12.12.2023 I Nr. 359
 
+Änderung durch
+:   Art. 3 G v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+
 [^F813654_01_BJNR229510020]:     Diese Verordnung dient der Umsetzung der Richtlinie 2005/36/EG des
     Europäischen Parlaments und des Rates vom 7. September 2005 über die
     Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S.
@@ -652,7 +655,8 @@ Mittel aus den Zahlenwerten der drei Jahresnoten für den theoretischen
 und praktischen Unterricht zu berechnen. Die Berechnung erfolgt auf
 zwei Stellen nach dem Komma ohne Rundung. Dem berechneten Zahlenwert
 ist die entsprechende Note nach § 27 zuzuordnen. Die zugeordnete Note
-ist die Vornote für den schriftlichen Teil der staatlichen Prüfung.
+ist sowohl die Vornote für den schriftlichen Teil als auch für den
+mündlichen Teil der staatlichen Prüfung.
 
 (3) Zur Festsetzung der Vornote für den praktischen Teil der
 staatlichen Prüfung ist das arithmetische Mittel aus den Zahlenwerten
@@ -1822,7 +1826,7 @@ Prüfungsausschusses erforderlich.
 
 
 2.  im Fall einer Person, die das Führen der Berufsbezeichnung der
-    Anästhesietechnischen Assistentin oder des Anästhesietechnischen
+    Operationstechnischen Assistentin oder des Operationstechnischen
     Assistenten beantragt hat, aus mindestens zwei und höchstens vier
     operativen Situationen.
 
