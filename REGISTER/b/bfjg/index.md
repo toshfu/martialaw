@@ -16,13 +16,10 @@ Fundstelle
 :   BGBl I: 2006, 3171
 
 Zuletzt geändert durch
-:   Art. 3 G v. 30.9.2025 I Nr. 233
+:   Art. 15 Abs. 1 G v. 3.7.2026 I Nr. 199
 
 Änderung durch
-:   Art. 15 Abs. 1 G v. 3.7.2026 I Nr. 199 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
-
-Änderung durch
-:   Art. 1 G v. 22.10.2026 I Nr. 320 mWv 28.10.2026 noch nicht berücksichtigt
+:   Art. 1 G v. 22.10.2026 I Nr. 320 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 
 
@@ -69,11 +66,7 @@ Verbraucherschutz bei der
         nationalen Kontaktstellen des Europäischen Justiziellen Netzes,
 
 
-    d)  als Vermögensabschöpfungsstelle; § 9 Absatz 6 des
-        Bundeskriminalamtgesetzes gilt entsprechend,
-
-
-    e)  in Fragen der Vereinfachung des internationalen Rechtsverkehrs,
+    d)  in Fragen der Vereinfachung des internationalen Rechtsverkehrs,
 
 
 
