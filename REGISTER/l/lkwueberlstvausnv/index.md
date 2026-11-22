@@ -17,7 +17,7 @@ Fundstelle
 :   eBAnz: 2011, AT144 V2
 
 Zuletzt geändert durch
-:   Art. 1 V v. 27.1.2025 I Nr. 25
+:   Art. 1 V v. 18.11.2026 I Nr. 345
 
 [^f614410_01_BJNR614410011]:     Diese Verordnung macht Gebrauch von der Richtlinie 96/53/EG vom 25.
     Juli 1996 zur Festlegung der höchstzulässigen Abmessungen für
@@ -55,9 +55,8 @@ Ordnung und der Straßenverkehrs-Zulassungs-Ordnung teilnehmen dürfen.
 ist ausschließlich auf den in der Anlage festgelegten Strecken nach
 Maßgabe der folgenden Vorschriften zulässig.
 
-(2) Abweichend von Absatz 1 dürfen in § 3 Satz 1 Nummer 1 bezeichnete
-Sattelkraftfahrzeuge das gesamte Streckennetz aller Länder –
-ausgenommen das Streckennetz des Landes Berlin – nutzen.
+(2) Abweichend von Absatz 1 dürfen Sattelkraftfahrzeuge nach § 3
+Satz 1 Nummer 1 das gesamte Streckennetz aller Länder nutzen.
 
 
 ## § 3 Fahrzeuge
@@ -94,11 +93,19 @@ abschließender Leerfahrt.
 ## § 4 Abmessungen
 
 (1) Fahrzeuge und Fahrzeugkombinationen mit Überlänge nach § 3 Satz 1
-Nummer 1, 2 und 4 dürfen abweichend von § 32 Absatz 4 Nummer 2 der
+Nummer 1, 2 und 4 dürfen abweichend von § 32 Absatz 4 Nummer 2 der
 Straßenverkehrs-Zulassungs-Ordnung die höchstzulässige Gesamtlänge bis
 zu einer Gesamtlänge von 17,88 m und die höchstzulässige Teillänge des
 Sattelanhängers bis zu einer Teillänge Achse Zugsattelzapfen bis zur
-hinteren Begrenzung von 13,38 m überschreiten.
+hinteren Begrenzung von 13,38 m überschreiten. Abweichend von Satz 1
+dürfen Fahrzeuge oder Fahrzeugkombinationen mit Überlänge nach § 3
+Satz 1 Nummer 1 mit zweiachsiger Zugmaschine die festgelegten
+höchstzulässigen Längen bis zu einer Gesamtlänge von 18,41 m
+überschreiten, sofern die Überschreitung ausschließlich wegen des
+verlängerten Führerhauses gemäß Anhang XIII der
+Durchführungsverordnung (EU) 2021/535 erfolgt. Die Ausstattung der
+Fahrzeuge mit solchen Führerhäusern darf nicht zu einem größeren
+Ladevermögen dieser Fahrzeuge führen.
 
 (2) Fahrzeugkombinationen mit Überlänge nach § 3 Satz 1 Nummer 2 bis 4
 dürfen abweichend von § 32 Absatz 4 Nummer 3 der Straßenverkehrs-
@@ -392,7 +399,7 @@ eine kurze Vorgangsbeschreibung beizubringen.
 
 ## § 13 Übergangs- und Anwendungsbestimmungen
 
-(1) Mit Ablauf des 31. Dezember 2026 sind nicht mehr anzuwenden:
+(1) Mit Ablauf des 31. Dezember 2033 sind nicht mehr anzuwenden:
 
 1.  § 2 Absatz 2,
 
@@ -416,7 +423,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 ## Anlage (zu § 2 Absatz 1)
 
-(Fundstelle: BGBl. 2025 I Nr. 25, S. 1 – 98)
+(Fundstelle: BGBl. 2026 I Nr. 345, S. 3 – 105)
 
 
 *    *   Autobahn
@@ -427,23 +434,23 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   A 1
 
-    *[^F832460_1_BJNR614410011BJNE001511123]
+    *[^F837982_1_BJNR614410011BJNE001512123]
    von Autobahnanfang Heiligenhafen-Ost bis AS
-[^F832460_2_BJNR614410011BJNE001511123]
+[^F837982_2_BJNR614410011BJNE001512123]
         Blankenheim und von AS Kelberg bis AK
         Saarbrücken
 
 
 *    *   A 2
 
-    *[^F832460_3_BJNR614410011BJNE001511123]
+    *[^F837982_3_BJNR614410011BJNE001512123]
    von AK Oberhausen bis AD
         Werder (A 10)
 
 
 *    *   A 3
 
-    *[^F832460_4_BJNR614410011BJNE001511123]
+    *[^F837982_4_BJNR614410011BJNE001512123]
    von BG
         Niederlande/Deutschland bis BG Deutschland/Österreich
 
@@ -451,7 +458,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   A 4
 
     *   von BG Niederlande/Deutschland bis AS Krombach, von AD Kirchheim (A 7)
-        bis AS Görlitz
+        bis BG Deutschland/Polen
 
 
 *    *   A 5
@@ -484,8 +491,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   A 10
 
     *   von AD Kreuz Oranienburg (B 96) über AD Havelland, AD Werder, AD
-        Potsdam und AD Nuthetal über Schönefelder Kreuz (A 13), AD Spreeau (A
-        12) und AD Barnim (A 11) bis AD Kreuz Oranienburg (B 96)
+        Potsdam und AD Nuthetal über Schönefelder Kreuz (A 13), und AD Spreeau
+        (A 12) und AD Barnim (A 11) bis AD Kreuz Oranienburg (B 96)
 
 
 *    *   A 11
@@ -505,9 +512,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   A 14
 
-    *[^F832460_5_BJNR614410011BJNE001511123]
-   von B 105 (Hornstorf) bis LG
-        Mecklenburg-Vorpommern/Brandenburg und von AK Magdeburg bis AD Nossen
+    *   von B 105 (Hornstorf) bis AS Karstädt und von AK Magdeburg bis AD
+        Nossen
 
 
 *    *   A 15
@@ -532,13 +538,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   A 21
 
-    *   von AD Bargteheide bis AS Nettelsee
+    *   von AD Bargteheide bis AS Preetz
 
 
 *    *   A 23
 
     *   von AD Hamburg-Nordwest bis AS Heide-West inkl. notwendigem Kreuzen
-        der B 4 (Stadtstraße Holsteiner Chaussee) bei Fahrten von A 23 zu A 7,
+        der B 4 (Stadtstraße Holsteiner Chaussee) bei Fahrten von A 23 zu A 7,
         Fahrtrichtung Norden
 
 
@@ -651,7 +657,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   A 49
 
-    *   von AK Kassel-Mitte (A 7) bis AS Gudensberg
+    *   von AK Kassel-Mitte (A 7) bis Ohmtal-Dreieck (A 5)
 
 
 *    *   A 52
@@ -723,7 +729,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   A 71
 
-    *   von AS Artern/Thüringen bis AD Werntal (A 70)
+    *   von AD Südharz (A 38) bis AD Werntal (A 70)
 
 
 *    *   A 72
@@ -733,8 +739,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   A 73
 
-    *   von AD Suhl (A 71) bis AS Nürnberg/Fürth und von AS Nürnberg-Hafen-Ost
-        bis AD Nürnberg-Feucht
+    *   von AD Suhl (A 71) bis AS Nürnberg/Fürth und
+        von AS Nürnberg-Hafen-Ost bis AD Nürnberg-Feucht
 
 
 *    *   A 81
@@ -846,8 +852,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   A 448
 
-    *   von AD Bochum-West bis AS Bochum Wiemelhausen/Anschluss L 705 (bei km
-        4,6 nahe AK Bochum-Süd) und von AS Altenbochum bis AK Dortmund/Witten
+    *   von AD Bochum-West bis AK Dortmund/Witten
 
 
 *    *   A 480
@@ -984,6 +989,12 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
     *   von Dreieck Darmstadt/Griesheim (A 67) bis Anschluss B 26
 
 
+*    *   A 864
+
+    *   Dreieck Bad Dürrheim mit BAB 81 bis zum Anschluss an die B 27 bei
+        Donaueschingen
+
+
 *    *   A 952
 
     *   von AD Starnberg bis AS Percha
@@ -1001,8 +1012,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 
-
-*    *[^F832460_6_BJNR614410011BJNE001511123]
+*    *[^F837982_5_BJNR614410011BJNE001512123]
    Bundesstraße
 
     *   Streckenabschnitt
@@ -1032,7 +1042,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Ludwigslust)
 
 
-*    *   B5 (Bergedorfer Straße)
+*    *   B 5 (Bergedorfer Straße)
 
     *   von AS Hamburg-Billstedt-Markt bis AS Hamburg-Billstedt
 
@@ -1044,11 +1054,11 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 8
 
-    *[^F832460_7_BJNR614410011BJNE001511123]
+    *[^F837982_6_BJNR614410011BJNE001512123]
    von LG Nordrhein-Westfalen/Rheinland-Pfalz bis B 256, von Einmündung
-        Hubertusstraße, 57614 Wahlrod bis B 413 (57629 Höchstenbach) von AS
+        Hubertusstraße, 57614 Wahlrod bis B 413 (57629 Höchstenbach), von AS
         Maintal-Bischofsheim (A 66) bis Anschluss A 661 (Ratswegkreisel-
-        Ratsweg Richtung Bad Homburg), 60314 Frankfurt am Main, von A 3 (AS
+        Ratsweg Richtung Bad Homburg), 60314 Frankfurt am Main, von A 3 (AS
         Aschaffenburg-West) bis Stadtgrenze Aschaffenburg (Ausfahrt
         Strietwald) und von Langenzenn (St 2252) bis Fürth (FÜs
         2/Ortsgrenze Fürth)
@@ -1078,11 +1088,6 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Waltenhofen)
 
 
-*    *   B 13 (A 995)
-
-    *   von AS München-Giesing bis AS Sauerlach
-
-
 *    *   B 14
 
     *   von B 10/Neckartalstraße in Richtung Kappelbergtunnel bis AS
@@ -1096,7 +1101,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 16
 
-    *   von A9 (AS Manching) bis Kreuz B 2/B 16 (Anschluss an B 2 aus bzw.
+    *   von A 9 (AS Manching) bis Kreuz B 2/B 16 (Anschluss an B 2 aus bzw.
         zurück in Fahrtrichtung Neuburg an der Donau) und weiter bis AS
         Gewerbegebiet Riedlingen (Südspange)
 
@@ -1117,7 +1122,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 19
 
-    *[^F832460_8_BJNR614410011BJNE001511123]
+    *[^F837982_7_BJNR614410011BJNE001512123]
    Nördlich Sonthofen (B 308/OA
         5) bis A 980 (AS Waltenhofen)
 
@@ -1142,15 +1147,14 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 29
 
-    *   von B 10/Neckartalstraße in Richtung Schwäbisch Gmünd bis
+    *   von B 10/Neckartalstraße in Richtung Schwäbisch Gmünd bis
         Wendemöglichkeit Schwäbisch Gmünd vor Einhorn-Tunnel Tunnelportal West
 
 
 *    *   B 30
 
-    *   von LG Baden-Württemberg/Bayern (Wiblingen/Neu-Ulm) bis AD Neu-Ulm
-        (B 28) von LG Bayern/Baden-Württemberg bis Anschluss
-        Biberach/Jordanbad
+    *   von LG Baden-Württemberg/Bayern (Wiblingen/Neu-Ulm) bis AD Neu-Ulm (B
+        28), von LG Bayern/Baden-Württemberg bis Anschluss Biberach/Jordanbad
 
 
 *    *   B 33
@@ -1160,7 +1164,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 35
 
-    *   von B 9 bis LG Rheinland-Pfalz/Baden-Württemberg
+    *   von B 9 bis LG Rheinland-Pfalz Baden-Württemberg
 
 
 *    *   B 39
@@ -1224,14 +1228,15 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   B 49
 
     *   von A 602 (54292 Trier) bis Verteilerkreis, 54292 Trier, von L 327
-        (56410 Montabaur) bis Übergang B 255 (56410 Montabaur) und von A 3 (AS
-        Limburg/Nord) bis A 485 (AS Bergwerkswald)
+        (56410 Montabaur) bis Übergang B 255 (56410 Montabaur) und von A 3 (AS
+        Limburg/Nord) bis A 485 (AS Bergwerkswald)
 
 
 *    *   B 50
 
-    *   von A 60 (AK Wittlich) bis KVP 54518 Platten und von A 61 (AS
-        Rheinböllen) bis L 182 (55483 Lautzenhausen)
+    *   von A 60 (AK Wittlich) bis Abzweig B 327 (54497 Morbach-Hinzerath) und
+        von A 61 (AS Rheinböllen) bis Übergang zur B 327 (55483 Hirschfeld
+        (Hunsrück))
 
 
 *    *   B 54
@@ -1244,7 +1249,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
     *   von AS Niederaula/A 7 bis Anschluss Industriestraße, 36272 Niederaula,
         von AS Friedewald/A 4 bis Anschluss Gottfried-Schenker-Straße, 36289
-        Friedewald von Bahnhofstraße, 57584 Scheuerfeld bis LG
+        Friedewald, von Bahnhofstraße, 57584 Scheuerfeld bis LG
         Hessen/Rheinland-Pfalz
 
 
@@ -1304,7 +1309,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 101
 
-    *[^F832460_9_BJNR614410011BJNE001511123]
+    *[^F837982_8_BJNR614410011BJNE001512123]
    von A 10 (AS Ludwigsfelde-Ost) bis AS Märkische Allee (GVZ
         Großbeeren Nord)
 
@@ -1329,7 +1334,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 104
 
-    *   von A 19 (AS Güstrow) bis B 96 (17098 Neubrandenburg) und von B 96
+    *   von A 19 (AS Güstrow) bis B 96 (17098 Neubrandenburg) und von B 96
         (17098 Neubrandenburg) bis B 197 (17039 Sponholz)
 
 
@@ -1430,7 +1435,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 255
 
-    *   von A3 (AS Montabaur) bis Übergang B 49 (56410 Montabaur)
+    *   von A 3 (AS Montabaur) bis Übergang B 49 (56410 Montabaur)
 
 
 *    *   B 256
@@ -1457,10 +1462,21 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Sinzig)
 
 
+*    *   B 269
+
+    *   von Abzweig B 327 (54497 Morbach) bis Abzweig Bischofsdhroner Straße,
+        54497 Morbach
+
+
 *    *   B 270
 
     *   von Opelkreisel, 67663 Kaiserslautern bis L 367 (67661 Kaiserlautern-
         Siegelbach)
+
+
+*    *   B 271
+
+    *   von A 61 (AS Alzey) bis Karl-Heinz-Kipp-Straße, 55262 Alzey
 
 
 *    *   B 272
@@ -1501,7 +1517,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 321
 
-    *[^F832460_10_BJNR614410011BJNE001511123]
+    *[^F837982_9_BJNR614410011BJNE001512123]
    von A 24 (AS Suckow) bis B 191 (19370 Parchim) und von B 191 (19370
         Parchim) bis LUP
         29 (19230 Hagenow)
@@ -1520,7 +1536,9 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 327
 
-    *   von B 9 (56075 Koblenz) bis B 42 (56076 Koblenz)
+    *   von B 9 (56075 Koblenz) bis B 42 (56076 Koblenz) und von Abzweig Hans-
+        Georg-Mettler-Straße, 54497 Morbach bis Übergang B 50 (55483
+        Hirschfeld (Hunsrück))
 
 
 *    *   B 392
@@ -1530,12 +1548,12 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 404
 
-    *   von A 21, AS Wankendorf, bis Stadtgrenze Kiel
+    *   von A 21, AS Preetz, bis Stadtgrenze Kiel
 
 
 *    *   B 410
 
-    *   von A1 (AS Gerolstein) bis L 29 (Lindenstraße, 54568 Gerolstein)
+    *   von A 1 (AS Gerolstein) bis L 29 (Lindenstraße, 54568 Gerolstein)
 
 
 *    *   B 412
@@ -1612,12 +1630,12 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   Rotackerstraße 12, 76437 Rastatt, Lochfeldstraße, Untere Wiesen
-        (K 3716), B 462 bis AS Rastatt-Nord (49)
+    *   Rotackerstraße 12, 76437 Rastatt, Lochfeldstraße, Untere Wiesen (K
+        3716), B 462 bis AS Rastatt-Nord (49)
 
 
 *    *
-    *   von A 6 Ausfahrt 24 Mannheim Sandhofen, B 44 Richtung
+    *   von A 6 Ausfahrt 24 Mannheim Sandhofen, B 44 Richtung
         Sandhofen/Waldhof/Hafen, Bürstadter Straße, Diffenestraße,
         Ölhafenstraße bis Wendehammer und Otto-Hahn-Straße bis Ecke Werner-
         Heisenberg-Straße, in 68169 Mannheim
@@ -1630,9 +1648,9 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   von A 6 Ausfahrt 24 Mannheim Sandhofen, B 44 Richtung Sandhofen
-        Waldhof/Hafen, Bürstadter Straße bis Priebuser Straße, in 68302
-        Mannheim
+    *   von A 6 Ausfahrt 24 Mannheim Sandhofen, B 44 Richtung
+        Sandhofen/Waldhof/Hafen, Bürstadter Straße bis Priebuser Straße, in
+        68302 Mannheim
 
 
 *    *
@@ -1641,36 +1659,36 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   AK Böblingen-Hulb (Ausfahrt 24), B 464, AS Sindelfingen-West, L1183
+    *   AK Böblingen-Hulb (Ausfahrt 24), B 464, AS Sindelfingen-West, L 1183
         Calwer Straße, Gottlieb-Daimler-Straße, Benzstraße, in 71063
         Sindelfingen
 
 
 *    *
-    *   AK Böblingen-Hulb (Ausfahrt 24), B 464, AS Sindelfingen-West, L 1183
+    *   AK Böblingen-Hulb (Ausfahrt 24), B 464, AS Sindelfingen-West, L 1183
         Calwer Straße, Benzstraße, in 71063 Sindelfingen
 
 
 *    *
-    *   AK Böblingen-Hulb (Ausfahrt 24), B 464, AS Böblingen-West, K 1073
+    *   AK Böblingen-Hulb (Ausfahrt 24), B 464, AS Böblingen-West, K 1073
         Böblinger Straße, Gottlieb-Daimler-Straße, Benzstraße, in 71063
         Sindelfingen
 
 
 *    *
-    *   Benzstraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, K 1073
+    *   Benzstraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, K 1073
         Böblinger Straße, AS Böblingen-West, B 464, AK Böblingen-Hulb
         (Einfahrt 24) A 81
 
 
 *    *
-    *   Benzstraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, L 1183
+    *   Benzstraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, L 1183
         Calwer Straße, AS Sindelfingen-West, B 464, AK Böblingen-Hulb
         (Einfahrt 24)
 
 
 *    *
-    *   Entenseestraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, L 1183
+    *   Entenseestraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, L 1183
         Calwer Straße, AS Sindelfingen-West, B 464, AK Böblingen-Hulb
         (Einfahrt 24)
 
@@ -1681,7 +1699,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   AK Böblingen-Hulb (Ausfahrt 24), B 464, AS Böblingen-Süd,
+    *   AK Böblingen-Hulb (Ausfahrt 24), B 464, AS Böblingen-Süd,
         Schickardstraße, in 71034 Böblingen
 
 
@@ -1720,8 +1738,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   Benzstraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, L 1183
-        Calwer Straße, AS Sindelfingen-West, B 464, AS Böblingen-West, K 1073
+    *   Benzstraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, L 1183
+        Calwer Straße, AS Sindelfingen-West, B 464, AS Böblingen-West, K 1073
         Böblinger Straße, Schickardstraße, in 71034 Böblingen
 
 
@@ -1732,7 +1750,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   Schickardstraße, in 71034 Böblingen K 1077 Herrenberger Straße, AS
+    *   Schickardstraße, in 71034 Böblingen, K 1077 Herrenberger Straße, AS
         Böblingen-Süd, B 464, AS Sindelfingen-West, L 1183 Calwer Straße,
         Benzstraße, in 71063 Sindelfingen
 
@@ -1744,25 +1762,25 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   Dornierstraße, in 71034 Böblingen, K 1073 Böblinger Straße, AS
+    *   Dornierstraße, in 71034 Böblingen, K 1073 Böblinger Straße, AS
         Böblingen-West, B 464, AK Böblingen-Hulb (Einfahrt 24)
 
 
 *    *
     *   Dornierstraße, in 71034 Böblingen, K 1073 Böblinger Straße, AS
-        Böblingen-West, B 464, AS Sindelfingen-West, L 1183 Calwer Straße,
+        Böblingen-West, B 464, AS Sindelfingen-West, L 1183 Calwer Straße,
         Gottlieb-Daimler-Straße, Benzstraße, in 71063 Sindelfingen
 
 
 *    *
     *   Dornierstraße, in 71034 Böblingen, K 1073 Böblinger Straße, AS
-        Böblingen-West, B 464, AS Sindelfingen-West, L 1183 Calwer Straße,
+        Böblingen-West, B 464, AS Sindelfingen-West, L 1183 Calwer Straße,
         Benzstraße, Gottlieb-Daimler-Straße, in 71063 Sindelfingen
 
 
 *    *
-    *   Benzstraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, L 1183
-        Calwer Straße, AS Sindelfingen-West, B 464, AS Böblingen-West, K 1073
+    *   Benzstraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, L 1183
+        Calwer Straße, AS Sindelfingen-West, B 464, AS Böblingen-West, K 1073
         Böblinger Straße, Dornierstraße, Otto-Lilienthal-Straße, in 71034
         Böblingen
 
@@ -1773,7 +1791,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   Benzstraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, L 1183
+    *   Benzstraße, in 71063 Sindelfingen, Gottlieb-Daimler-Straße, L 1183
         Calwer Straße, AS Sindelfingen-West, B 464, AS Böblingen-Süd,
         Schickardstraße, in 71034 Böblingen
 
@@ -1796,7 +1814,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   Werk Rastatt Tor 1, in 76437 Rastatt Wilhelm-Busch-Straße, L 77a, B
+    *   Werk Rastatt Tor 1, in 76437 Rastatt, Wilhelm-Busch-Straße, L 77a, B
         462, AS 49 (Rastatt-Nord)
 
 
@@ -1859,15 +1877,15 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   Im Hardrain, in 76456 Kuppenheim, L 67, K 3713, Kuppenheimer Straße,
+    *   Im Hardrain, in 76456 Kuppenheim, L 67, K 3713, Kuppenheimer Straße,
         Nassenackerstraße, Uchtweide, K 3714, B 462, L 77a, Wilhelm-Busch-
         Straße (L 77), K 3769, bis Werk Rastatt Tor 7, in 76437 Rastatt
 
 
 *    *
-    *   Werk Rastatt Tor 7, in 76437 Rastatt K 3769, Wilhelm-Busch-Straße (L
+    *   Werk Rastatt Tor 7, in 76437 Rastatt, K 3769, Wilhelm-Busch-Straße (L
         77), L 77a, B 462, K 3714, Uchtweide, Nassenackerstraße, Kuppenheimer
-        Straße, K 3713, L 67 Im Hardrain, in 76456 Kuppenheim
+        Straße, K 3713, L 67, Im Hardrain, in 76456 Kuppenheim
 
 
 *    *
@@ -1883,7 +1901,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
     *   Lochfeldstraße 33, 76437 Rastatt, Lochfeldstraße, K 3716, Untere
         Wiesen/K 3716, B 462, AS 49 (Rastatt-Nord) auf A 5. Von
         Autobahndreieck Karlsruhe auf A 8 bis AS 51 (Kreuz Stuttgart), weiter
-        auf A 81 bis AS 24 (Böblingen-Hulb), B 464, Böblinger Straße,
+        auf A 81 bis AS 24 (Böblingen-Hulb), B 464, Böblinger Straße,
         Dornierstraße bis Hanns-Klemm-Straße 27, 71034 Böblingen
 
 
@@ -1897,7 +1915,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *
     *   AS 49 Rastatt-Nord Richtung Rastatt/Ötigheim, B 462, B 3,
-        Durmersheimer Straße (L 608), Daimlerstraße, Thomas-Dachser Straße 1,
+        Durmersheimer Straße (L 608), Daimlerstraße, Thomas-Dachser-Straße 1,
         in 76316 Malsch
 
 
@@ -1908,7 +1926,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *
     *   A 5 Abfahrt Karlsruhe-Süd, B 3, Durmersheimer Straße (L 608),
-        Daimlerstraße, Thomas-Dachser Straße 1, in 76316 Malsch
+        Daimlerstraße, Thomas-Dachser-Straße 1, in 76316 Malsch
 
 
 *    *
@@ -1928,7 +1946,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   A 7 AS 117 Giengen/Herbrechtingen, B 492, B 19, Daimlerstraße 12, in
+    *   A 7 AS 117 Giengen/Herbrechtingen, B 492, B 19, Daimlerstraße 12, in
         89542 Herbrechtingen
 
 
@@ -1943,7 +1961,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   Am Bühlfeld 2 – 8, in 89537 Giengen an der Brenz, B 492/B 19, AS 117
+    *   Am Bühlfeld 2 – 8, in 89537 Giengen an der Brenz, B 492/B 19, AS 117
         Giengen/Herbrechtingen A 7
 
 
@@ -1973,7 +1991,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   Magirusstraße 4 – 10, in 89129 Langenau, L 1079, Oberes Feld (L 1070)
+    *   Magirusstraße 4 – 10, in 89129 Langenau, L 1079, Oberes Feld (L 1070),
         AS Langenau A 7
 
 
@@ -1988,8 +2006,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   A 81, AS 12 Ilsfeld, Auensteiner Straße (L  1100) bis Abzweig
-        Busstadt, Busstadt, Sälzerstraße 6, in 74360 Ilsfeld
+    *   A 81, AS 12 Ilsfeld, Auensteiner Straße (L 1100) bis Abzweig Busstadt,
+        Busstadt, Sälzerstraße 6, in 74360 Ilsfeld
 
 
 *    *
@@ -2038,7 +2056,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   A81, AS 23 (Böblingen/Sindelfingen), Wolfgang-Brumme-Allee, Rudolf-
+    *   A 81, AS 23 (Böblingen/Sindelfingen), Wolfgang-Brumme-Allee, Rudolf-
         Diesel-Straße, Käsbrünnlestraße, Mercedes-Benz Tor 1, 71063
         Sindelfingen
 
@@ -2057,7 +2075,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   A 81, AS 17 (Stuttgart-Zuffenhausen), B 10, Ausfahrt Kornwestheimer
+    *   A 81, AS 17 (Stuttgart-Zuffenhausen), B 10, Ausfahrt Kornwestheimer
         Straße, Kornwestheimer Straße bis Raiffeisenstraße 6, in 70825
         Korntal-Münchingen
 
@@ -2074,7 +2092,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *
     *   Adestraße 48 – 54 Stuttgart, Porschestraße, Stammheimer Straße,
-        Adestraße, B 10, B 27, B 27 a, Kornwestheimer Straße/L 1143, L 1143,
+        Adestraße, B 10, B 27, B 27a, Kornwestheimer Straße/L 1143, L 1143,
         Sigelstraße 53, in 70806 Kornwestheim
 
 
@@ -2195,7 +2213,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   AS 18 Feuerbach (A 81), B 295, L 1143 Flachter Straße, L 1141
+    *   AS 18 Feuerbach (A 81), B 295, L 1143 Flachter Straße, L 1141
         Hemminger Straße, Holderäcker Straße bis Motorstraße 9, in 70499
         Stuttgart
 
@@ -2255,7 +2273,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   L 1152 (ab Kreuzung zu Stuttgarter Straße, Uhingen) auf B 10 (in
+    *   L 1152 (ab Kreuzung zu Stuttgarter Straße, Uhingen) auf B 10 (in
         Richtung Uhingen/Göppingen)
 
 
@@ -2296,8 +2314,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   A 81, AS 27 (Gärtringen), B 14 in Richtung Herrenberg, Daimlerstraße,
-        K 1047 Zeppelinstraße, Mühlstraße, Nagolder Straße, Hindenburgstraße,
+    *   A 81, AS 27 (Gärtringen), B 14 in Richtung Herrenberg, Daimlerstraße,
+        K 1047 Zeppelinstraße, Mühlstraße, Nagolder Straße, Hindenburgstraße,
         Tübinger Straße, B 296 bis AS 28 (Herrenberg) auf A 81
 
 
@@ -2315,7 +2333,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *
     *   Altkrautheim, L 515/Ginsbacher Straße, in 74239 Krautheim, L 1025/L
-        515/Gommersdorfer Straße, L 515/Marienplatz, L 515, L 515/Krautheimer
+        515/Gommersdorfer Straße, L 515/Marienplatz, L 515, L 515/Krautheimer
         Straße, Assamstadter Straße, Windischbucher Straße, L
         514/Friedhofstraße, L 514, Zur Wasserscheide, B 292, A 81 (AS Boxberg,
         Richtung Würzburg)
@@ -2343,7 +2361,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *
     *   A 8 (aus Richtung Augsburg kommend) – bei Ausfahrt 62 Ulm-West auf B
-        10 in Richtung Ulm – Ausfahrt Jungingen/Lehr – weiter auf L 1165 – im
+        10 in Richtung Ulm – Ausfahrt Jungingen/Lehr – weiter auf L 1165 – im
         Kreisverkehr auf Gemeindeverbindungsstraße von AS Ulm-Lehr nach
         Dornstadt (B 10 alt/Stuttgarter Straße) in Richtung Nord – Ausfahrt
         Stelzenäcker – links in Eiselauer Weg – Albrecht-Berblinger-Straße 2,
@@ -2361,7 +2379,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *
     *   A 8 bei Ausfahrt 62 Ulm-West auf B 10 in Richtung Ulm – Ausfahrt
         Jungingen/Lehr – weiter auf L 1165 – im Kreisverkehr auf
-        Gemeindeverbindungsstraße von AS Ulm-Lehr nach Dornstadt (B 10
+        Gemeindeverbindungsstraße von AS Ulm-Lehr nach Dornstadt (B 10
         alt/Stuttgarter Straße) in Richtung Nord – Ausfahrt Stelzenäcker bis
         Mergelgrube, in 89081 Ulm
 
@@ -2374,8 +2392,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   A 8 bei Ausfahrt 63 Ulm-Ost auf L 1079 Richtung Ulm, dann rechts auf
-        K9915, rechts in Albstraße bis Albstraße 92, in 89081 Ulm
+    *   A 8 bei Ausfahrt 63 Ulm-Ost auf L 1079 Richtung Ulm, dann rechts auf K
+        9915, rechts in Albstraße bis Albstraße 92, in 89081 Ulm
 
 
 *    *
@@ -2384,7 +2402,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   von A8 bei Ausfahrt 54 (Esslingen) auf L 1202, Esslinger Straße,
+    *   von A 8 bei Ausfahrt 54 (Esslingen) auf L 1202, Esslinger Straße,
         Plieninger Straße, L 1204/L 1209, L 1204, K 1269, Plieninger Straße
         56, in 73760 Ostfildern
 
@@ -2397,7 +2415,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *
     *   von A 8 bei Ausfahrt 52a – 52b, Nord-Süd-Straße, Maybachstraße, bis
-        Benzstraße 11, in 70771 Leinfelden – Echterdingen
+        Benzstraße 11, in 70771 Leinfelden-Echterdingen
 
 
 *    *
@@ -2432,9 +2450,9 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         nächster Kreisverkehr 1. Ausfahrt Richtung L 1361, links auf L 1361,
         geradeaus L 361, rechts auf L 362, Kreisverkehr Eisberg 2. Ausfahrt
         Richtung Herrenberg, K 1030, Kreisverkehr Emminger Straße,
-        Kreisverkehr K 1047 und K 1081, Gewerbegebiet Herrenberg Zeppelin- und
-        Daimlerstraße, B 14, Weiterfahrt bis Böblingen, Herrenberger Straße
-        bis Auffahrt B 464 in Richtung Sindelfingen, Benzstraße, in 71063
+        Kreisverkehr K 1047 und K 1081, Gewerbegebiet Herrenberg Zeppelin- und
+        Daimlerstraße, B 14, Weiterfahrt bis Böblingen, Herrenberger Straße
+        bis Auffahrt B 464 in Richtung Sindelfingen, Benzstraße, in 71063
         Sindelfingen
 
 
@@ -2484,8 +2502,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   A 5 AS 57a Ettenheim, auf L 103, Kreisverkehr zweite Ausfahrt, weiter
-        auf L 103 bis Kreuzung Wolfsmatten rechts auf Wolfsmatten, links auf
+    *   A 5 AS 57a Ettenheim, auf L 103, Kreisverkehr zweite Ausfahrt, weiter
+        auf L 103 bis Kreuzung Wolfsmatten rechts auf Wolfsmatten, links auf
         Rheinstraße, rechts zur Zufahrt Wolfsmatten 5 in 77955 Ettenheim
 
 
@@ -2496,7 +2514,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   A5 AS 57a Ettenheim, auf L 103 Kreisverkehr erste Ausfahrt in Nikola-
+    *   A 5 AS 57a Ettenheim, auf L 103 Kreisverkehr erste Ausfahrt in Nikola-
         Tesla-Straße, rechts in Rudolf-Hell-Straße in 77955 Ettenheim
 
 
@@ -2517,14 +2535,14 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   A 6 AS Mannheim Brühl/Rheinau, auf B 36 bis Ausfahrt Hafen/Rheinau-
+    *   A 6 AS Mannheim Brühl/Rheinau, auf B 36 bis Ausfahrt Hafen/Rheinau-
         Süd, auf Schwetzinger Landstraße, rechts in Rheinaustraße, bis
         Kreuzung Düsseldorfer Straße, links in Düsseldorfer Straße bis Nummer
-        1-7 in 68219 Mannheim-Rheinau
+        1 – 7 in 68219 Mannheim-Rheinau
 
 
 *    *
-    *   Düsseldorfer Straße 1-7 in 68219 Mannheim-Rheinau bis Kreuzung
+    *   Düsseldorfer Straße 1 – 7 in 68219 Mannheim-Rheinau bis Kreuzung
         Rheinaustraße, rechts in Rheinaustraße, gerade über Kreuzung
         Schwetzinger Landstraße auf B 36, B 36 bis A 6 AS Mannheim
         Brühl/Rheinau
@@ -2532,15 +2550,15 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *
     *   A 5 AS Karlsruhe Süd, auf B 3, rechts in Schleife um auf B 3 zu
-        bleiben bis Kreuzung L 607, rechts auf L607, weiter auf Rudolf-Plank-
+        bleiben bis Kreuzung L 607, rechts auf L 607, weiter auf Rudolf-Plank-
         Straße, links in Einsteinstraße, links in Zeppelinstraße, bis
         Zeppelinstraße 21 in 76275 Ettlingen
 
 
 *    *
     *   Zeppelinstraße 21 in 76275 Ettlingen, rechts in Einsteinstraße, bis
-        Rudolf-Plank-Straße, rechts in Rudolf-Plank-Straße, bis Anschlusstelle
-        B 3, rechts auf B 3, weiter bis A 5 AS Karlsruhe Süd
+        Rudolf-Plank-Straße, rechts in Rudolf-Plank-Straße, bis
+        Anschlussstelle B 3, rechts auf B 3, weiter bis A 5 AS Karlsruhe Süd
 
 
 *    *
@@ -2551,9 +2569,9 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   Siemenstraße 5 in 76275 Ettlingen, links auf Hertzstraße, bis
+    *   Siemensstraße 5 in 76275 Ettlingen, links auf Hertzstraße, bis
         Kreisverkehr, erste Ausfahrt auf Rudolf-Planck-Straße, bis
-        Anschlusstelle B 3, rechts auf B 3, weiter bis A 5 AS Karlsruhe Süd
+        Anschlussstelle B 3, rechts auf B 3, weiter bis A 5 AS Karlsruhe Süd
 
 
 *    *
@@ -2572,7 +2590,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   A 6 AS Mannheim-Sandhofen, auf B 44, rechts auf Burstädter Straße,
+    *   A 6 AS Mannheim-Sandhofen, auf B 44, rechts auf Burstädter Straße,
         weiter über Diffenstraße, rechts ab in Otto-Hahn-Straße, links in
         Werner-Heisenberg-Straße in 68169 Mannheim
 
@@ -2584,7 +2602,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   A 81 AS Empfingen über B 463 auf L 410, rechts in Robert-Bosch-Straße
+    *   A 81 AS Empfingen über B 463 auf L 410, rechts in Robert-Bosch-Straße
         in 72186 Empfingen
 
 
@@ -2606,13 +2624,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *
     *   A 6 AS Heilbronn/Neckarsulm, auf B 27/Neckarsulmer Straße Richtung
-        Süden, bis Kreuzung Karl-Wüst-Straße, rechts in Karl-Wüst-Straße,
+        Süden, bis Kreuzung Karl-Wüst-Straße, rechts in Karls-Würst-Straße,
         gerade über Kreuzung Austraße, links in Salzstraße, bis Salzstraße Nr.
         174 in 74076 Heilbronn
 
 
 *    *
-    *   Salzstraße 174 in 74076 Heilbronn, bis Kreuzung Karl-Wüst-Straße,
+    *   Salzstraße 174 in 74076 Heilbronn, bis Kreuzung Karls-Wüst-Straße,
         rechts in Karl-Wüst-Straße, gerade über Kreuzung Austraße, bis
         Kreuzung B 27/Neckarsulmer Straße, auf B 27/Neckarsulmer Straße bis A
         6 AS Heilbronn/Neckarsulm
@@ -2626,7 +2644,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *
     *   Buchäckerring 6 in 74806 Bad Rappenau, links auf Buchäckerring
-        bleiben, bis Kreuzung L1107, rechts auf L 1107 bis A 6 AS Bad Rappenau
+        bleiben, bis Kreuzung L 1107, rechts auf L 1107 bis A 6 AS Bad
+        Rappenau
 
 
 *    *
@@ -2653,8 +2672,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *
     *   Hafenstraße 5 in 74076 Heilbronn, weiter in Albertstraße, rechts auf
-        Karl-Wüst-Straße, gerade über Kreuzung Austraße, bis Kreuzung
-        B27/Neckarsulmer Straße, auf B27/Neckarsulmer Straße bis A6 AS
+        Karl-Wüst-Straße, gerade über Kreuzung Austraße, bis Kreuzung B
+        27/Neckarsulmer Straße, auf B 27/Neckarsulmer Straße bis A 6 AS
         Heilbronn/Neckarsulm
 
 
@@ -2670,13 +2689,14 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   A 81 AS Neuenstadt am Kocher, auf L1088, bis Kreuzung Wilhelm-Maybach-
-        Straße, rechts in Wilhelm-Maybach-Straße in 74196 Neuenstadt am Kocher
+    *   A 81 AS Neuenstadt am Kocher, auf L 1088, bis Kreuzung Wilhelm-
+        Maybach-Straße, rechts in Wilhelm-Maybach-Straße in 74196 Neuenstadt
+        am Kocher
 
 
 *    *
-    *   Wilhelm-Maybach-Straße in 74196 Neuenstadt am Kocher, bis Kreuzung
-        L1088, links auf L1088, bis A 81 AS Neuenstadt am Kocher
+    *   Wilhelm-Maybach-Straße in 74196 Neuenstadt am Kocher, bis Kreuzung L
+        1088, links auf L 1088, bis A 81 AS Wilhelm-Maybach-Straße
 
 
 *    *
@@ -2711,14 +2731,14 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   AS Bruchsal (A5, Ausfahrt 42), B 35 (Richtung Bruchsal), bis Kreuzung
+    *   AS Bruchsal (A 5, Ausfahrt 42), B 35 (Richtung Bruchsal), bis Kreuzung
         B 35, B 35a, L 556 weiter auf B 35, bis Kreuzung Christian-Pähr-
         Straße, bis Kreisverkehr Industriestraße/John-Deere-Straße, bis John-
         Deere-Straße Tor 1
-        Im Falle einer Sperrung auf der Christian-Pährstraße darf weiter über
-        die B 35, L 558 in die John-Deerstraße gefahren werden. Kreisverkehre
-        im Streckenabschnitt dürfen nicht direkt zum Rechts abbiegen genutzt
-        werden, sondern sind einmal zu umrunden.
+        Im Falle einer Sperrung auf der Christian-Pähr-Straße darf weiter über
+        die B 35, L 558 in die John-Deere-Straße gefahren werden.
+        Kreisverkehre im Streckenabschnitt dürfen nicht direkt zum rechts
+        abbiegen genutzt werden, sondern sind einmal zu umrunden.
 
 
 *    *
@@ -2749,13 +2769,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   Werksgelände Robert Bosch, Auf der Breit, K 9659, B10, Auffahrt auf A
+    *   Werksgelände Robert Bosch, Auf der Breit, K 9659, B 10, Auffahrt auf A
         5 AS Karlsruhe-Nord
 
 
 *    *
     *   von Kiefernstraße 11 in 76532 Baden-Baden OT Sandweier bis B 3, auf B
-        3 bis A5 AS 50(Rastatt-Süd) Richtung Karlsruhe
+        3 bis Autobahn-Auffahrt 50 (Rastatt-Süd) Richtung Karlsruhe
 
 
 *    *
@@ -2764,53 +2784,53 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   von A81 AS 15 (Ludwigsburg-Nord) auf B27 Richtung Bietigheim-
-        Bissingen, links auf Etzelstraße (K1671), rechts auf Laiernstraße bis
-        Laiernstraße 20-24, 74321 Bietigheim-Bissingen
+    *   von A 81 AS 15 (Ludwigsburg-Nord) auf B 27 Richtung Bietigheim-
+        Bissingen, links auf Etzelstraße (K 1671), rechts auf Laiernstraße bis
+        Laiernstraße 20 – 24, 74321 Bietigheim-Bissingen
 
 
 *    *
-    *   von Laiernstraße 20-24, 74321 Bietigheim-Bissingen links auf
-        Etzelstraße, rechts auf B27 bis AS 15 A81
+    *   von Laiernstraße 20 – 24, 74321 Bietigheim-Bissingen links auf
+        Etzelstraße, rechts auf B 27 bis AS 15 A 81
 
 
 *    *
-    *   von A5 AS 49 (Rastatt-Nord) auf B 462, Untere Wiesen (K3716), links
+    *   von A 5 AS 49 (Rastatt-Nord) auf B 462, Untere Wiesen (K 3716), links
         auf Edekastraße, 76437 Rastatt
 
 
 *    *
-    *   von Edekastraße, 76437 Rastatt rechts auf Untere Wiesen (K3716), auf
-        B462 bis A5 AS 49 (Rastatt-Nord)
+    *   von Edekastraße, 76437 Rastatt rechts auf Untere Wiesen (K 3716), auf
+        B 462 bis A 5 AS 49 (Rastatt-Nord)
 
 
 *    *
-    *   von A 81 AS 10 (Weinsberg) auf B39A, links auf B39, rechts auf
-        Bahnhofstraße (K2113), links in Im Holderbusch, links in
+    *   von A 81 AS 10 (Weinsberg) auf B 39A, links auf B 39, rechts auf
+        Bahnhofstraße (K 2113), links in Im Holderbusch, links in
         Industriestraße (Werksgelände Edeka), 74189 Weinsberg
 
 
 *    *
     *   Industriestraße (Werksgelände Edeka), 74189 Weinsberg, rechts auf Im
-        Holderbusch, rechts auf Bahnhofstraße (K2113), B39, B39A bis A 81 AS
-        10 (Weinsberg)
+        Holderbusch, rechts auf Bahnhofstraße (K 2113), B 39, B 39A bis A 81
+        AS 10 (Weinsberg)
 
 
 *    *
-    *   von A 81 AS 10 (Weinsberg) auf B39A, links auf B39, rechts auf
-        Bahnhofstraße (K2113), links in Im Holderbusch, links in Sulmstraße
+    *   von A 81 AS 10 (Weinsberg) auf B 39A, links auf B 39, rechts auf
+        Bahnhofstraße (K 2113), links in Im Holderbusch, links in Sulmstraße
         bis Werksgelände Edeka, 74189 Weinsberg
 
 
 *    *
     *   Sulmstraße (Werksgelände Edeka), 74189 Weinsberg, rechts in Im
-        Holderbusch, rechts auf Bahnhofstraße (K2113), B39, B39A bis A 81 AS
-        10 (Weinsberg)
+        Holderbusch, rechts auf Bahnhofstraße (K 2113), B 39, B 39A bis A 81
+        AS 10 (Weinsberg)
 
 
 *    *
-    *   von A 81 AS 10 (Weinsberg) auf B39A, links auf B39, rechts auf
-        Bahnhofstraße (K2113), links in Edekastraße, links in Schillerstraße,
+    *   von A 81 AS 10 (Weinsberg) auf B 39A, links auf B 39, rechts auf
+        Bahnhofstraße (K 2113), links in Edekastraße, links in Schillerstraße,
         rechts in Im Holderbusch, links in Sulmstraße bis Werksgelände Edeka,
         74189 Weinsberg
 
@@ -2818,72 +2838,74 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *
     *   Sulmstraße Werksgelände Edeka, 74189 Weinsberg, rechts in Im
         Holderbusch, links in Schillerstraße, rechts in Edekastraße, rechts
-        auf Bahnhofstraße (K2113), B39, B39A bis A 81 AS 10 (Weinsberg)
+        auf Bahnhofstraße (K 2113), B 39, B 39A bis A 81 AS 10 (Weinsberg)
 
 
 *    *
-    *   von A61 AS 64 (Hockenheim) auf L722 Richtung Speyer, weiter auf B39
+    *   von A 61 AS 64 (Hockenheim) auf L 722 Richtung Speyer, weiter auf B 39
         bis LG Baden-Württemberg/Rheinland-Pfalz
 
 
 *    *
-    *   von LG Baden-Württemberg/Rheinland-Pfalz auf B39, weiter auf L722 bis
-        A61 AS 64 (Hockenheim)
+    *   von LG Baden-Württemberg/Rheinland-Pfalz auf B 39, weiter auf L 722
+        bis A 61 AS 64 (Hockenheim)
 
 
 *    *
-    *   von A96 AK 9 (Leutkirch West) auf B465 Richtung Leutkirch, links auf
+    *   von A 96 AK 9 (Leutkirch West) auf B 465 Richtung Leutkirch, links auf
         Auf der Heid bis Auf der Heid 8, 88299 Leutkirch
 
 
 *    *
-    *   Auf der Heid 8, 88299 Leutkirch, rechts auf B465 bis A96 AK 9
+    *   Auf der Heid 8, 88299 Leutkirch, rechts auf B 465 bis A 96 AK 9
         (Leutkirch West)
 
 
 *    *
-    *   von A8 AS Ulm Nord im KVP Süd in Eiselauer Weg bis KVP Nord, Ausfahrt
+    *   von A 8 AS Ulm Nord im KVP Süd in Eiselauer Weg bis KVP Nord, Ausfahrt
         in Himmelweiler, rechts in Otto-Lilienthal-Straße bis Otto-Lilienthal-
         Straße 11, 89160 Dornstadt
 
 
 *    *
     *   Otto-Lilienthal-Straße 11, 89160 Dornstadt links in Himmelweiler bis
-        KVP Nord in Eiselauer Weg bis KVP Süd auf A8 AS Ulm Nord
+        KVP Nord in Eiselauer Weg bis KVP Süd auf A 8 AS Ulm Nord
 
 
 *    *
-    *   von A5 AS 49 (Rastatt-Nord) auf B462 Richtung Kuppenheim, rechts auf
-        L67, rechts auf Mercedesstraße bis Mercedesstraße 1, 76456 Kuppenheim
+    *   von A 5 AS 49 (Rastatt-Nord) auf B 462 Richtung Kuppenheim, rechts auf
+        L 67, rechts auf Mercedesstraße bis Mercedesstraße 1, 76456 Kuppenheim
 
 
 *    *
-    *   von Mercedesstraße 1, 76456 Kuppenheim links auf L67 weiter auf B462
-        Richtung Rastatt bis A5 AS 49 (Rastatt-Nord)
+    *   von Mercedesstraße 1, 76456 Kuppenheim links auf L 67 weiter auf B 462
+        Richtung Rastatt bis A 5 AS 49 (Rastatt-Nord)
 
 
 *    *
-    *   von A81 AS Stuttgart-Zuffenhausen auf B10, bis Abfahrt Schwieberdinger
-        Straße, Schwieberdinger Straße bis Kreuzung Nordseestraße, rechts in
-        Nordseestraße, bis Kreuzung Otto-Dürr-Straße, links in Otto-Dürr-
-        Straße, 70435 Stuttgart-Zuffenhausen
+    *   von A 81 AS Stuttgart-Zuffenhausen auf B 10, bis Abfahrt
+        Schwieberdinger Straße, Schwieberdinger Straße bis Kreuzung
+        Nordseestraße, rechts in Nordseestraße, bis Kreuzung Otto-Dürr-Straße,
+        links in Otto-Dürr-Straße, 70435 Stuttgart-Zuffenhausen
 
 
 *    *
     *   Otto-Dürr-Straße, 70435 Stuttgart-Zuffenhausen, rechts in
         Nordseestraße, bis Kreuzung Schwieberdinger Straße, links in
         Schwieberdinger Straße, gerade über Kreuzung Korntaler Straße, weiter
-        auf B10, bis A81 AS Stuttgart-Zuffenhausen
+        auf B 10, bis A 81 AS Stuttgart-Zuffenhausen
 
 
 *    *
-    *   von A5 AS 48 (Karlsruhe-Süd) auf L605, weiter auf Südtangente K9657,
-        weiter auf B10 bis LG Baden-Württemberg/Rheinland-Pfalz (Rheinbrücke)
+    *   von A 5 AS 48 (Karlsruhe-Süd) auf L 605, weiter auf Südtangente K
+        9657, weiter auf B 10 bis LG Baden-Württemberg/Rheinland-Pfalz
+        (Rheinbrücke)
 
 
 *    *
-    *   von LG Baden-Württemberg/Rheinland-Pfalz (Rheinbrücke) auf B10, weiter
-        auf Südtangente K9657, weiter auf L605 bis A5 AS 48 (Karlsruhe-Süd)
+    *   von LG Baden-Württemberg/Rheinland-Pfalz (Rheinbrücke) auf B 10,
+        weiter auf Südtangente K 9657, weiter auf L 605 bis A 5 AS 48
+        (Karlsruhe-Süd)
 
 
 *    *
@@ -2894,12 +2916,12 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *
     *   von Chemnitzer Straße 11 in 68309 Mannheim rechts in Magdeburger
-        Straße, weiter auf Magdeburger Straße bis B38, auf B38 bis LG
+        Straße, weiter auf Magdeburger Straße bis B 38, auf B 38 bis LG
         Hessen/Baden-Württemberg
 
 
 *    *
-    *   von A81 AS 14 (Pleidelsheim) auf Marbacher Straße Richtung Murr,
+    *   von A 81 AS 14 (Pleidelsheim) auf Marbacher Straße Richtung Murr,
         weiter auf Bietigheimer Straße, rechts in Robert-Bosch-Straße, links
         in Carl-Benz-Straße, links in Ferdinand-Porsche-Straße, bis Ferdinand-
         Porsche-Straße 6, 71711 Murr
@@ -2908,18 +2930,18 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *
     *   von Ferdinand-Porsche-Straße 6 in 71711 Murr, rechts in Carl-Benz-
         Straße, rechts in Robert-Bosch-Straße, links in Bietigheimer Straße,
-        weiter auf Marbacher Straße, bis A81 AS 14 (Pleidelsheim)
+        weiter auf Marbacher Straße, bis A 81 AS 14 (Pleidelsheim)
 
 
 *    *
-    *   von A81 AS 24 (Böblingen-Hulb) auf B464 Richtung Renningen, rechts auf
-        Böblinger Straße, rechts in Dornierstraße, links in Junkersstraße bis
-        Junkersstraße 1 in 71034 Böblingen
+    *   von A 81 AS 24 (Böblingen-Hulb) auf B 464 Richtung Renningen, rechts
+        auf Böblinger Straße, rechts in Dornierstraße, links in Junkersstraße
+        bis Junkersstraße 1 in 71034 Böblingen
 
 
 *    *
     *   von Junkersstraße 1 in 71034 Böblingen, rechts in Dornierstraße, links
-        in Böblinger Straße, auf B464 Richtung Holzgerlingen, bis A81 AS 24
+        in Böblinger Straße, auf B 464 Richtung Holzgerlingen, bis A 81 AS 24
         (Böblingen-Hulb)
 
 
@@ -2930,28 +2952,28 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *
     *   Sirnauer Brücke 1, 73730 Esslingen am Neckar, Richtung Sirnauer
-        Brücke, auf B10
+        Brücke, auf B 10
 
 
 *    *
-    *   von A8 AS 52a (Stuttgart-Möhringen) auf B27 Richtung Tübingen, in
-        Tübingen auf B28 (Reutlinger Straße) Richtung Reutlingen, von B28
+    *   von A 8 AS 52a (Stuttgart-Möhringen) auf B27 Richtung Tübingen, in
+        Tübingen auf B 28 (Reutlinger Straße) Richtung Reutlingen, von B28
         abfahren Höhe Jettenburg, bis Kreisverkehr, zweite Ausfahrt in
         Markwiesenstraße, bis Markwiesenstraße 42, 72760 Reutlingen
 
 
 *    *
     *   Markwiesenstraße 42, 72760 Reutlingen, Markwiesenstraße bis
-        Kreisverkehr, erste Ausfahrt auf B28, Richtung Tübingen, in Tübingen
-        auf B27 Richtung Möhringen, auf A8 AS 52a (Stuttgart-Möhringen)
+        Kreisverkehr, erste Ausfahrt auf B 28, Richtung Tübingen, in Tübingen
+        auf B 27 Richtung Möhringen, auf A 8 AS 52a (Stuttgart-Möhringen)
 
 
 *    *
-    *   von A81 AS 15 (Ludwigsburg-Nord) auf B27 Richtung Ludwigsburg, weiter
-        B 27 durch Ludwigsburg, links in Friedrichstraße (L1140) in Richtung
-        in Richtung Remseck am Neckar, weiter auf Ludwigsburger Straße
-        (L1140), weiter auf L 1100 Richtung Neckarrems, weiter auf L1140,
-        rechts in Fellbacher Straße, rechts in Brückenstraße, links in
+    *   von A 81 AS 15 (Ludwigsburg-Nord) auf B 27 Richtung Ludwigsburg,
+        weiter B 27 durch Ludwigsburg, links in Friedrichstraße (L 1140) in
+        Richtung in Richtung Remseck am Neckar, weiter auf Ludwigsburger
+        Straße (L 1140), weiter auf L 1100 Richtung Neckarrems, weiter auf L
+        1140, rechts in Fellbacher Straße, rechts in Brückenstraße, links in
         Erlenrainweg, rechts in Bernhardslaicher Weg, links in Öffinger
         Straße, bis Öffinger Straße 11, 71686 Remseck am Neckar
 
@@ -2959,14 +2981,14 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *
     *   Öffinger Straße 11, 71686 Remseck am Neckar, rechts in
         Bernhardslaicher Weg, links in Erlenrainweg, rechts in Brückenstraße,
-        links in Fellbacher Straße, links auf L 1140, weiter auf L1100, weiter
-        auf Ludwigsburger Straße (L1140), weiter Friedrichstraße (L1140),
-        rechts auf B 27 bis A81 AS 15 (Ludwigsburg-Nord)
+        links in Fellbacher Straße, links auf L 1140, weiter auf L 1100,
+        weiter auf Ludwigsburger Straße (L 1140), weiter Friedrichstraße (L
+        1140), rechts auf B 27 bis A 81 AS 15 (Ludwigsburg-Nord)
 
 
 *    *
-    *   A81 AS 32 (Sulz am Neckar) auf L409 Richtung Sulz am Neckar, im
-        Kreisverkehr dritte Ausfahrt auf K5505 Richtung Wittershausen, rechts
+    *   A 81 AS 32 (Sulz am Neckar) auf L 409 Richtung Sulz am Neckar, im
+        Kreisverkehr dritte Ausfahrt auf K 5505 Richtung Wittershausen, rechts
         in Meboldstraße, rechts in Gottlieb-Daimler-Straße, links in Johannes-
         Keppler-Straße, links in Hartensteinstraße, 72172 Sulz am Neckar
 
@@ -2974,77 +2996,77 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *
     *   von Hartensteinstraße, 72172 Sulz am Neckar, rechts in Johannes-
         Keppler-Straße, rechts in Gottlieb-Daimler-Straße, links in
-        Meboldstraße, links auf K5505 Richtung Holzhausen, im Kreisverkehr
-        erste Ausfahrt auf L409 bis zur A81 AS 32 (Sulz am Neckar)
+        Meboldstraße, links auf K 5505 Richtung Holzhausen, im Kreisverkehr
+        erste Ausfahrt auf L 409 bis zur A 81 AS 32 (Sulz am Neckar)
 
 
 *    *
-    *   A81 AS 5 (Boxberg), B 292, links auf Zur Wasserscheide, L514,
-        L514/Friedhofstraße, Windischbucher Straße, Assamstadter Straße,
-        L515/Krautheimer Straße, L515, L 515/Marienplatz,
-        L1025/L515/Gommersdorfer Straße, links in L515/Ginsbacher Straße,
-        links in Uferweg, bis Uferweg 12, 74238 Krautheim
+    *   A 81 AS 5 (Boxberg), B 292, links auf Zur Wasserscheide, L 514, L
+        514/Friedhofstraße, Windischbucher Straße, Assamstadter Straße, L
+        515/Krautheimer Straße, L 515, L 515/Marienplatz, L 1025/L
+        515/Gommersdorfer Straße, links in L 515/Ginsbacher Straße, links in
+        Uferweg, bis Uferweg 12, 74238 Krautheim
 
 
 *    *
-    *   Uferweg 12, 74238 Krautheim, rechts in L515/Ginsbacher Straße, rechts
-        in L1025/Gommersdorfer Straße, links in L515/Bergstraße, L 515,
-        L515/Krautheimer Straße, Assamstadter Straße, Windischbucher Straße,
-        L514/Friedhofstraße, L514, Zur Wasserscheide, B292, A81 AS 5 (Boxberg)
+    *   Uferweg 12, 74238 Krautheim, rechts in L 515/Ginsbacher Straße, rechts
+        in L 1025/Gommersdorfer Straße, links in L515/Bergstraße, L 515,
+        L515/Krautheimer Straße, Assamstadter Straße, Windischbucher Straße, L
+        514/Friedhofstraße, L 514, Zur Wasserscheide, B 292, A 81 AS 5
+        (Boxberg)
 
 
 *    *
-    *   A5 AS 55 (Kreuz Offenburg), L98 in Richtung Goldscheuer bis
+    *   A 5 AS 55 (Kreuz Offenburg), L 98 in Richtung Goldscheuer bis
         Kreisverkehr, erste Ausfahrt L75 (Römerstraße), im Kreisverkehr dritte
-        Ausfahrt in Industriestraße, links in Gustav Roos Straße bis Gustav
-        Roos Straße 6 in 77694 Kehl
+        Ausfahrt in Industriestraße, links in Gustav Roos Straße bis Gustav-
+        Roos-Straße 6 in 77694 Kehl
 
 
 *    *
-    *   Gustav Roos Straße 6 in 77694 Kehl, rechts in Industriestraße, im
+    *   Gustav-Roos-Straße 6 in 77694 Kehl, rechts in Industriestraße, im
         Kreisverkehr erste Ausfahrt in Römerstraße, im Kreisverkehr dritte
-        Ausfahrt L98, bis A5 AS 55 (Kreuz Offenburg)
+        Ausfahrt L 98, bis A 5 AS 55 (Kreuz Offenburg)
 
 
 *    *
-    *   A81 AS Empfingen, auf der B463 in die Lange Straße zu Edeka Südwest,
-        72336 Balingen (Rückweg wie Hinweg)
+    *   A 81 AS Empfingen, auf der B 463 in die Lange Straße zu Edeka Südwest,
+        72336 Balingen
 
 
 *    *
-    *   A81 AS Empfingen, auf der B463 in die Lange Straße, Wasserwiesen,
-        Schrötenen, Lange Straße zu Edeka Südwest, 72336 Balingen (Rückweg wie
-        Hinweg) Nur als Umleitungsstrecke
+    *   A 81 AS Empfingen, auf der B 463 in die Lange Straße, Wasserwiesen,
+        Schrötenen, Lange Straße zu Edeka Südwest, 72336 Balingen
 
 
 *    *
-    *   A81 AS Empfingen, auf der B463 in die Lange Straße, Wasserwiesen zu
-        Edeka Südwest, 72336 Balingen (Rückweg wie Hinweg)
+    *   A 81 AS Empfingen, auf der B463 in die Lange Straße, Wasserwiesen zu
+        Edeka Südwest, 72336 Balingen
 
 
 *    *
-    *   A81 AS Empfingen, auf der B463 Wilhelm-Kraut-Straße, Schrötenen, Lange
-        Straße, 72336 Balingen (Rückweg wie Hinweg)
+    *   A 81 AS Empfingen, auf der B463 Wilhelm-Kraut-Straße, Schrötenen,
+        Lange Straße, 72336 Balingen
 
 
 *    *
     *   A 5 AS 49 Rastatt-Nord, auf B 462 Richtung Bischweier, links auf
-        Rauentaler Straße (K 3714), rechts in Uchtweide 1, 76476 Bischweier
-        (Rückweg wie Hinweg)
+        Rauentaler Straße (K 3714), rechts in neue Erschließungsstraße ICC
+        West, 76476 Bischweier
 
 
 *    *
-    *   von A5 AS 49 (Rastatt Nord) auf B 462 Richtung Gaggenau, links auf K
+    *   von A 5 AS 49 (Rastatt Nord) auf B 462 Richtung Gaggenau, links auf K
         3737, rechts in Draisstraße, bis Draisstraße 2, 76571 Gaggenau
 
 
 *    *
     *   von Draisstraße 2, 76571 Gaggenau auf Draisstraße, links in K 3737,
-        rechts auf B462 bis A5 AS 49 (Rastatt Nord)
+        rechts auf B 462 bis A 5 AS 49 (Rastatt Nord)
 
 
 *    *
-    *   von A5 AS 49 (Rastatt Nord) auf B462 Richtung Gaggenau, rechts auf L
+    *   von A 5 AS 49 (Rastatt Nord) auf B462 Richtung Gaggenau, rechts auf L
         613 (Berliner Straße), über Berliner Brücke, rechts in Hauptstraße
         (Mercedes-Benz Werk)
 
@@ -3052,6 +3074,182 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *
     *   von Hauptstraße (Mercedes-Benz Werk) auf Hauptstraße, links auf L 613
         über Berliner Brücke, rechts auf B 462 bis A 5 AS 49 (Rastatt Nord)
+
+
+*    *
+    *   von A 8 AK Stuttgart-Möhringen auf B 27 in Richtung Schömberg, links
+        auf L 435 Richtung Deilingen, rechts auf Hauptstraße Richtung
+        Wehingen, im Kreisverkehr erste Ausfahrt, links in Siemensstraße bis
+        Siemensstraße 15 in 78564 Wehingen
+
+
+*    *
+    *   von Siemensstraße 15 in 78564 Wehingen in Richtung Norden, rechts auf
+        Siemensstraße bis Kreisverkehr, im Kreisverkehr dritte Ausfahrt in
+        Deilinger Straße/Wehinger Straße Richtung Deilingen, weiter auf
+        Hauptstraße, links auf Lange Straße (L 435) Richtung Schömberg, rechts
+        auf B 27 bis A 8 AK Stuttgart-Möhringen
+
+
+*    *
+    *   von A 8 AS 34 (Rottweil) auf B 462 Richtung Rottweil, rechts auf B 27
+        Richtung Schömberg, rechts auf L 435 Richtung Deilingen, rechts auf
+        Hauptstraße Richtung Wehingen, im Kreisverkehr erste Ausfahrt, links
+        in Siemensstraße bis Siemensstraße 15 in 78564 Wehingen
+
+
+*    *
+    *   von Siemensstraße 15 in 78564 Wehingen in Richtung Norden, rechts auf
+        Siemensstraße bis Kreisverkehr, im Kreisverkehr dritte Ausfahrt in
+        Deilinger Straße/Wehinger Straße Richtung Deilingen, weiter auf
+        Hauptstraße, links auf Lange Straße (L 435) Richtung Schömberg, links
+        auf B 27 Richtung Rottweil, rechts auf B 462 bis A 81 AS 34 Rottweil
+
+
+*    *
+    *   von A 81 AK 17 (S-Zuffenhausen) auf B 10 Richtung Vaihingen an der
+        Enz, rechts abbiegen auf L 1125, im Kreisverkehr zweite Ausfahrt auf
+        Neue Bahnhofstraße, links abbiegen auf K 1698 Richtung Illingen, links
+        in Kleinglattbacher Straße (K 1697), rechts in Wilhelmstrasse bis
+        Wilhelmstraße 115 in 75428 Illingen
+
+
+*    *
+    *   von Wilhelmstraße 115 in 75428 Illingen links in Wilhelmstraße, links
+        in Kleinglattbacherstraße, rechts auf K 1698, rechts auf Neue
+        Bahnhofstraße im Kreisverkehr erste Ausfahrt auf L 1125, links auf B
+        10 Richtung Enzweihingen, auf B 10 bis A 81 AK 17 (S-Zuffenhausen)
+
+
+*    *
+    *   von A 6 AS 36 (Mannheim/Schwetzingen) auf B 36 Richtung Rheinau,
+        rechts auf Schwetzinger Landstraße, rechts in Rhenaniastraße, links in
+        Düsseldorfer Straße bis Düsseldorfer Straße 29 in 68219 Mannheim
+
+
+*    *
+    *   von Düsseldorfer Straße 29 in 68219 Mannheim, rechts in
+        Rhenaniastraße, weiter auf B 36 bis A 6 AS 36 (Mannheim/Schwetzingen)
+
+
+*    *
+    *   von Landesgrenze Bayern auf L 264 Richtung Dettingen an der Iller bis
+        Kellmünzer Straße 61 in 88451 Dettingen an der Iller
+
+
+*    *
+    *   von Kellmünzer Straße 61 in 88451 Dettingen an der Iller auf
+        Kellmünzer Straße (L 264) Richtung Kleinkellmünz bis Landesgrenze
+        Bayern
+
+
+*    *
+    *   von A 81 AK 35 (Villingen-Schwenningen) auf B 27 Richtung
+        Schwenningen, auf B 523, im Kreisverkehr dritte Ausfahrt in Auf
+        Herdenen bis Auf Herdenen 33 in 78052 Villingen-Schwenningen
+
+
+*    *
+    *   von Auf Herdenen 33 in 78052 Villingen-Schwenningen links in Auf
+        Herdenen, im Kreisverkehr erste Ausfahrt auf B 523, auf B 27 bis A 81
+        AK 35 (Villingen-Schwenningen)
+
+
+*    *
+    *   von A 8 AK 52b (Kreuz Stuttgart-Degerloch) auf B 27 Richtung
+        Echterdingen, weiter auf B 312 Richtung Metzingen, weiter auf B 28
+        Richtung Reutlingen, Abfahrt auf B 312 Richtung Pfullingen,
+        Scheibengipfeltunnel, rechts in Reutlinger Straße (B 464), rechts in
+        Am Südbahnhof, links in Wafiosstraße, links in August-Lämmle-Straße
+        bis August-Lämmle-Straße 16 in 72766 Reutlingen
+
+
+*    *
+    *   von August-Lämmle-Straße 16 in 72766 Reutlingen rechts in
+        Wafiosstraße, rechts in Am Südbahnhof, links in Reutlinger Straße (B
+        464), Scheibengipfeltunnel, weiter auf B 312, weiter auf B 28 Richtung
+        Metzingen, weiter auf B 312 Richtung Aichtal, weiter auf B 27 bis A 8
+        AK Stuttgart
+
+
+*    *
+    *   von A 81 AS 17 (Stuttgart-Zuffenhausen) auf B 10 Richtung
+        Zuffenhausen, links auf Korntaler Straße bis Korntaler Straße 197 in
+        70439 Stuttgart
+
+
+*    *
+    *   von Korntaler Straße 197 in 70439 Stuttgart rechts in Korntaler
+        Straße, links auf B 10 bis A 81 AS 17 (Stuttgart-Zuffenhausen)
+
+
+*    *
+    *   von A 8 AK Stuttgart auf B 27 Richtung Filderstadt bis Ausfahrt
+        Filderstadt-Ost, auf K 1225 Richtung Aichtal, im Kreisverkehr erste
+        Ausfahrt in Hugo-Boss-Strasse bis Hugo-Boss-Strasse 1 – 7 in 70794
+        Filderstadt
+
+
+*    *
+    *   von Hugo-Boss-Strasse 1 – 7 in 70794 Filderstadt bis Kreisverkehr
+        dritte Ausfahrt auf K 1225, rechts auf B 312, links auf B 27 Richtung
+        Echterdingen bis A 8 AK Stuttgart
+
+
+*    *
+    *   von A 5 AS 54 (Appenweier) auf B 28 Richtung Kehl, rechts auf L 75
+        Richtung Kehl, weiter auf Hafenstraße im Kreisverkehr erste Ausfahrt
+        in Carl-Benz-Straße, weiter in Oststraße bis Oststraße 6 in 77694 Kehl
+
+
+*    *
+    *   von Oststraße 6 in 77694 Kehl rechts auf Oststraße, weiter in Carl-
+        Benz-Straße, im Kreisverkehr dritte Ausfahrt in Hafenstraße, weiter
+        auf L 75, rechts auf B 28 bis A 5 AS 54 (Appenweier)
+
+
+*    *
+    *   von A 5 AK 62 (Freiburg-Mitte) auf B 31a Richtung Freiburg im
+        Breisgau, abfahren auf Paduaallee, weiter auf Granadaallee, links in
+        Markwaldstraße, im Kreisverkehr dritte Ausfahrt in Bebelstraße, rechts
+        in Blankreutestraße bis Blankreutestraße 6 in 79108 Freiburg im
+        Breisgau
+
+
+*    *
+    *   von Blankreutestraße 6 in 79108 Freiburg im Breisgau rechts auf
+        Blankreutestraße, links in Bebelstraße, im Kreisverkehr erste Ausfahrt
+        in Markwaldstraße, rechts auf Granadaallee, weiter auf Paduaallee,
+        rechts auf B 31a bis A 5 AK 62 (Freiburg-Mitte)
+
+
+*    *
+    *   A 81 AS 14 (Pleidelsheim) auf Marbacher Straße Richtung Murr, weiter
+        auf Bietigheimer Straße, rechts auf L 1100, rechts auf Benninger
+        Straße, weiter auf Ludwigsburger Straße, im Kreisverkehr zweite
+        Ausfahrt in Krautlose, weiter auf L 1138, weiter auf Beihinger Straße,
+        weiter auf Benninger Straße, rechts in Murrer Straße, links in
+        Marbacher Straße bis Marbacher Straße 48 in 71691 Freiberg am Neckar
+
+
+*    *
+    *   von Marbacher Straße 48 in 71691 Freiberg am Neckar, rechts auf
+        Marbacher Straße, rechts in Murrer Straße, links auf Benninger Straße,
+        weiter auf Beihinger Straße, weiter auf L 1138, weiter auf Krautlose,
+        im Kreisverkehr zweite Ausfahrt in Ludwigsburger Straße, weiter auf
+        Benninger Straße, links auf L 1100, links auf Bietigheimer Straße,
+        weiter auf Marbacher Straße bis A 81 AS 14 (Pleidelsheim)
+
+
+*    *
+    *   Hymerring 6 in 97877 Wertheim auf Hymerring, links auf Almosenberg,
+        rechts auf L 2310 in Richtung Bettingen bis zur AS 66
+        Wertheim/Lengfurt A3
+
+
+*    *
+    *   A 3 AS 66 Wertheim/Lengfurt, rechts auf L2310, links auf Almosenberg,
+        rechts auf Hymerring bis Hymerring 6 in 97877 Wertheim
 
 
 
@@ -3072,7 +3270,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 2
 
-    *   von A 72 (AS Hof/Töpen) über B 2 und Thomas-Dachser-Straße bis Thomas-
+    *   von A 72 (AS Hof/Töpen) über B 2 und Thomas-Dachser-Straße bis Thomas-
         Dachser-Straße 1, 95030 Hof
 
 
@@ -3090,7 +3288,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *   B 2
-[^F832460_11_BJNR614410011BJNE001511123]
+[^F837982_10_BJNR614410011BJNE001512123]
         A
         5
 
@@ -3100,14 +3298,14 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 2
 
-    *   von B 2 (AS Gersthofen-Nord) über Messerschmittstraße, Gutenbergstraße
+    *   von B 2 (AS Gersthofen-Nord) über Messerschmittstraße, Gutenbergstraße
         und rechts Thyssenstraße bis Thyssenstraße 43, 86368 Gersthofen
 
 
 *    *   B 2
         St 2036
 
-    *   von B 2 (AS Gersthofen) über St 2036, Bahnhofstraße, Dieselstraße und
+    *   von B 2 (AS Gersthofen) über St 2036, Bahnhofstraße, Dieselstraße und
         Finkenweg bis Finkenweg 11, 86368 Gersthofen
 
 
@@ -3119,7 +3317,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *   B 2
-[^F832460_12_BJNR614410011BJNE001511123]
+[^F837982_11_BJNR614410011BJNE001512123]
         HO
         1
 
@@ -3129,12 +3327,12 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 2
         St 2380
-[^F832460_13_BJNR614410011BJNE001511123]
+[^F837982_12_BJNR614410011BJNE001512123]
         AIC
         25
 
-    *   von B 17 (AS Königsbrunn-Süd) über Bobinger Straße, Lechstraße, St
-        2380, B 2, Chippenham-Ring, AIC 25 bis A 8 (AS Friedberg)
+    *   von B 17 (AS Königsbrunn-Süd) über Bobinger Straße, Lechstraße, St
+        2380, B 2, Chippenham-Ring, AIC 25 bis A 8 (AS Friedberg)
 
 
 *    *   B 2
@@ -3153,8 +3351,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         B 299
 
     *   von A 73 (AS Feucht) über B 8, B 299, Münchener Ring und Alois-
-        Senefelder-Straße bis Alois-Senefelder-Straße 5, 92318 Neumarkt i.d.
-        OPf.
+        Senefelder-Straße bis Alois-Senefelder-Straße 5, 92318 Neumarkt
+        i.d.OPf.
 
 
 *    *   B8
@@ -3170,7 +3368,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *   B 8
-[^F832460_14_BJNR614410011BJNE001511123]
+[^F837982_13_BJNR614410011BJNE001512123]
         WÜ
         28
 
@@ -3192,7 +3390,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *   B 8
-[^F832460_15_BJNR614410011BJNE001511123]
+[^F837982_14_BJNR614410011BJNE001512123]
         R
         5
 
@@ -3202,9 +3400,15 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 8
 
-    *   von A 3 (AS Rosenhof) über Ostumgehung Neutraubling, Rosenhofer Straße
+    *   von A 3 (AS Rosenhof) über Ostumgehung Neutraubling, Rosenhofer Straße
         und Oberheisinger Straße bis Oberheisinger Straße 7, 93073
         Neutraubling
+
+
+*    *   B 8
+
+    *   von A 3 (AS Rosenhof) über B 8, St 2660, St 2145, Walhallastraße bis
+        Herbert-Quandt-Allee, 93055 Regensburg
 
 
 *    *   B 8
@@ -3222,7 +3426,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   B 8
 
     *   von A3 (AS Aschaffenburg) über B8 (AS Mainaschaff-West),
-        Industriestraße, Im Steinerts und Im Hofgewann bis Im Hofgewann 3+5,
+        Industriestraße, Im Steinerts und Im Hofgewann bis Im Hofgewann 3 + 5,
         63814 Mainaschaff
 
 
@@ -3239,15 +3443,15 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         St 2021
 
     *   von A 7 (AS Nersingen) über B 10, St 2509, St 2021 und Gewerbestraße
-        bis Gewerbestraße 6a, 89075 Elchingen
+        bis Gewerbestraße 6a, 89275 Elchingen
 
 
 *    *   B 10
         St 2509
         St 2021
 
-    *   von A 7 (AS Nersingen) über B 10, St 2509, St 2021 und Glockeraustraße
-        bis Glockeraustraße 20, 89075 Elchingen
+    *   von A 7 (AS Nersingen) über B 10, St 2509, St 2021 und Glockeraustraße
+        bis Glockeraustraße 20, 89275 Elchingen
 
 
 *    *   B 10
@@ -3284,7 +3488,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Franz-Lehner-Straße 11, 85716 Unterschleißheim
 
 
-*    *   B13
+*    *   B 13
         St 2342
 
     *   von A 92 (AS Unterschleißheim) über B 13, St 2342 (Landshuter Straße)
@@ -3316,7 +3520,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   B 14
         St 2240
 
-    *   von A 9 (AS Lauf) über B 14, St 2240, Laufer Straße und
+    *   von A 9 (AS Lauf) über B 14, St 2240, Laufer Straße und
         Industriestraße bis Industriestraße 22, 91227 Leinburg-Diepersdorf
 
 
@@ -3337,7 +3541,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *   B 14
-[^F832460_16_BJNR614410011BJNE001511123]
+[^F837982_15_BJNR614410011BJNE001512123]
         LAU
         7
 
@@ -3360,13 +3564,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 15
 
-    *   von A 3 (AS Regensburg-Ost) über B 15, Max-Planck-Straße und
+    *   von A 3 (AS Regensburg-Ost) über B 15, Max-Planck-Straße und
         Leibnizstraße bis Leibnizstraße 8, 93055 Regensburg
 
 
 *    *   B 15
 
-    *   von A 3 (AS Regensburg-Ost) über B 15, Leibnizstraße, Max-Planck-
+    *   von A 3 (AS Regensburg-Ost) über B 15, Leibnizstraße, Max-Planck-
         Straße und Junkerstraße bis Junkerstraße 7, 93055 Regensburg
 
 
@@ -3378,15 +3582,22 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 15
 
-    *   von A 3 (AS Regensburg-Ost) über B 15, Leibnizstraße, Max-Planck-
+    *   von A 3 (AS Regensburg-Ost) über B 15, Leibnizstraße, Max-Planck-
         Straße und Junkerstraße bis Junkerstraße 10 und 14, 93055 Regensburg
 
 
 *    *   B 15
 
-    *   von A 3 (AS Regensburg-Ost) über B 15, Leibnizstraße, Max-Planck-
+    *   von A 3 (AS Regensburg-Ost) über B 15, Leibnizstraße, Max-Planck-
         Straße und Burgweintinger Straße bis Burgweintinger Straße 31, 93055
         Regensburg
+
+
+*    *   B 15
+
+    *   von A 3 (AS Regensburg-Ost) über B 15, Leibnitzstraße, Max-Planck-
+        Straße, Edisonstraße, Obertraublinger Straße, Regensburger Straße und
+        Ernst-Frenzel-Straße bis Edekastraße 1, 93083 Obertraubling
 
 
 *    *   B 15
@@ -3423,7 +3634,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *   B 15
-[^F832460_17_BJNR614410011BJNE001511123]
+[^F837982_16_BJNR614410011BJNE001512123]
         SAD
         5
 
@@ -3454,7 +3665,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 12
         B 16
-[^F832460_18_BJNR614410011BJNE001511123]
+[^F837982_17_BJNR614410011BJNE001512123]
         OAL
         5
 
@@ -3476,7 +3687,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         B 16
         OAL 5
 
-    *   von A 7 (AS Kempten) über B 12, B 16, OAL 5, Dietweg und Gewerbepark
+    *   von A 7 (AS Kempten) über B 12, B 16, OAL 5, Dietweg und Gewerbepark
         bis Gewerbepark 2, 87640 Biessenhofen
 
 
@@ -3523,19 +3734,19 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 15
         B 299
-[^F832460_19_BJNR614410011BJNE001511123]
+[^F837982_18_BJNR614410011BJNE001512123]
         TIR
         5
         TIR 7
 
-    *   von A 93 (AS Mitterteich-Süd) über B 299, B 15, TIR 5, TIR 7 und
+    *   von A 93 (AS Mitterteich-Süd) über B 299, B 15, TIR 5, TIR 7 und
         Liebenstein bis Liebenstein 15, 95703 Plößberg
 
 
 *    *   B 15
 
-    *   von A 3 (AS Regensburg-Ost) über B 15, Leibnizstraße, Max-Planck-
-        Straße, B 15, Siemensstraße, Kremser Straße bis Kremser Straße 18,
+    *   von A 3 (AS Regensburg-Ost) über B 15, Leibnizstraße, Max-Planck-
+        Straße, B 15, Siemensstraße, Kremser Straße bis Kremser Straße 18,
         93055 Regensburg
 
 
@@ -3581,7 +3792,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *   B 16
-[^F832460_20_BJNR614410011BJNE001511123]
+[^F837982_19_BJNR614410011BJNE001512123]
         Rs
         6
 
@@ -3598,7 +3809,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   B 16
         B 299
 
-    *   von A 93 (AS Siegenburg) über B 299, B 16 und Umbertshausener Weg bis
+    *   von A 93 (AS Siegenburg) über B 299, B 16 und Umbertshausener Weg bis
         Umbertshausener Weg 7, 93333 Neustadt an der Donau
 
 
@@ -3636,7 +3847,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *   B 16
-[^F832460_21_BJNR614410011BJNE001511123]
+[^F837982_20_BJNR614410011BJNE001512123]
         ND
         18
 
@@ -3671,7 +3882,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 16a
         St 2231
-[^F832460_22_BJNR614410011BJNE001511123]
+[^F837982_21_BJNR614410011BJNE001512123]
         EI
         39
 
@@ -3683,7 +3894,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         St 2231
         EI 39
 
-    *   von A 9 (AS Ingolstadt-Nord) über B 16a, EI 39, St 2231,
+    *   von A 9 (AS Ingolstadt-Nord) über B 16a, EI 39, St 2231,
         Einsteinstraße und Gutenbergstraße bis Gutenbergstraße 11, 85098
         Großmehring
 
@@ -3703,13 +3914,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 19
 
-    *   von A 7 (AS Kempten-Leubas) über B 19, Kaufbeurer Straße und
+    *   von A 7 (AS Kempten-Leubas) über B 19, Kaufbeurer Straße und
         Dieselstraße bis Dieselstraße 18, 87437 Kempten
 
 
 *    *   B 19
 
-    *   von A 7 (AS Würzburg/Estenfeld) über B 19, Anschluss Gewerbegebiet
+    *   von A 7 (AS Würzburg/Estenfeld) über B 19, Anschluss Gewerbegebiet
         Wachtelberg, Wachtelberg bis Wachtelberg 19, 97273 Kürnach
 
 
@@ -3717,7 +3928,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         St 2260
         WÜ 26
 
-    *   von A 7 (AS Würzburg/Estenfeld) über B 19, St 2260, WÜ 26 und
+    *   von A 7 (AS Würzburg/Estenfeld) über B 19, St 2260, WÜ 26 und
         Industriepark bis Industriepark 7 – 11, 97273 Kürnach
 
 
@@ -3730,18 +3941,18 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 19
 
-    *[^F832460_23_BJNR614410011BJNE001511123]
-   von A 70 (AS Werneck) über B 19, Innerer Schafbrückenweg
-[^F832460_24_BJNR614410011BJNE001511123]
+    *[^F837982_22_BJNR614410011BJNE001512123]
+   von A 70 (AS Werneck) über B 19, Innerer Schafbrückenweg
+[^F837982_23_BJNR614410011BJNE001512123]
         , Kesselhöhe
-[^F832460_25_BJNR614410011BJNE001511123]
+[^F837982_24_BJNR614410011BJNE001512123]
         und Nähe Theilheimer Weg
         bis Theilheimer Weg 22, 97440 Werneck-Eßleben
 
 
 *    *   B 20
 
-    *[^F832460_26_BJNR614410011BJNE001511123]
+    *[^F837982_25_BJNR614410011BJNE001512123]
    von A 3 (AS Straubing) über B 20 AS Straubing-Ost und über Ittlinger
         Straße, SR
         19, Borsigstraße und Schlesische Straße bis Schlesische Straße 225,
@@ -3760,7 +3971,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *   B 20
-[^F832460_27_BJNR614410011BJNE001511123]
+[^F837982_26_BJNR614410011BJNE001512123]
         DGF
         3
 
@@ -3803,7 +4014,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   B 22
         B 505
 
-    *   von A 3 (AS Pommersfelden) über B 505, B 22 und Gutenbergstraße bis
+    *   von A 3 (AS Pommersfelden) über B 505, B 22 und Gutenbergstraße bis
         Gutenbergstraße 24, 96050 Bamberg
 
 
@@ -3827,17 +4038,17 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 26
 
-    *   von A 3 (AS Aschaffenburg-Ost) über B 26, Schönbornstraße,
+    *   von A 3 (AS Aschaffenburg-Ost) über B 26, Schönbornstraße,
         Weichertstraße und Auhofstraße bis Auhofstraße 25, 63741 Aschaffenburg
 
 
 *    *   B 26
         B 469
-[^F832460_28_BJNR614410011BJNE001511123]
+[^F837982_27_BJNR614410011BJNE001512123]
         AB
         8
 
-    *   von A 3 (AS Stockstadt) über B 469, B 26, AB 8, Am Trieb, Ostring und
+    *   von A 3 (AS Stockstadt) über B 469, B 26, AB 8, Am Trieb, Ostring und
         Nordring bis Nordring 1, 63762 Großostheim
 
 
@@ -3911,7 +4122,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 85
         B 299
-[^F832460_29_BJNR614410011BJNE001511123]
+[^F837982_28_BJNR614410011BJNE001512123]
         AS
         35
         St 2040
@@ -3942,7 +4153,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 173
 
-    *   von A 9 (AS Naila/Selbitz) über B 173, Kronacher Straße und Am
+    *   von A 9 (AS Naila/Selbitz) über B 173, Kronacher Straße und Am
         Kalkofen bis Am Kalkofen 4, 95119 Naila
 
 
@@ -3950,7 +4161,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         St 2197
 
     *   von A 73 (AS Lichtenfels-Süd) über B 173, St 2197, Bamberger Straße,
-        Reundorfer Straße bis auf Höhe der 1. Oder 2. Einmündung Rudolf-
+        Reundorfer Straße bis auf Höhe der 1. oder 2. Einmündung Rudolf-
         Diesel-Straße und einschließlich Rudolf-Diesel-Straße, 96215
         Lichtenfels
 
@@ -3974,7 +4185,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 286
         St 2272
-[^F832460_30_BJNR614410011BJNE001511123]
+[^F837982_29_BJNR614410011BJNE001512123]
         SW
         3
 
@@ -3999,7 +4210,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *   B 287
-[^F832460_31_BJNR614410011BJNE001511123]
+[^F837982_30_BJNR614410011BJNE001512123]
         KG
         37
 
@@ -4018,7 +4229,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   B 289
         B 4
         B 303
-[^F832460_32_BJNR614410011BJNE001511123]
+[^F837982_31_BJNR614410011BJNE001512123]
         CO 13 neu
 
     *   von A 73 (AS Untersiemau) über B 289, B 4 bis AS Niederfüllbach, B
@@ -4029,7 +4240,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   B 289
         HO 43
 
-    *   von A 93 (AS Rehau-Süd) über B 289, HO 43, Christian-Heinrich-Sandler-
+    *   von A 93 (AS Rehau-Süd) über B 289, HO 43, Christian-Heinrich-Sandler-
         Straße bis Lamitzmühle 1, 95126 Schwarzenbach an der Saale
 
 
@@ -4041,10 +4252,10 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *   B 299
-[^F832460_33_BJNR614410011BJNE001511123]
+[^F837982_32_BJNR614410011BJNE001512123]
         LA
         26
-[^F832460_34_BJNR614410011BJNE001511123]
+[^F837982_33_BJNR614410011BJNE001512123]
         LA
         26
 
@@ -4054,7 +4265,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 299
         St 2550
-[^F832460_35_BJNR614410011BJNE001511123]
+[^F837982_34_BJNR614410011BJNE001512123]
         AÖ
         35
 
@@ -4093,7 +4304,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 299
 
-    *   von A 92 (AS Landshut-Nord) über B 299, Siemensstraße, Neidenburger
+    *   von A 92 (AS Landshut-Nord) über B 299, Siemensstraße, Neidenburger
         Straße und Ohmstraße bis Ohmstraße 2, 84030 Landshut
 
 
@@ -4105,7 +4316,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 300
 
-    *   von A 96 (AS Memmingen-Nord) über B 300, Europastraße, Teramostraße
+    *   von A 96 (AS Memmingen-Nord) über B 300, Europastraße, Teramostraße
         und Karatasstraße bis Karatasstraße 6, 87700 Memmingen
 
 
@@ -4119,22 +4330,28 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 300
 
-    *   von A 8 (AS Dasing) über B 300, Abfahrt zum Kreisverkehr – Ausfahrt
+    *   von A 8 (AS Dasing) über B 300, Abfahrt zum Kreisverkehr – Ausfahrt
         Neulwirth, Gemeindestraße, Gewerbepark Acht 300 und Carl-von-Linde-
         Straße bis Carl-von-Linde-Straße 5, 86551 Aichach
+
+
+*    *   B 533
+
+    *   von A 3 (AS Hengersberg) über B 533, St 2125 und Kunertstraße bis
+        Kunertstraße 1, 94469 Deggendorf-Seebach
 
 
 *    *   AIC 2
         St 2047
 
-    *   von B 300 auf Freisinger Straße (AIC 2), Donauwörther Straße (St
+    *   von B 300 auf Freisinger Straße (AIC 2), Donauwörther Straße (St
         2047), Hauptstraße (St 2047), Ziegeleistraße bis Ziegeleistraße 31,
         86551 Aichach
 
 
 *    *   B 301
         St 2350
-[^F832460_36_BJNR614410011BJNE001511123]
+[^F837982_35_BJNR614410011BJNE001512123]
         FS
         13
 
@@ -4146,7 +4363,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 301
 
-    *   von St 2584 (AS Hallbergmoos, Auffahrt B 301) über B 301 (Ismaninger
+    *   von St 2584 (AS Hallbergmoos, Auffahrt B 301) über B 301 (Ismaninger
         Straße), Ludwigstraße in Lindberghstraße, 85399 Hallbergmoos und
         zurück auf Ludwigstraße in Richtung Westen
 
@@ -4189,12 +4406,12 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 303
 
-    *   von A 93 (AS Marktredwitz-Nord) über Klepperstraße bis Klepperstraße
+    *   von A 93 (AS Marktredwitz-Nord) über Klepperstraße bis Klepperstraße
         2, 95615 Marktredwitz
 
 
 *    *   B 303
-[^F832460_37_BJNR614410011BJNE001511123]
+[^F837982_36_BJNR614410011BJNE001512123]
         WUN
         8
 
@@ -4209,7 +4426,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *   B 469
-[^F832460_38_BJNR614410011BJNE001511123]
+[^F837982_37_BJNR614410011BJNE001512123]
         MIL
         29
 
@@ -4222,7 +4439,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         St 2441
         St 2309
 
-    *   von B 469 (Ausbauende bei Klingenberg-Trennfurt) über St 2441, St 2309
+    *   von B 469 (Ausbauende bei Klingenberg-Trennfurt) über St 2441, St 2309
         und Industriestraße bis Industriestraße 28, 63920 Großheubach
 
 
@@ -4234,9 +4451,9 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 471
         St 2345
-        St 2045
+        St 2054
 
-    *   von A8 (AS Dachau/Fürstenfeldbruck) über B 471, St 2345, St 2045,
+    *   von A8 (AS Dachau/Fürstenfeldbruck) über B 471, St 2345, St 2054,
         Fraunhoferstraße und Liebigstraße bis Liebigstraße 18, 82256
         Fürstenfeldbruck
 
@@ -4265,13 +4482,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 471
 
-    *   von A 9 (AS Garching Süd) über B 471, Zeppelinstraße und Dieselstraße
+    *   Von A 9 (AS Garching Süd) über B 471, Zeppelinstraße und Dieselstraße
         bis Dieselstraße 12, 85748 Garching bei München
 
 
 *    *   B 471
 
-    *   von A 9 (AS Garching Süd) über B 471 und Zeppelinstraße bis
+    *   Von A 9 (AS Garching Süd) über B 471 und Zeppelinstraße bis
         Zeppelinstraße 39, 85748 Garching bei München
 
 
@@ -4282,7 +4499,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 512
         St 2110
-[^F832460_39_BJNR614410011BJNE001511123]
+[^F837982_38_BJNR614410011BJNE001512123]
         PA
         7
 
@@ -4334,14 +4551,14 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   St 2021
 
-    *   von A 8 (AS Oberelchingen) über Autobahnzubringer (G 548),
+    *   von A 8 (AS Oberelchingen) über Autobahnzubringer (G 548),
         Hauptstraße, St 2021, Weißinger Straße und Gewerbestraße bis
         Gewerbestraße 6a, 89275 Elchingen
 
 
 *    *   St 2021
 
-    *   von LG Baden-Württemberg/Bayern über St 2021 und Glockeraustraße bis
+    *   von LG Baden-Württemberg/Bayern über St 2021 und Glockeraustraße bis
         Glockeraustraße 20, 89275 Elchingen
 
 
@@ -4379,7 +4596,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   St 2031
 
-    *   von A 7 (AS Altenstadt) über St 2031, Memminger Straße und
+    *   von A 7 (AS Altenstadt) über St 2031, Memminger Straße und
         Illertalstraße bis Illertalstraße 2, 89281 Altenstadt
 
 
@@ -4400,13 +4617,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   St 2043
 
-    *   von B 16 (AS Neuburg-Zell) über St 2043, Grünauer Straße und
+    *   von B 16 (AS Neuburg-Zell) über St 2043, Grünauer Straße und
         Ruhrstraße bis Ruhrstraße 13, 86633 Neuburg an der Donau
 
 
 *    *   St 2045
 
-    *   von A9 (AS Pfaffenhofen/Ilm) über St 2045 und Carl-Benz-Straße bis
+    *   von A 9 (AS Pfaffenhofen/Ilm) über St 2045 und Carl-Benz-Straße bis
         Carl-Benz-Straße 3, 85301 Schweitenkirchen
 
 
@@ -4419,7 +4636,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   St 2053
 
-    *   von A 9 (AS Eching) über St 2053, Oskar-von-Miller-Straße und
+    *   von A 9 (AS Eching) über St 2053, Oskar-von-Miller-Straße und
         Dieselstraße bis Dieselstraße 37, 85386 Eching
 
 
@@ -4487,7 +4704,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   St 2074
         St 2111
 
-    *   von A 92 (AS Dingolfing-Mitte) über St 2111, St 2074 und
+    *   von A 92 (AS Dingolfing-Mitte) über St 2111, St 2074 und
         Industriestraße bis Industriestraße 5, 84130 Dingolfing
 
 
@@ -4499,24 +4716,24 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   St 2082
 
-    *   von A 94 (AS Feldkirchen-West) über Ottendichler Straße und
+    *   von A 94 (AS Feldkirchen-West) über Ottendichler Straße und
         Hofbräuallee bis Hofbräuallee 1, 81829 München
 
 
 *    *   St 2082
 
-    *   von A 99 (AS Kirchheim) über St 2082 und Eichendorffstraße bis
-        Eichendorffstraße Postfrachtzentrum, 85609 Aschheim
+    *   von A 99 (AS Kirchheim) über St 2082 und Eichendorffstraße bis
+        Eichendorffstraße Postfrachtzentrum 85609 Aschheim
 
 
 *    *   St 2082
 
-    *   von A 99 (AS Kirchheim) über St 2082, Eichendorffstraße und
+    *   von A 99 (AS Kirchheim) über St 2082, Eichendorffstraße und
         Uhlandstraße, bis Uhlandstraße 15, 85609 Aschheim
 
 
 *    *   St 2084
-[^F832460_40_BJNR614410011BJNE001511123]
+[^F837982_39_BJNR614410011BJNE001512123]
         ED
         5
 
@@ -4526,9 +4743,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   St 2095
 
-    *   von A 8 (AS Bergen) über St 2095, Adelholzener Straße und St.-Primus-
-        Straße bis
-        St.-Primus-Straße                        1-5, 83313 Siegsdorf
+    *   von A 8 (AS Bergen) über St 2095, Adelholzener Straße und St.-Primus-
+        Straße bis St.-Primus-Straße 1 – 5, 83313 Siegsdorf
 
 
 *    *   St 2095
@@ -4570,7 +4786,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   St 2111
 
-    *   von A 92 (AS Dingolfing-Mitte) über St 2111, Brumather Straße und den
+    *   von A 92 (AS Dingolfing-Mitte) über St 2111, Brumather Straße und den
         westlichen Ausfahrtsast zu Tor 2 und Werkstraße bis Tor 2, 84130
         Dingolfing
 
@@ -4578,7 +4794,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   St 2111
         DGF 13
 
-    *   von A 92 (AS Dingolfing-Mitte) über St 2111, DGF 13 und Tundinger
+    *   von A 92 (AS Dingolfing-Mitte) über St 2111, DGF 13 und Tundinger
         Straße bis Gewerbegebiet Unterhollerau, 84164 Moosthenning
 
 
@@ -4586,14 +4802,14 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         St 2327
         DGF 15
 
-    *   von A 92 (AS Dingolfing/Ost) über DGF 15, St 2327, DGF 15, St 2111 und
+    *   von A 92 (AS Dingolfing/Ost) über DGF 15, St 2327, DGF 15, St 2111 und
         Ludwig-Girnghuber-Straße bis Ludwig-Girnghuber-Straße 1, 84163
         Marklkofen
 
 
 *    *   St 2114
 
-    *   von A 92 (AS Pilsting-Großköllnbach) über St 2114 und Industriegebiet
+    *   von A 92 (AS Pilsting-Großköllnbach) über St 2114 und Industriegebiet
         Rossweide bis Rossweide 5, 94431 Pilsting
 
 
@@ -4668,7 +4884,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *   St 2223
-[^F832460_41_BJNR614410011BJNE001511123]
+[^F837982_40_BJNR614410011BJNE001512123]
         AN
         12
 
@@ -4683,7 +4899,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *   St 2238
-[^F832460_42_BJNR614410011BJNE001511123]
+[^F837982_41_BJNR614410011BJNE001512123]
         WEN
         9
 
@@ -4694,7 +4910,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   St 2240
         St 2236
-[^F832460_43_BJNR614410011BJNE001511123]
+[^F837982_42_BJNR614410011BJNE001512123]
         NM
         9
 
@@ -4711,7 +4927,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   St 2244
 
-    *   von B 22/B 505 (AS Bamberg-Süd) über St 2244, Nordring, Siemensstraße
+    *   von B 22/B 505 (AS Bamberg-Süd) über St 2244, Nordring, Siemensstraße
         bis Siemensstraße 19, 96129 Strullendorf
 
 
@@ -4744,7 +4960,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   St 2291
 
-    *   von A 7 (AS Bad Kissingen/Oberthulba) über St 2291 (AS Gewerbegebiet
+    *   von A 7 (AS Bad Kissingen/Oberthulba) über St 2291 (AS Gewerbegebiet
         Oberthulba/Albertshausen) und Häuserschlag bis Häuserschlag 1, 97688
         Bad Kissingen
 
@@ -4765,7 +4981,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   St 2335
         EI 43
-[^F832460_44_BJNR614410011BJNE001511123]
+[^F837982_43_BJNR614410011BJNE001512123]
         IN
         5
         IN 19
@@ -4780,7 +4996,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         EI 18
         EI 43
 
-    *   von A 9 (AS Lenting) über St 2335, EI 43, EI 18, Hepberger Straße,
+    *   von A 9 (AS Lenting) über St 2335, EI 43, EI 18, Hepberger Straße,
         Ettinger Straße und Obere Marktstraße bis Obere Marktstraße 12, 85080
         Gaimersheim
 
@@ -4820,20 +5036,19 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   St 2368
 
-    *   von A 995 (AS Oberhaching) über St 2368, Raiffeisenallee und
+    *   von A 995 (AS Oberhaching) über St 2368, Raiffeisenallee und
         Kolpingring, 82041 Oberhaching
 
 
 *    *   St 2419
-[^F832460_45_BJNR614410011BJNE001511123]
+[^F837982_44_BJNR614410011BJNE001512123]
         NEA
         49
         B 13
         St 2252
 
-    *   von A 7 (AS Uffenheim-Langensteinach) über St 2419, NEA 49, B 13,
-        St 2252 und Buchheimer Straße bis Buchheimer Straße 4, 91465
-        Ergersheim
+    *   von A 7 (AS Uffenheim-Langensteinach) über St 2419, NEA 49, B 13, St
+        2252 und Buchheimer Straße bis Buchheimer Straße 4, 91465 Ergersheim
 
 
 *    *   St 2443
@@ -4851,7 +5066,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   St 2580
         St 2584
-        ED 5
+        ED
+        5
 
     *   von A 92 (AS Erding) über St 2580, St 2584 und ED 5 und Eichenstraße
         bis Eichenstraße 2, 85445 Oberding/Schwaig
@@ -4859,7 +5075,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   St 2580
 
-    *   von A 92 (AS Erding) über St 2580, Dachauer Straße und Am Kletthamer
+    *   von A 92 (AS Erding) über St 2580, Dachauer Straße und Am Kletthamer
         Feld bis Am Kletthamer Feld 17, 85435 Erding
 
 
@@ -4924,7 +5140,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *   AIC 25
-[^F832460_46_BJNR614410011BJNE001511123]
+[^F837982_45_BJNR614410011BJNE001512123]
         As
         3
         As 25
@@ -4943,11 +5159,11 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   As 6
 
-    *   von B 17 (AS Augsburg-Göggingen) über As 6 und Kurt-Bösch-Straße bis
+    *   von B 17 (AS Augsburg-Göggingen) über As 6 und Kurt-Bösch-Straße bis
         Kurt-Bösch-Straße 12, 86199 Augsburg
 
 
-*    *[^F832460_47_BJNR614410011BJNE001511123]
+*    *[^F837982_46_BJNR614410011BJNE001512123]
    BA
         1
 
@@ -4961,7 +5177,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Industriestraße 6, 84130 Dingolfing (BMW Werk 2.4, Tor 5)
 
 
-*    *[^F832460_48_BJNR614410011BJNE001511123]
+*    *[^F837982_47_BJNR614410011BJNE001512123]
    DON 29
 
     *   von B 2 (AS Donauwörth-Nordheim, aus bzw. zurück in Fahrtrichtung
@@ -4981,7 +5197,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Niederaichbach
 
 
-*    *[^F832460_49_BJNR614410011BJNE001511123]
+*    *[^F837982_48_BJNR614410011BJNE001512123]
    LL
         9
 
@@ -4990,7 +5206,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         86899 Landsberg
 
 
-*    *[^F832460_50_BJNR614410011BJNE001511123]
+*    *[^F837982_49_BJNR614410011BJNE001512123]
    M
         1
 
@@ -4998,7 +5214,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Weißenfelder Straße 1, 85551 Kirchheim-Heimstetten
 
 
-*    *[^F832460_51_BJNR614410011BJNE001511123]
+*    *[^F837982_50_BJNR614410011BJNE001512123]
    MM
         30
 
@@ -5013,7 +5229,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Straße 100, 90451 Nürnberg
 
 
-*    *   N1
+*    *   N 1
 
     *   von A 73 (AS Nürnberg-Königshof (Hafen Süd)) über N 1 (Marthweg),
         Wiener Straße, Hamburger Straße, Koperstraße, Triester Straße in
@@ -5034,49 +5250,55 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Nürnberg
 
 
-*    *[^F832460_52_BJNR614410011BJNE001511123]
+*    *[^F837982_51_BJNR614410011BJNE001512123]
    NU
         14
         NU 9
 
-    *   von A 7 (AS Vöhringen) über NU 14 und NU 9 (Emershofer Straße) bis
+    *   von A 7 (AS Vöhringen) über NU 14 und NU 9 (Emershofer Straße) bis
         Emershofer Straße 10, 89269 Vöhringen
+
+
+*    *   NU 14
+
+    *   Von A 7 (AS Vöhringen) über NU 14 (Illerberger Straße) und
+        Daimlerstraße bis Daimlerstraße 39, 89264 Weißenhorn
 
 
 *    *   R 5
 
-    *   von Rosenhofer Straße, Neutraubling, über Schlossstraße, R 5,
+    *   von Rosenhofer Straße, Neutraubling, über Schlossstraße, R 5,
         Römerstraße bis Römerstraße 3, 93096 Mintraching
 
 
 *    *   R 45
 
-    *   von B 15n (AS Schierling-Süd) über R 45, Ludwig-Erhard-Straße bis
+    *   von B 15n (AS Schierling-Süd) über R 45, Ludwig-Erhard-Straße bis
         Ludwig-Erhard-Straße 1, 84069 Schierling
 
 
-*    *[^F832460_53_BJNR614410011BJNE001511123]
+*    *[^F837982_52_BJNR614410011BJNE001512123]
    RH
         35
         St 2237
 
-    *   von A 9 (AS Allersberg) über RH 35, St 2237, Allersberger Straße,
+    *   von A 9 (AS Allersberg) über RH 35, St 2237, Allersberger Straße,
         Norisstraße und Gildestraße bis Gildestraße 17, 91154 Roth
 
 
 *    *   WUN 12
 
-    *   von A 93 (AS Höchstädt i. Fichtelgebirge) über WUN 12 und
+    *   von A 93 (AS Höchstädt i. Fichtelgebirge) über WUN 12 und
         Bahnhofstraße bis Bahnhofstraße 48, 95186 Höchstädt i. Fichtelgebirge
 
 
-*    *[^F832460_54_BJNR614410011BJNE001511123]
+*    *[^F837982_53_BJNR614410011BJNE001512123]
    WUN 14
 
-    *[^F832460_55_BJNR614410011BJNE001511123]
+    *[^F837982_54_BJNR614410011BJNE001512123]
    von A 93 (AS Wunsiedel/Rathaushütte), WUN 14 (bis Abschnitt 40,
         Station 7,5), Ortsstraße
-[^F832460_56_BJNR614410011BJNE001511123]
+[^F837982_55_BJNR614410011BJNE001512123]
         (20 m ab WUN 14) und Straße
         (50 m ab Ortsstraße) Marktredwitz bis Grundstückseinfahrt
         Logistikzentrum Fa. EDEKA in 95615 Marktredwitz
@@ -5089,14 +5311,14 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   von A 8 (AS Neusäß) über Hirblinger Straße und Nürnberger Straße bis
+    *   von A 8 (AS Neusäß) über Hirblinger Straße und Nürnberger Straße bis
         Güterverkehrszentrum Augsburg, Nürnberger Straße 4, 86156 Augsburg
 
 
 *    *
-    *   von A8 (AS Augsburg – Ost) über B2 (Mühlhauser Straße), Bürgermeister-
-        Wegele-Straße, Mayrstraße, Ulstettstraße bis Ulstettstraße 9, 86167
-        Augsburg
+    *   von A 8 (AS Augsburg – Ost) über B2 (Mühlhauser Straße),
+        Bürgermeister-Wegele-Straße, Mayrstraße, Ulstettstraße bis
+        Ulstettstraße 9, 86167 Augsburg
 
 
 *    *
@@ -5131,12 +5353,12 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   von A 7 (AS Gramschatzer Wald) über Kreuzstraße, Erbshausener Straße
+    *   von A 7 (AS Gramschatzer Wald) über Kreuzstraße, Erbshausener Straße
         und Am Wiesenweg bis Am Wiesenweg 11, 97262 Hausen
 
 
 *    *
-    *   von B 2 (AS Asbach-Bäumenheim) über Mertinger Straße und Fendtstraße
+    *   von B 2 (AS Asbach-Bäumenheim) über Mertinger Straße und Fendtstraße
         bis Fendtstraße 1, 86663 Asbach-Bäumenheim
 
 
@@ -5186,7 +5408,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   von A 70 (AS Schweinfurt-Hafen) über Europa-Allee und Amsterdamstraße
+    *   von A 70 (AS Schweinfurt-Hafen) über Europa-Allee und Amsterdamstraße
         bis Amsterdamstraße 6, 97424 Schweinfurt
 
 
@@ -5202,8 +5424,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   von A 9 (AS München-Frankfurter Ring) auf Frankfurter Ring, Moosacher
-        Straße, Riesenfeldstraße bis Riesenfeldstraße 87, 80809 München
+    *   von A 9 (AS München-Frankfurter Ring) auf Frankfurter Ring, Moosacher
+        Straße, Riesenfeldstraße, bis Riesenfeldstraße 87, 80809 München
 
 
 *    *
@@ -5214,7 +5436,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *
     *   von B 13 (AS Bernhardswinden/Brodswinden) in Richtung Osten über
-        Robert-Bosch-Straße bis Robert-Bosch-Straße 3, 91522 Ansbach
+        Robert-Bosch-Straße bis Robert-Bosch-Straße 3, 91522Ansbach
 
 
 *    *
@@ -5223,8 +5445,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   von A3 (AS Regensburg Ost) über Rathenaustraße und Kirchhoffstrasse
-        bis Kirchhoffstrasse 8, 93055 Regensburg
+    *   von A 3 (AS Regensburg Ost) über Rathenaustraße und Kirchhoffstraße
+        bis Kirchhoffstraße 8, 93055 Regensburg
 
 
 *    *
@@ -5234,7 +5456,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   von A 9 (AS Bayreuth-Nord) über Bindlacher Allee, Bindlacher Straße,
+    *   von A 9 (AS Bayreuth-Nord) über Bindlacher Allee, Bindlacher Straße,
         Weiherstraße, Riedingerstraße, Dr.-Hans-Frisch-Straße, Weiherstraße
         bis Weiherstraße 2a, 95448 Bayreuth (nur in beschriebener
         Fahrtrichtung)
@@ -5270,18 +5492,18 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   von A6 (AS Nürnberg-Langwasser) über Gleiwitzer Straße, Am Tower bis
+    *   von A 6 (AS Nürnberg-Langwasser) über Gleiwitzer Straße, Am Tower bis
         Am Tower 10, 90475 Nürnberg
 
 
 *    *
-    *   von A 99 (AS München-Lochhausen) über Lochhausener Straße,
+    *   von A 99 (AS München-Lochhausen) über Lochhausener Straße,
         Mühlangerstraße und Mälzereistraße bis Mälzereistraße 31, 81249
         München
 
 
 *    *
-    *   Von A 9 (AS Garching Nord) über Dieselstraße bis Dieselstraße 12,
+    *   Von A 9 (AS Garching Nord) über Dieselstraße bis Dieselstraße 12,
         85748 Garching bei München
 
 
@@ -5315,14 +5537,14 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   von B 96 (AS Oranienburg-Süd) über Kommunalstraße Birkenallee, 16515
+    *   von B 96 (AS Oranienburg-Süd) über Kommunalstraße Birkenallee, 16515
         Oranienburg, Hans-Grade-Straße bis Hausnummer 1 (Fuhrbetrieb Fromm
         GmbH)
 
 
 *    *   Gemeindestraße
 
-    *   von B 96 (AS Oranienburg-Süd) über Kommunalstraße Birkenallee, 16515
+    *   von B 96 (AS Oranienburg-Süd) über Kommunalstraße Birkenallee, 16515
         Oranienburg, Flugpionierstraße 1 (Hermes)
 
 
@@ -5348,6 +5570,12 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
     *   Gemeinde 14979 Großbeeren: von Hauptstraße über Kreisverkehr (Berliner
         Straße) in Straße Am Lilograben bis Hausnummer 12
+
+
+*    *   Gemeindestraße
+
+    *   Gemeinde 14979 Großbeeren: 2. Abzweig Osdorfer Ring von Hauptstraße
+        bis Osdorfer Ring, Hausnummer 10
 
 
 *    *   L 40
@@ -5427,9 +5655,26 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   B 1
         Gemeindestraße
 
-    *   von AS Berlin-Hellersdorf (BAB 10) über B1 Richtung Tasdorf bis
+    *   von AS Berlin-Hellersdorf (BAB 10) über B 1 Richtung Tasdorf bis
         Einfahrt Industriestraße (15370 Fredersdorf-Vogelsdorf), diese bis
         Industriestraße 13 (Hermes) und zurück
+
+
+*    *   B 1
+        Gemeindestraße
+
+    *   von AS Berlin-Hellersdorf (BAB 10) über B 1 Richtung Berlin bis
+        Einfahrt Gewerbestraße (15366 Dahlwitz-Hoppegarten); Gewerbestraße bis
+        Knotenpunkt Industriestraße; diese bis Grundstück Industriestraße 1
+        (UPS Access Point)
+
+
+*    *   Landesstraße 339
+        Gemeindestraße
+
+    *   Landesstraße 339; Neuer Hönower Weg (15366 Dahlwitz-Hoppegarten) von B
+        1 bis Knotenpunkt Industriestraße; diese bis Grundstück
+        Industriestraße 1 (UPS Access Point)
 
 
 
@@ -5530,7 +5775,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Apelt-Straße 90:
         Allerkai, Hermann-Funk-Straße, Hemelinger Autobahnzubringer, A 1 (AS
         56 Arsten) (28309), Autobahnzubringer Arsten (28279), Neuenlander
-        Straße/B 6 (28277), Georg-Wulf-Straße (28199), A 281 bis AS
+        Straße/B 6 (28277), Georg-Wulf-Straße (28199), A 281 bis AS
         Woltmershausen Reedeich, Abfahrt in Richtung Reedeich Nord, Senator-
         Apelt-Straße bis BLG (28197)
 
@@ -5540,8 +5785,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Straße bis BLG Senator-Apelt-Straße 90:
         Allerkai, Hemelinger Hafendamm, Weser-Ems-Straße, Walter-Jacobs-
         Straße, Europaallee, A 1 (AS 55 Bremen-Hemelingen), A 1 (AS 56 Arsten)
-        (28309), Autobahnzubringer Arsten (28279), Neuenlander Straße/B 6
-        (28277), Georg-Wulf-Straße (28199), A 281 bis AS Woltmershausen
+        (28309), Autobahnzubringer Arsten (28279), Neuenlander Straße/B 6
+        (28277), Georg-Wulf-Straße (28199), A 281 bis AS Woltmershausen
         Reedeich, Abfahrt in Richtung Reedeich Nord, Senator-Apelt-Straße bis
         BLG (28197)
 
@@ -5563,14 +5808,14 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   Von E22/A1 Ausfahrt 55 Bremen-Hemelingen (28309) in Richtung Bremen-
+    *   Von E 22/A 1 Ausfahrt 55 Bremen-Hemelingen (28309) in Richtung Bremen-
         Hemelingen/Mercedes-Benz/Hansalinie, Autobahnzubringer Hemelingen;
         Europaallee, Anton-Tucher-Straße bis Ludwig-von-Kapff-Straße 1
         (Deutsche Post Paketzentrum Bremen Hemelingen)
 
 
 *    *
-    *   Von E22/A1 Ausfahrt 55 Bremen-Hemelingen (28309) in Richtung Bremen-
+    *   Von E 22/A 1 Ausfahrt 55 Bremen-Hemelingen (28309) in Richtung Bremen-
         Hemelingen/Mercedes-Benz/Hansalinie, Autobahnzubringer Hemelingen;
         Europaallee bis Friedrich-List-Str. 5
 
@@ -5580,6 +5825,26 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         (28307), Oyterdamm (28876), A 27 AS Sebaldsbrück und zurück über
         Oyterdamm, Osterholzer Heerstraße, Hans-Bredow-Straße, Heinz-Kerneck-
         Straße, Hans-Bredow-Straße 62
+
+
+*    *
+    *   Autobahn A 1 AS 55 Bremen-Hemelingen (28309) in Richtung Bremen-
+        Hemelingen, weiter auf Autobahnzubringer Hemelingen, Auffahrt Richtung
+        Mahndorf/Arbergen/Fähre/Hemelingen, links abbiegen auf
+        Autobahnzubringer Hemelingen, geradeaus weiter auf Zum Weserhafen
+        Hemelingen, rechts abbiegen auf Hemelinger Hafendamm, links abbiegen
+        und auf Hemelinger Hafendamm bleiben, rechts halten auf Weser-Ems-
+        Straße, links abbiegen zu, Weser-Ems-Straße 2 – 4 (Robert-Bosch
+        Automotive)
+
+
+*    *
+    *   Weser-Ems-Straße 2 – 4 (Robert-Bosch Automotive), rechts abbiegen auf
+        Weser-Ems-Straße, links abbiegen auf Hemelinger Hafendamm, rechts
+        abbiegen, um auf Hemelinger Hafendamm zu bleiben in Richtung Autobahn
+        A 1, rechts abbiegen und auf Autobahnzubringer Hemelingen fahren,
+        rechts abbiegen auf Autobahn A 1 AS 55 Bremen-Hemelingen (28309) und
+        auf A 1 auffahren.
 
 
 
@@ -6179,7 +6444,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 3176
 
-    *   von AS Hünfeld Schlitz/A 7 bis Anschluss Fraurombacher Straße, 36110
+    *   von AS Hünfeld Schlitz/A 7 bis Anschluss Fraurombacher Straße, 36110
         Schlitz (Fraurombach)
 
 
@@ -6275,7 +6540,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Marie-Curie-Straße
 
-    *   von B 44 bis Hausnummer 1 und 5, 64579 Gernsheim
+    *   von B 44 bis Hausnummer 1 und 5,64579 Gernsheim
 
 
 *    *   Mönchhofallee
@@ -6355,7 +6620,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Straße)
 
 
-*    *   L 3001 (Ernst-Heinkel-Straße)
+*    *   L 3001
+        (Ernst-Heinkel-Straße)
 
     *   von B 8 bis Anschluss Adam-Opel-Straße, 60314 Frankfurt am Main
 
@@ -6451,7 +6717,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
     *   bis Hausnummer 26, 63450 Hanau
 
 
-*    *   L 3430 (Hanauer Straße)
+*    *   L 3430
+        (Hanauer Straße)
 
     *   von B 27 bis Anschluss Eschengrund, 36124 Eichenzell
 
@@ -6512,8 +6779,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   L 3236
         (Marie-Curie-Straße)
 
-    *   von AS Kassel-Industriepark/A 49 bis Anschluss Falderbaumstraße, 34123
-        Kassel
+    *   von AS Kassel-Industriepark/A 49 bis Anschluss Falderbaumstraße,
+        34123 Kassel
 
 
 *    *   Falderbaumstraße
@@ -6614,14 +6881,14 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 8
         (Ratswegkreisel,
-        Ratswegkreisel-
-        brücke)
+        Ratswegkreiselbrücke)
 
     *   von AS Frankfurt-Ost bis Anschluss K 818 (Hanauer Landstraße), 60314
         Frankfurt
 
 
-*    *   K 818 (Hanauer Landstraße)
+*    *   K 818
+        (Hanauer Landstraße)
 
     *   von Ratswegkreisel bis Anschluss Osthafenplatz, 60314 Frankfurt
 
@@ -6632,7 +6899,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Betriebsgelände der Firma Raab Karcher, 60314 Frankfurt
 
 
-*    *   L 3316 (Grifter Straße)
+*    *   L 3316
+        (Grifter Straße)
         Lange Heideteile
 
     *   aus Fahrtrichtung Süden in Fahrtrichtung Norden:
@@ -6654,8 +6922,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Hungener Straße
 
-    *   von B 457 bis Einfahrt zum Firmengelände „Wayfair“ (gegenüber Carl-
-        Benz-Ring), 35423 Lich
+    *   von B 457 bis Einfahrt zum Firmengelände „Wayfair“
+        (gegenüber Carl-Benz-Ring), 35423 Lich
 
 
 *    *   L 3283
@@ -6693,6 +6961,22 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
     *   Vom Grundstück Gutenbergstraße 18, 64331 Weiterstadt auf
         Gutenbergstraße – „Am Dornbusch“ – Waldstraße – Dr. Otto-Röhm-Straße –
         B 42 – zur AS Weiterstadt/A 5 (nur in beschriebener Fahrtrichtung)
+
+
+*    *   B 47
+        LG RP/HE
+
+    *   B 47 ab LG RP/HE bis Ausfahrt B 44 Ri Bürstadt – B 44 bis Abfahrt
+        links Ri Hofheim/Bobstadt/Bü-Nord) – im Kreisel 2. Ausfahrt
+        (Mannheimer Str.) – nächste Str. links einbiegen – 1. Str. rechts
+        einbiegen, bis zur Biogasanlage 3 (Einfahrt Firmengelände Rhein-
+        Neckar-Pilze GmbH), 68642 Bürstadt und gleiche Strecke zurück
+
+
+*    *   L3290 (Niederkleiner Str.)
+
+    *   Rheinstraße 34 – rechts L 3290 (Niederkleiner Str.) – Kreisel zur
+        Auffahrt A49 – AS Stadtallendorf – und zurück.
 
 
 
@@ -6803,7 +7087,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 35
 
-    *[^F832460_57_BJNR614410011BJNE001511123]
+    *[^F837982_56_BJNR614410011BJNE001512123]
    von NB
         37, Usedomer Straße bis B 96, 17033 Neubrandenburg
 
@@ -6835,7 +7119,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 191
 
-    *[^F832460_58_BJNR614410011BJNE001511123]
+    *[^F837982_57_BJNR614410011BJNE001512123]
    von A 19 (AS Kavelstorf) bis LRO
         19, 18196 Dummerstorf
 
@@ -6874,7 +7158,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   NB 35
 
     *   Steinstraße, 17036 Neubrandenburg: von Fritscheshofer Straße, 17036
-        Neubrandenburg, bis Gneisstraße, 17036 Neubrandenburg
+        Neubrandenburg, bis Gneisstraße, 17036 Neubrandenburg)
 
 
 *    *   NB 35
@@ -6889,7 +7173,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Neubrandenburg
 
 
-*    *[^F832460_59_BJNR614410011BJNE001511123]
+*    *[^F837982_58_BJNR614410011BJNE001512123]
    NWM
         34
 
@@ -6916,7 +7200,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Stadt Crivitz: Parchimer Straße von Abzweig B 321 bis Abzweig
+    *   Stadt Crivitz: Parchimer Straße von Abzweig B 321 bis Abzweig
         Gemeindestraße Gewerbeallee
 
 
@@ -6964,7 +7248,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   Gemeindestraße
 
     *   Gemeinde Dummerstorf: Am Weidenbruch, 18196 Dummerstorf: von Am
-        Weidenbruch 2, 18196 Dummerstorf, bis L39
+        Weidenbruch 2, 18196 Dummerstorf, bis L 39
 
 
 *    *   Gemeindestraße
@@ -7096,9 +7380,9 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
     *   Birkenallee, 17213 Malchow
 
 
-*    *   Gemindestraße
+*    *   Gemeindestraße
 
-    *   Gemeinde Nossentiner Hütte, Dorfstraße: vom Abzweig L 20 (Dorfstraße)
+    *   Gemeinde Nossentiner Hütte, Dorfstraße: vom Abzweig L 20 (Dorfstraße)
         bis zur Hausnummer 7
 
 
@@ -7223,7 +7507,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   Gemeindestraße
 
     *   Südring, 18059 Rostock: von Erich-Schlesinger-Straße, 18059 Rostock,
-        bis L 132 (Nobelstraße), 18059 Rostock
+        bis L 132 (Nobelstraße), 18059 Rostock
 
 
 *    *   Gemeindestraße
@@ -7339,7 +7623,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Alter Wölzower Weg, 19243 Wittenburg: von L 04 bis Rudolf-Diesel-
+    *   Alter Wölzower Weg, 19243 Wittenburg: von L 04 bis Rudolf-Diesel-
         Straße, 19243 Wittenburg
 
 
@@ -7352,13 +7636,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   Gemeindestraße
 
     *   Siemensallee, 17489 Greifswald: von Siemensallee 1, 17489 Greifswald,
-        über L35 bis A 20 (AS Gützkow)
+        über L 35 bis A 20 (AS Gützkow)
 
 
 *    *   Gemeindestraße
 
     *   Bürgerseeweg, 17235 Neustrelitz: von Bürgerseeweg 27, 17235
-        Neustrelitz, über B198 bis B96
+        Neustrelitz, über B 198 bis B 96
 
 
 *    *   Gemeindestraße
@@ -7370,24 +7654,25 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   Gemeindestraße
 
     *   Schwaaner Chaussee, 18209 Bad Doberan: von Schwaaner Chaussee 1, 18209
-        Bad Doberan über L13 bis A20 (AS Bad Doberan)
+        Bad Doberan über L 13 bis A 20 (AS Bad Doberan)
 
 
 *    *   Gemeindestraße
 
     *   Ziegeleiwiese, 18273 Güstrow: von Ziegeleiwiese 5, 18273 Güstrow über
-        B103, L14 bis A19 (AS Glasewitz)
+        B 103, L 14 bis A 19 (AS Glasewitz)
 
 
 *    *   Gemeindestraße
 
-    *   Zum Fährterminal, auch über Am Seehafen und Ost-West-Straße
+    *   Zur großen Heide, 19372 Spornitz: von Zur großen Heide 4, 19372
+        Spornitz bis B 191
 
 
 *    *   Gemeindestraße
 
-    *   Gemeinde 17039 Sponholz, Gewerbegebiet: vom Abzweig B 197 (Anklamer
-        Straße) bis zur Hausnummer 8
+    *   Südring 1, 19243 Wittenburg: von Südring 1, 19243 Wittenburg bis A 24
+        (AS Wittenburg)
 
 
 
@@ -7413,13 +7698,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 845
 
-    *   von A 1 (AS Lohne/Dinklage) über L 845, Dinklager Ring, Kreisverkehr,
-        L 861 bis Daimlerstraße, 49413 Dinklage
+    *   von A 1 (AS Lohne/Dinklage) über L 845, Dinklager Ring, Kreisverkehr,
+        L 861 bis Daimlerstraße, 49413 Dinklage
 
 
 *    *   L 845
 
-    *   von Daimlerstraße, Lohne, über Langweger Straße, L 845 (Dinklager
+    *   von Daimlerstraße, Lohne, über Langweger Straße, L 845 (Dinklager
         Straße) bis Brandstraße, 49393 Lohne
 
 
@@ -7471,7 +7756,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 68
 
-    *   von A 1 (AS Osnabrück-Nord) über B 68, Abfahrt Achmer Penter Knapp,
+    *   von A 1 (AS Osnabrück-Nord) über B 68, Abfahrt Achmer Penter Knapp,
         links auf Osnabrückerstraße, Achmerstraße, Verlängerung Langestraße,
         links auf Westerkappelnerstraße bis Robert-Bosch-Straße, 49565
         Bramsche
@@ -7479,14 +7764,14 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 68
 
-    *   von A 1 (AS Osnabrück-Nord) über B 68 (Verlängerung Bramscher Straße),
+    *   von A 1 (AS Osnabrück-Nord) über B 68 (Verlängerung Bramscher Straße),
         weiter auf Hansastraße, rechts auf Weserstraße und rechts auf
         Hafenstraße bis Elbestraße 1, 49090 Osnabrück
 
 
 *    *   B 68
 
-    *   von A 1 (AS Osnabrück-Nord) über B 68, Fürstenauer Weg, Brückenstraße
+    *   von A 1 (AS Osnabrück-Nord) über B 68, Fürstenauer Weg, Brückenstraße
         bis Betriebsgrundstück Fürstenauer Weg 68, 49090 Osnabrück
 
 
@@ -7557,7 +7842,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   L 843
         B 69
 
-    *   von A 1 (AS Vechta) über L 843 (Vechtaer Straße), B 69, Oldenburger
+    *   von A 1 (AS Vechta) über L 843 (Vechtaer Straße), B 69, Oldenburger
         Straße, Buchholzstraße bis Buchholzstraße 42, 49377 Vechta
 
 
@@ -7622,8 +7907,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   B 522
         L 190
 
-    *   von A 2 (AS Hannover/Langenhagen) über B 522, Flughafenstraße und
-        L 190 (Wagenzellerstraße) bis Rehkamp, 30853 Langenhagen
+    *   von A 2 (AS Hannover/Langenhagen) über B 522, Flughafenstraße und L
+        190 (Wagenzellerstraße) bis Rehkamp, 30853 Langenhagen
 
 
 *    *   B 214
@@ -7678,6 +7963,18 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *
     *   von A 1 (AS Oyten) über Achimer Straße, An der Autobahn bis
         Lübkemannstraße 18, 28876 Oyten
+
+
+*    *   L 167
+        K 2
+
+    *   von A 1 (AS Oyten) über L 167, K 2 bis Zum Bahnhof, 28876 Oyten
+
+
+*    *   L 167
+
+    *   von A 1 (AS Oyten) über L 167, Marie-Curie-Straße bis Industriegebiet
+        Oyten, 28876 Oyten
 
 
 *    *   L 168
@@ -7817,8 +8114,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 522
 
-    *   von A 2 (AS Langenhagen) über B 522 und L  382 (Langenhagener Straße),
-        L 380 (Hannoversche Straße) bis Hansastraße (Firma Schenker),
+    *   von A 2 (AS Langenhagen) über B 522 und L 382 (Langenhagener Straße),
+        L 380 (Hannoversche Straße) bis Hansastraße (Firma Schenker),
         Rückfahrt: von Hansastraße über L 380 (Hannoversche Straße), L 382
         (Langenhagener Straße), K 326 (Vinnhorster Straße) und B 522 bis A 2
         (AS Langenhagen)
@@ -7849,8 +8146,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 6
 
-    *   von A 2 (AS Hannover-Herrenhausen) Fahrtrichtung Dortmund über B 6 bis
-        A 2 (AS Hannover-Herrenhausen) Fahrtrichtung Berlin
+    *   von A 2 (AS Hannover-Herrenhausen) Fahrtrichtung Dortmund über B 6 bis
+        A 2 (AS Hannover-Herrenhausen) Fahrtrichtung Berlin
 
 
 *    *   B 6
@@ -7891,7 +8188,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   K 75
 
-    *[^F832460_60_BJNR614410011BJNE001511123]
+    *[^F837982_59_BJNR614410011BJNE001512123]
    von A 2 (AS Peine/Ost) über K 75 KVP
         2\. Ausfahrt, Ostrandstraße, L 321 (Woltorfer Straße) und
         Heisenbergstraße bis Lehmkuhlenweg 81, 31224 Peine
@@ -7961,6 +8258,12 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Christian-Pommer-Straße 37, 38112 Braunschweig
 
 
+*    *   B 214
+
+    *   von A 2 (AS Braunschweig) über Watenbüttel, B 214 bis Ruhmrischkamp,
+        38179 Schwülper
+
+
 *    *   K 134
 
     *   von A 2 (AS Lehrte-Ost) über K 134 (Mielestraße), Ostring bis Everner
@@ -7976,7 +8279,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 442
 
-    *   von A 2 (AS Lauenau) bis Anschluss B 442, Hanomagstraße, Peugeotstraße
+    *   von A 2 (AS Lauenau) bis Anschluss B 442, Hanomagstraße, Peugeotstraße
         bis Daimlerstraße, 31867 Lauenau
 
 
@@ -7984,6 +8287,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
     *   von A 2 (AS Lauenau) bis Anschluss B 442, Hanomagstraße,
         Magirusstraße, Büssingstraße bis Daimlerstraße, 31867 Lauenau
+
+
+*    *   B 441
+        K 344
+
+    *   von A 2 (AS Wunstorf) über B 441, K 344/Adolf-Oesterheld-Straße bis
+        Adolf-Oesterheld-Straße 28, 31515 Wunstorf
 
 
 *    *   L 403
@@ -8100,6 +8410,18 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Anderter Straße 99, 30559 Hannover
 
 
+*    *   B 65
+
+    *   von A 7 (AS Hannover-Anderten) über B 65, Kommunale Entlastungsstraße,
+        Borsigring, Egestorffstraße bis Egestorffstraße 12, 31319 Sehnde
+
+
+*    *   B 65
+
+    *   von A 7 (AS Hannover-Anderten) über B 65, Schnedebruch bis
+        Schnedebruch 12, 31319 Sehnde
+
+
 *    *   B 209
 
     *   von A 7 (AS Bad Fallingbostel) über B 209 (Deiler Weg/Von-Siemens-
@@ -8183,6 +8505,21 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Holzminden
 
 
+*    *   B 443
+        B 6
+        K 516
+
+    *   von A 7 (AS Laatzen) über B 443, B 6, Helperder Straße, K 516, Am
+        Teinkamp bis Am Teinkamp 7, 31157 Sarstedt
+
+
+*    *   B 443
+        B 6
+
+    *   von A 7 (AS Laatzen) über B 443, B 6, Siemensstraße, Leibnizstraße,
+        Heinrich-Goebel-Straße bis Heinrich-Goebel-Straße 23A, 31180 Giesen
+
+
 *    *   L 492
 
     *   von A 7 (AS Hildesheimer Börde) über L 492 bis In den sieben Äckern 1,
@@ -8221,7 +8558,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 381
 
-    *   Von A 7 (AS Großburgwedel) über L 381, Berkhopstraße, Raiffeisenstraße
+    *   Von A 7 (AS Großburgwedel) über L 381, Berkhopstraße, Raiffeisenstraße
         bis Raiffeisenstraße 14, 30938 Burgwedel
 
 
@@ -8305,8 +8642,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         K 36
         K 37
 
-    *   von Göttingen, Florenz-Sartorius-Straße über K 36, K 37, Kreisverkehr
-        B 3 bis A 7 (AS Göttingen-Holtensen)
+    *   von Göttingen, Florenz-Sartorius-Straße über K 36, K 37, Kreisverkehr
+        B 3 bis A 7 (AS Göttingen-Holtensen)
 
 
 *    *   K 30
@@ -8334,14 +8671,14 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   B 65
         L 382
 
-    *   von A 7 (AS Hannover-Anderten) über B 65, L 382 (Höversche Straße) bis
+    *   von A 7 (AS Hannover-Anderten) über B 65, L 382 (Höversche Straße) bis
         Kleiner Holzhägen 2, 30559 Hannover
 
 
 *    *   B 65
         L 382
 
-    *   von A 7 (AS Hannover-Anderten) über B 65, L 382 (Höversche Straße) in
+    *   von A 7 (AS Hannover-Anderten) über B 65, L 382 (Höversche Straße) in
         Lohweg und Owiedenfeldstraße, 30559 Hannover
 
 
@@ -8434,6 +8771,12 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
     *   von A 27 (AS Achim-Ost) über L 156 (Max-Planck-Straße), 28832 Achim
 
 
+*    *   L 167
+
+    *   von A 27 (AS Achim-Nord) über L 167, Marie-Curie-Straße bis
+        Industriegebiet Oyten, 28876 Oyten
+
+
 *    *   L 171
 
     *   von A 27 (AS Verden-Ost) über L 171 bis Max-Planck-Straße, 27283
@@ -8460,7 +8803,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         B 71
 
     *   von A 27 (AS Verden-Nord) über B 215, B 75, B 71, Luhner Weg bis
-        Bremer Straße 17, 27356 Rotenburg (Wümme)
+        Bremer Straße, 17 27356 Rotenburg (Wümme)
 
 
 *    *   B 6
@@ -8601,8 +8944,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   B 212
         L 887
 
-    *   von A 28 (AS Ganderkesee/West) über B 212 (Gruppenbührener Straße),
-        L 887 (Oldenburger Straße), Westtangente, Dehlthuner Straße bis
+    *   von A 28 (AS Ganderkesee/West) über B 212 (Gruppenbührener Straße), L
+        887 (Oldenburger Straße), Westtangente, Dehlthuner Straße bis
         Bergedorfer Straße 34, 27777 Ganderkesee
 
 
@@ -8784,6 +9127,12 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
     *   von A 31 (AS Meppen-Nord) über B 402 bis BG Deutschland/Niederlande
 
 
+*    *   B 402
+        B 213
+
+    *   von A 31 (AS Meppen-Nord) über B 402 bis B 213
+
+
 *    *   B 210
 
     *   von A 31 (AS Emden-Mitte) über B 210 bis Gewerbestraße 35, 26624
@@ -8927,6 +9276,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
     *   von A 31 (AS Dörpen) über B 401 bis Kreuzung B 72/B 401 (Sedelsberg),
         weiter über B 401 und K 343 bis Interkommunales Industriegebiet c-Port
         am Küstenkanal
+
+
+*    *   B 401
+        B 70
+
+    *   von B 401/B 70 über B 70, Zum Hafen, Industriestraße bis
+        Industriestraße 16, 26892 Dörpen
 
 
 *    *   B 401
@@ -9095,15 +9451,15 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         L 383
         K 102
 
-    *   von A 352 (AS Kaltenweide) über L 190 bis Mellendorf, L 310
-        (Hartmannshof), L 383 (Wedemarkstraße – Bissendorfer Straße –
+    *   von A 352 (AS Kaltenweide) über L 190 bis Mellendorf, L 310
+        (Hartmannshof), L 383 (Wedemarkstraße – Bissendorfer Straße –
         Lindenstraße) und Wennebostel bis Am Krähenberg, 30900 Wedemark
 
 
 *    *   L 380
         L 382
 
-    *   von A 352 (AS Engelbostel) bis Anschluss L 380, L 382, Schwabenstraße
+    *   von A 352 (AS Engelbostel) bis Anschluss L 380, L 382, Schwabenstraße
         bis Münchner Straße 39, 30855 Langenhagen
 
 
@@ -9113,16 +9469,16 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         K 325
         K 361
 
-    *   von Am Krähenberg 3, Wennebostel über L 383 (Lindenstraße –
-        Bissendorfer Straße – Wedemarkstraße), L 310 (Hartmannshof), L 190
-        (Kaltenweider Straße, Langenhagener Straße), K 361 (Walsroder Straße)
-        und K 325 (Reuterdamm) bis Milchstraße 1, 30916 Isernhagen
+    *   von Am Krähenberg 3, Wennebostel über L 383 (Lindenstraße –
+        Bissendorfer Straße – Wedemarkstraße), L 310 (Hartmannshof), L 190
+        (Kaltenweider Straße, Langenhagener Straße), K 361 (Walsroder Straße)
+        und K 325 (Reuterdamm) bis Milchstraße 1, 30916 Isernhagen
 
 
 *    *   L 190
 
-    *   von A 352 (AS Hannover-Flughafen) über L 190 (Wagenzeller Straße) und
-        L 190 bis Münchner Straße 46 oder Rehkamp 15, 30853 Langenhagen
+    *   von A 352 (AS Hannover-Flughafen) über L 190 (Wagenzeller Straße) und
+        L 190 bis Münchner Straße 46 oder Rehkamp 15, 30853 Langenhagen
 
 
 *    *   L 190
@@ -9133,7 +9489,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 190
 
-    *   von A 352 (AS Hannover-Flughafen) über L 190 (Wagenzeller Straße),
+    *   von A 352 (AS Hannover-Flughafen) über L 190 (Wagenzeller Straße),
         Flughafenstraße, Evershorster Straße, Benkendorffstraße, Nordstraße
         bis Heinz-Peter-Piper-Straße 8, 30855 Langenhagen
 
@@ -9161,13 +9517,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 190
 
-    *   von A 352 bis Anschluss Hannover/Flughafen bis Anschluss L 190
+    *   von A 352 bis Anschluss Hannover/Flughafen bis Anschluss L 190
         (Wagenzeller Straße), Flughafenstraße, Everhorster Straße,
         Benkendorffstraße, Nordstraße bis Frachhof, 30855 Langenhagen
 
 
 *    *
-    *   von A 391 (AS Braunschweig-Hansestraße) über Gifhorner Straße,
+    *   von A 391 (AS Braunschweig-Hansestraße) über Gifhorner Straße,
         Schmalbachstraße, Porschestraße bis KT-Werk, 38112 Braunschweig
 
 
@@ -9188,12 +9544,12 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   von A 391 (AK Braunschweig-Ölper) über A 392/AS Braunschweig-Hamburger
+    *   von A 391 (AK Braunschweig-Ölper) über A 392/AS Braunschweig-Hamburger
         Straße, Hamburger Straße bis VW-Werk, Braunschweig
 
 
 *    *
-    *   von A 391 (AS Braunschweig-Hansestraße) über Gifhorner Straße bis VW-
+    *   von A 391 (AS Braunschweig-Hansestraße) über Gifhorner Straße bis VW-
         Werk Braunschweig, 38112 Braunschweig
 
 
@@ -9267,7 +9623,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   B 401
         K 343
 
-    *   von Kreuzung B 72/B 401 (Sedelsberg) über B 401 und K 343 bis
+    *   von Kreuzung B 72/B 401 (Sedelsberg) über B 401 und K 343 bis
         Interkommunalen Industriegebiet c-Port am Küstenkanal
 
 
@@ -9332,7 +9688,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *
-    *   von A 31 (AS Emden-West), Niedersachsenstraße, im Kreisverkehr 2.
+    *   von A 31 (AS Emden-West), Niedersachsenstraße, im Kreisverkehr 2.
         Ausfahrt, Niedersachsenstraße, rechts Heinrich-Nordhoff-Straße, links
         Eingang Industriepark; Im Industriepark Dieselstraße, Daimlerstraße,
         Wankelstraße, 26723 Emden
@@ -9341,13 +9697,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   K 114
         K 115
 
-    *   von Wolfsburg, VW-Werk bis K 114 (Nordstraße), K 115 (Tappenbecker
+    *   von Wolfsburg, VW-Werk bis K 114 (Nordstraße), K 115 (Tappenbecker
         Landstraße), Hafenstraße, Westrampe bis Bremerslust 1, 38442 Wolfsburg
 
 
 *    *   K 114
 
-    *   von Wolfsburg, VW-Werk bis K 114 (Nordstraße), Weyhäuser Weg,
+    *   von Wolfsburg, VW-Werk bis K 114 (Nordstraße), Weyhäuser Weg,
         Westrampe bis Bremerslust 1, 38442 Wolfsburg
 
 
@@ -9398,20 +9754,20 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Heisenbergstraße von L 496 bis Röntgenstraße, 50169 Kerpen Rhein-Erft-
-        Kreis)
+    *   Heisenbergstraße von L 496 bis Röntgenstraße, 50169 Kerpen (Rhein-
+        Erft-Kreis)
 
 
 *    *   Gemeindestraße
 
     *   Röntgenstraße von Heisenbergstraße bis Röntgenstraße 32/34, 50169
-        Kerpen Rhein-Erft-Kreis)
+        Kerpen (Rhein-Erft-Kreis)
 
 
 *    *   L 183
 
-    *   L 183 (Bonnstraße) von L 496 (Holzstraße), Frechen, bis Abzweig AS B
-        59/L 183 (Bonnstraße), 50259 Pulheim (Rhein-Erft-Kreis)
+    *   L 183 (Bonnstraße) von L 496 (Holzstraße), Frechen, bis Abzweig AS B
+        59/L 183 (Bonnstraße), 50259 Pulheim (Rhein-Erft-Kreis)
 
 
 *    *   B 59
@@ -9423,7 +9779,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   Gemeindestraße
 
     *   Donatusstraße, von L 183 (Bonnstraße) bis Donatusstraße 150, 50259
-        Pulheim (Rhein-Erft-Kreis
+        Pulheim (Rhein-Erft-Kreis)
 
 
 *    *   Gemeindestraße
@@ -9464,13 +9820,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 597
 
-    *   L 597 (Zum Habichtswald) von A 30 AS Lotte [13] bis K 81
+    *   L 597 (Zum Habichtswald) von A 30 AS Lotte [13] bis K 81
         (Industriestraße), 49492 Westerkappeln
 
 
 *    *   K 81
 
-    *   K 81 (Industriestraße) von L 597 (Zum Habichtswald) bis
+    *   K 81 (Industriestraße) von L 597 (Zum Habichtswald) bis
         Industriestraße 30, 49492 Westernkappeln
 
 
@@ -9488,7 +9844,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Heinrich-Steinmann-Straße von Frachtzentrum Flughafen bis L 84
+    *   Heinrich-Steinmann-Straße von Frachtzentrum Flughafen bis L 84
         (Kennedystraße) AS Flughafen, 51147 Köln
 
 
@@ -9516,7 +9872,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 65
 
-    *   B 65 von LG Niedersachsen/Nordrhein-Westfalen bis Abzweig B 482, Kreis
+    *   B 65 von LG Niedersachsen/Nordrhein-Westfalen bis Abzweig B 482, Kreis
         Minden-Lübbecke
 
 
@@ -9561,7 +9917,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Huckarder Straße, von Königsbergstraße bis Abzweig L 609 (Huckarder
+    *   Huckarder Straße, von Königsbergstraße bis Abzweig L 609 (Huckarder
         Straße, 44147 Dortmund
 
 
@@ -9573,7 +9929,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Mallinckrodtstraße, Dortmund, von L 609 (Huckarder Straße) bis A 45 AS
+    *   Mallinckrodtstraße, Dortmund, von L 609 (Huckarder Straße) bis A 45 AS
         Dortmund-Hafen [4]
 
 
@@ -9603,7 +9959,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   K 5
 
-    *   K 5 von Thomas-Dachser-Straße bis Abzweig L 712n (Ostwestfalenstraße),
+    *   K 5 von Thomas-Dachser-Straße bis Abzweig L 712n (Ostwestfalenstraße),
         32107 Bad Salzuflen (Kreis Lippe)
 
 
@@ -9621,8 +9977,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 586
 
-    *   L 586 (Beckumer Straße – Stromberger Straße) von (Kellinghauser
-        Straße) L 793 bis Abzweig Auf dem Tigge, 59302 Beckum (Kreis
+    *   L 586 (Beckumer Straße – Stromberger Straße) von (Kellinghauser
+        Straße) L 793 bis Abzweig Auf dem Tigge, 59302 Beckum (Kreis
         Warendorf)
 
 
@@ -9651,13 +10007,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Gottfried-Schenker-Straße 1 bis Abzweig L 571 (Oerlingerstraße), 33758
+    *   Gottfried-Schenker-Straße 1 bis Abzweig L 571 (Oerlingerstraße), 33758
         Schloss Holte-Stukenbrock (Kreis Gütersloh)
 
 
 *    *   L 751
 
-    *   L 751 von Gottfried-Schenker-Straße bis A 33 AS Schloss Holte-
+    *   L 751 von Gottfried-Schenker-Straße bis A 33 AS Schloss Holte-
         Stukenbrock [22] (Kreis Gütersloh)
 
 
@@ -9727,19 +10083,19 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Toulouser Allee von B 1 (Heinrich-Erhardt-Straße) bis Knoten Einfahrt
+    *   Toulouser Allee von B 1 (Heinrich-Erhardt-Straße) bis Knoten Einfahrt
         P Hochschule Düsseldorf, 40476 Düsseldorf
 
 
 *    *   L 137
 
-    *   L 137 (Düsseldorfer Straße) von Heerdterbuschstraße bis Übergang L 137
+    *   L 137 (Düsseldorfer Straße) von Heerdterbuschstraße bis Übergang L 137
         (Burgunder Straße), 41460 Neuss
 
 
 *    *   L 137
 
-    *   L 137 (Burgunder Straße), Neuss, bis Übergang L 137 (Kevelaerer
+    *   L 137 (Burgunder Straße), Neuss, bis Übergang L 137 (Kevelaerer
         Straße), 40549 Düsseldorf
 
 
@@ -9751,7 +10107,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 137
 
-    *   L 137 (Düsseldorfer Straße – Willy-Brandt-Ring) von
+    *   L 137 (Düsseldorfer Straße – Willy-Brandt-Ring) von
         Heerdterbuschstraße bis Abzweig Floßhafenstraße, 41460 Neuss
 
 
@@ -9763,7 +10119,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 1
 
-    *   B 1 (Josef-Kardinal-Frings-Brücke) von Übergang L 137 (Willy-Brandt-
+    *   B 1 (Josef-Kardinal-Frings-Brücke) von Übergang L 137 (Willy-Brandt-
         Ring)/Abzweig Stresemannallee, Neuss, bis Übergang B 326
         (Südring)/Abzweig Völklinger Straße, 40219 Düsseldorf
 
@@ -9801,8 +10157,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 353
 
-    *   L 353 (Berghauser Straße/Winkelsweg) von A 59 AS Richrath [24] bis
-        L 403 (Schneiderstraße), 40764 Langenfeld (Kreis Mettmann)
+    *   L 353 (Berghauser Straße/Winkelsweg) von A 59 AS Richrath [24] bis L
+        403 (Schneiderstraße), 40764 Langenfeld (Kreis Mettmann)
 
 
 *    *   Gemeindestraße
@@ -10037,9 +10393,9 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 575
 
-    *   L 575 (Legdener Straße) von A 31 AS Legden/Ahaus [32] bis Abzweig
-        L 570 (Schumacherring)/Übergang L 570 (Adenauerring), 48683 Ahaus
-        (Kreis Borken)
+    *   L 575 (Legdener Straße) von A 31 AS Legden/Ahaus [32] bis Abzweig L
+        570 (Schumacherring)/Übergang L 570 (Adenauerring), 48683 Ahaus (Kreis
+        Borken)
 
 
 *    *   L 570
@@ -10138,23 +10494,28 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Straße), 52538 Gangelt (Kreis Heinsberg)
 
 
-*    *   K 3
+*    *   B 56
 
-    *   K 3 (Geilenkirchener Straße – Am Hanbusch – Birgdener Straße) von
-        Hoferweg bis Abzweig L 47 (Karl-Arnold-Straße), 52511 Geilenkirchen-
-        Gillrath (Kreis Heinsberg)
+    *   B 56 von A 46 AS Heinsberg [4] bis A 44 AS Aldenhoven [6], 52457
+        Aldenhoven
 
 
 *    *   L 47
 
-    *   L 47 (Karl-Arnold-Straße) von K 3 (Birgdener Straße) bis Abzweig B 56,
-        52511 Geilenkirchen (Kreis Heinsberg)
+    *   L 47 (Karl-Arnold-Straße) von B 56 bis K 3 (Birgdener Straße), 52511
+        Geilenkirchen
 
 
-*    *   B 56
+*    *   K3
 
-    *   B 56 von L 47 (Karl-Arnold-Straße) bis A 46 AS Heinsberg [4] im Kreis
-        Heinsberg
+    *   K 3 (Birgdener Straße – Am Hanbusch – Geilenkirchener Straße) von L 47
+        (Karl-Arnold-Straße) bis Hoferweg, 52538 Gangelt
+
+
+*    *   Gemeindestraße
+
+    *   Hoferweg von K 3 (Geilenkirchener Straße) bis Hoferweg 10, 52538
+        Gangelt
 
 
 *    *   Gemeindestraße
@@ -10165,8 +10526,9 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 1
 
-    *   B 1 (Heinrich-Erhardt-Straße) von L 56 (Ulmenstraße) bis Abzweig B 1
-        (Nördlicher Zubringer), 40468 Düsseldorf
+    *   B 1 (Nördlicher Zubringer – Grashof Straße – Heinrich-Erhardt-Straße –
+        Johannstraße) von A 52 (Übergang A 52/B 1) bis B 7 (Uerdinger Straße),
+        40468 Düsseldorf
 
 
 *    *   B 1
@@ -10185,6 +10547,18 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
     *   L 56 (Ulmenstraße) von B 1 (Heinrich-Erhardt-Straße) bis Ulmenstraße
         275, 40468 Düsseldorf-Unterrath
+
+
+*    *   B 8
+
+    *   B8 (Danziger Straße), 40489 Düsseldorf, von A 524 Kreuz Duisburg-Süd
+        [2] bis A 44 AS Düsseldorf-Stockum [30], 40474 Düsseldorf
+
+
+*    *   B 8
+
+    *   B 8 (Danziger Straße) von A 44 AS Düsseldorf Stockum [30] bis B 1
+        (Johannstraße)/B 7 (Uerdinger Straße), 40474 Düsseldorf
 
 
 *    *   B 224
@@ -10237,7 +10611,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   K 10
 
-    *   K 10 (Mariadorfer Straße) von L 240 bis Mariadorfer Straße 1, 52249
+    *   K 10 (Mariadorfer Straße) von L 240 bis Mariadorfer Straße 1, 52249
         Eschweiler (Städteregion Aachen)
 
 
@@ -10406,7 +10780,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 684
 
-    *   L 684 (Derner Straße – Bornstraße) von Feineisenstraße/Bayrische
+    *   L 684 (Derner Straße – Bornstraße) von Feineisenstraße/Bayrische
         Straße bis Abzweig Eisenstraße, 44329 Dortmund
 
 
@@ -10429,7 +10803,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 657
 
-    *   L 657 (Walther-Kohlmann-Straße) ab Übergang L 684 (Derner Straße) bis
+    *   L 657 (Walther-Kohlmann-Straße) ab Übergang L 684 (Derner Straße) bis
         Abzweig Kemminghauser Straße, 44329 Dortmund
 
 
@@ -10588,7 +10962,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   Gemeindestraße
 
     *   Scharnhölzstraße, von Scharnhölzstraße 340, Bottrop, über Beisenstraße
-        bis A 2 AS Gladbeck-Ellinghorst [4]
+        bis A 2 AS Gladbeck-Ellinghorst [4]
 
 
 *    *   Gemeindestraße
@@ -10617,8 +10991,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   L 631
 
     *   L 631 (Essener Straße – Freiherr-vom-Stein-Straße – Friedrich-Ebert-
-        Straße – Hans-Sachs-Straße – Kirchhellener Straße), von A 42 AS
-        Bottrop Süd [12] bis A 2 AS Bottrop [3], 46236 Bottrop
+        Straße – Hans-Sachs-Straße-Kirchhellener Straße), von A 42 AS Bottrop
+        Süd [12] bis A 2 AS Bottrop [3], 46236 Bottrop
 
 
 *    *   L 445
@@ -10742,7 +11116,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 239
 
-    *   B 239 (Ostring – Quernheimer Straße – Niedringshauser Straße –
+    *   B 239 (Ostring – Quernheimer Straße – Niedringshauser Straße –
         Berliner Straße – Herforder Straße – Bremer Straße – Neuer Weg) von A
         30 AS Kirchlengern [29] bis L 770 (Osnabrücker Straße), 32339
         Espelkamp
@@ -10756,7 +11130,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 771
 
-    *   L 771 (Diepenauer Straße) von L 770 (Osnabrücker Straße) bis
+    *   L 771 (Diepenauer Straße) von L 770 (Osnabrücker Straße) bis
         Landesgrenze Niedersachsen, 32369 Rahden
 
 
@@ -10788,7 +11162,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   Gemeindestraße
 
     *   Brandenburger Ring von K 81 (Isenstedter Straße) bis Brandenburger
-        Ring 2-4, 32339 Espelkamp
+        Ring 2 – 4, 32339 Espelkamp
 
 
 *    *   K 81
@@ -10819,14 +11193,14 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 239
 
-    *   B 239 (Berliner Straße) von B 65 (Lindenstraße) bis A 30 AS
+    *   B 239 (Berliner Straße) von B 65 (Lindenstraße) bis A 30 AS
         Kirchlengen [29], 32278 Kirchlengen (Kreis Herford)
 
 
 *    *   Gemeindestraße
 
     *   Phönixstraße, von Phönixstraße 20 über Zur Tomberger Mühle bis Abzweig
-        K 24 (Roitzheimer Straße/Palmersheimer Straße), 53881 Euskirchen
+        K 24 (Roitzheimer Straße/Palmersheimer Straße), 53881 Euskirchen
         (Kreis Euskirchen)
 
 
@@ -10838,8 +11212,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 210
 
-    *   L 210 von K 24 (Roitzheimer Straße/Palmersheimer Straße) bis Abzweig
-        L 182, 53879 Euskirchen (Kreis Euskirchen)
+    *   L 210 von K 24 (Roitzheimer Straße/Palmersheimer Straße) bis Abzweig L
+        182, 53879 Euskirchen (Kreis Euskirchen)
 
 
 *    *   L 182
@@ -10868,7 +11242,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 62
 
-    *   B 62 (Hüttentalstraße) von LG Rheinland-Pfalz/NRW im Kreis Siegen-
+    *   B 62 (Hüttentalstraße) von LG Rheinland-Pfalz/NRW im Kreis Siegen-
         Wittgenstein bis Abzweig AS Siegen-Rinsenau (B 62 – L 531), 57072
         Siegen
 
@@ -10904,7 +11278,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 525
 
-    *   B 525 von A 31 AS Gescher/Coesfeld [3] bis Abzweig B 474, 48653
+    *   B 525 von A 31 AS Gescher/Coesfeld [3] bis Abzweig B 474, 48653
         Coesfeld (Kreis Coesfeld)
 
 
@@ -10922,7 +11296,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Kopenhagener Straße, von Kreisverkehr L 884 (Kappenberger Damm) bis
+    *   Kopenhagener Straße, von Kreisverkehr L 884 (Kappenberger Damm) bis
         Abzweig Kreisverkehr L 885 (Wiedaustraße), 48163 Münster-Hiltrup
 
 
@@ -10934,7 +11308,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 885
 
-    *   L 885 (Amelsbürener Straße) von Kreisverkehr L 885 (Wiedaustraße) bis
+    *   L 885 (Amelsbürener Straße) von Kreisverkehr L 885 (Wiedaustraße) bis
         Abzweig Kreisverkehr K 11 (Hansastraße), 48165 Münster-Hiltrup
 
 
@@ -10989,7 +11363,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   K 16
 
-    *   K 16 (Am Großen Teich) von K 16 (Hegestück) bis Abzweig L 680
+    *   K 16 (Am Großen Teich) von K 16 (Hegestück) bis Abzweig L 680
         (Sümmerner Straße), 58540 Iserlohn (Märkischer Kreis)
 
 
@@ -11059,7 +11433,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Hafenstraße, von L 443 (Düsseldorfer Straße) bis Abzweig
+    *   Hafenstraße, von L 443 (Düsseldorfer Straße) bis Abzweig
         Westpreußenstraße, 47809 Krefeld-Linn
 
 
@@ -11095,14 +11469,14 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 288
 
-    *   B 288 (Berliner Straße) von Linner Straße bis A 57 AS Krefeld-Zentrum
+    *   B 288 (Berliner Straße) von Linner Straße bis A 57 AS Krefeld-Zentrum
         [13], Krefeld (Rückweg)
 
 
 *    *   L 239
 
-    *   L 239 (Blyth-Valley-Ring) von A 52 AS Ratingen-Tiefenbroich [24] bis
-        Abzweig K 2 (Jägerhofstraße), 40878 Ratingen (Kreis Mettmann)
+    *   L 239 (Blyth-Valley-Ring) von A 52 AS Ratingen-Tiefenbroich [24] bis
+        Abzweig K 2 (Jägerhofstraße), 40878 Ratingen (Kreis Mettmann)
 
 
 *    *   K 2
@@ -11155,7 +11529,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 892
 
-    *   L 892 (Heerstraße) von Ohler Weg bis Abzweig B 54 (Volmestraße), 58553
+    *   L 892 (Heerstraße) von Ohler Weg bis Abzweig B 54 (Volmestraße), 58553
         Halver (Märkischer Kreis)
 
 
@@ -11221,7 +11595,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 511
 
-    *   L 511 (Bottroper Straße) von Beisenstraße bis LKW-Zufahrt Firma
+    *   L 511 (Bottroper Straße) von Beisenstraße bis LKW-Zufahrt Firma
         Rockwool, 45964 Gladbeck (Kreis Recklinghausen)
 
 
@@ -11370,7 +11744,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   In der Mark vom Abzweig L 568 (Gütersloher Straße) bis Werkstor, 33378
+    *   In der Mark vom Abzweig L 568 (Gütersloher Str.) bis Werkstor, 33378
         Rheda-Wiedenbrück (Kreis Gütersloh)
 
 
@@ -11408,7 +11782,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   Gemeindestraße
 
     *   Obere Stahlindustrie, von Obere Stahlindustrie 6 bis Abzweig
-        Kreisverkehr K 2 (Kohlenstraße)/Heusnerstraße, 44793 Bochum
+        Kreisverkehr K 2 (Kohlenstraße)/Heusnerstraße, 44793 Bochum
 
 
 *    *   Gemeindestraße
@@ -11437,7 +11811,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   K 31
 
-    *   K 31 (An der Rheinberger Heide) von An der Rheinberger Heide 11 bis
+    *   K 31 (An der Rheinberger Heide) von An der Rheinberger Heide 11 bis
         Übergang Bahnhofstraße, 47495 Rheinberg (Kreis Wesel)
 
 
@@ -11456,12 +11830,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   L 156
 
     *   L 156 (Düsseldorfer Straße) von Übergang B 7 bis Abzweig
-        Hubertusstraße/L 156 (Berliner Straße, 40822 Mettmann (Kreis Mettmann)
+        Hubertusstraße/L 156 (Berliner Straße), 40822 Mettmann (Kreis
+        Mettmann)
 
 
 *    *   Gemeindestraße
 
-    *   Düsseldorfer Straße von Hubertusstraße/L 156 (Berliner Straße) über Am
+    *   Düsseldorfer Straße von Hubertusstraße/L 156 (Berliner Straße) über Am
         Kolben – Ringstraße – Talstraße – Bahnstraße – Bergstraße –
         Elberfelder Straße (K 37) bis Abzweig Zur Gau, 40822 Mettmann (Kreis
         Mettmann)
@@ -11469,7 +11844,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Zur Gau von Abzweig Elberfelder Straße (K 37) bis Abzweig Gold-Zack-
+    *   Zur Gau von Abzweig Elberfelder Straße (K 37) bis Abzweig Gold-Zack-
         Straße, 40822 Mettmann (Kreis Mettmann)
 
 
@@ -11487,13 +11862,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 778
 
-    *   L 778 (Bielefelder Straße) von A 33 AS Steinhagen [18] bis Abzweig
+    *   L 778 (Bielefelder Straße) von A 33 AS Steinhagen [18] bis Abzweig
         Borsigstraße, 33803 Steinhagen (Kreis Gütersloh)
 
 
 *    *   Gemeindestraße
 
-    *   Borsigstraße von L 778 (Bielefelder Straße) bis Ausbauende, 33803
+    *   Borsigstraße von L 778 (Bielefelder Straße) bis Ausbauende, 33803
         Steinhagen (Kreis Gütersloh)
 
 
@@ -11518,7 +11893,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Michaelisstraße von L 782 (Gütersloher Straße) bis Zufahrt
+    *   Michaelisstraße von L 782 (Gütersloher Straße) bis Zufahrt
         Michaelisstraße 3, 33803 Steinhagen (Kreis Gütersloh)
 
 
@@ -11530,7 +11905,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 628
 
-    *   L 628 (Suderwicher Straße) von B 235 (Hebewerkstraße) bis Abzweig K 28
+    *   L 628 (Suderwicher Straße) von B 235 (Hebewerkstraße) bis Abzweig K 28
         (Wartburgstraße), 44577 Castrop-Rauxel (Kreis Recklinghausen)
 
 
@@ -11548,7 +11923,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 615
 
-    *   L 615 (Schützenstraße) von Kreisverkehr L 615 (Wilhelmstraße)/In der
+    *   L 615 (Schützenstraße) von Kreisverkehr L 615 (Wilhelmstraße)/In der
         Dorfheide bis Abzweig Bottroper Straße, 45964 Gladbeck (Kreis
         Recklinghausen)
 
@@ -11561,8 +11936,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   K 4
 
-    *   K 4 (Emil-Zimmermann-Allee) von A 2 AS Gelsenkirchen-Buer [6] bis
-        Abzweig K 5 (Adenauerstraße), 45897 Gelsenkirchen
+    *   K 4 (Emil-Zimmermann-Allee) von A 2 AS Gelsenkirchen-Buer [6] bis
+        Abzweig K 5 (Adenauerstraße), 45897 Gelsenkirchen
 
 
 *    *   K 5
@@ -11573,13 +11948,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   K 11
 
-    *   K 11 (Willy-Brandt-Allee) von K 5 (Adenauerallee) bis Abzweig
+    *   K 11 (Willy-Brandt-Allee) von K 5 (Adenauerallee) bis Abzweig
         Emscherstraße, 45891 Gelsenkirchen
 
 
 *    *   Gemeindestraße
 
-    *   Emscherstraße, von K 5 (Adenauerallee) bis Abzweig K 11 (Willy-Brandt-
+    *   Emscherstraße, von K 5 (Adenauerallee) bis Abzweig K 11 (Willy-Brandt-
         Allee), 45891 Gelsenkirchen
 
 
@@ -11748,7 +12123,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   K 14
 
-    *   K 14 (Hubertstraße) von Schönscheidtstraße bis Abzweig L 20
+    *   K 14 (Hubertstraße) von Schönscheidtstraße bis Abzweig L 20
         (Ernestinenstraße), 45307 Essen
 
 
@@ -11766,25 +12141,25 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Langemarckstraße, von Bonifaciusstraße bis Abzweig L 20
-        (Ernestinenstraße), 45309 Essen
+    *   Langemarckstraße, von Bonifaciusstraße bis Abzweig L 20
+        (Ernestinenstraße), 45309 Essens
 
 
 *    *   L 20
 
-    *   L 20 (Ernestinenstraße) von Langemarckstraße bis Abzweig L 20
+    *   L 20 (Ernestinenstraße) von Langemarckstraße bis Abzweig L 20
         (Frillendorfer Straße), 45139 Essen
 
 
 *    *   L 20
 
-    *   L 20 (Frillendorfer Straße) von L 20 (Ernestinenstraße) bis Abzweig
-        L 191 (Am Zehnthof), 45139 Essen
+    *   L 20 (Frillendorfer Straße) von L 20 (Ernestinenstraße) bis Abzweig L
+        191 (Am Zehnthof), 45139 Essen
 
 
 *    *   L 191
 
-    *   L 191 (Am Zehnthof) von L 20 (Frillendorfer Straße) bis Abzweig L 643
+    *   L 191 (Am Zehnthof) von L 20 (Frillendorfer Straße) bis Abzweig L 643
         (Krayer Straße), 45307 Essen
 
 
@@ -11802,7 +12177,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Halbuschstraße, von Oerschbachstraße – Am Dammsteg bis Halbuschstraße
+    *   Halbbuschstraße, von Oerschbachstraße – Am Dammsteg bis Halbuschstraße
         200, 40591 Düsseldorf-Holthausen
 
 
@@ -11814,7 +12189,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 225
 
-    *   L 225 (Friedrich-Ebert-Straße) von David-Hansemann-Straße bis B 57,
+    *   L 225 (Friedrich-Ebert-Straße) von David-Hansemann-Straße bis B 57,
         52531 Übach-Palenberg (Kreis Heinsberg)
 
 
@@ -11963,7 +12338,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 137
 
-    *   L 137 (Duisburger Straße) von L 473 (Charlottering) bis Duisburger
+    *   L 137 (Duisburger Straße) von L 473 (Charlottering) bis Duisburger
         Straße 318, 47829 Krefeld-Uerdingen
 
 
@@ -12065,8 +12440,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 150
 
-    *   L 150 (Kerkrader Straße) von A 555 AS Köln-Godorf [4] bis Abzweig
-        L 194 (Kölnstraße), 50321 Brühl (Rhein-Erft-Kreis)
+    *   L 150 (Kerkrader Straße) von A 555 AS Köln-Godorf [4] bis Abzweig L
+        194 (Kölnstraße), 50321 Brühl (Rhein-Erft-Kreis)
 
 
 *    *   Gemeindestraße
@@ -12077,8 +12452,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 874
 
-    *   L 874 von Zufahrt Schmitz Cargobull Tor 2 (Kreisverkehr) bis Abzweig
-        B 54, 48341 Altenberge (Kreis Steinfurt)
+    *   L 874 von Zufahrt Schmitz Cargobull Tor 2 (Kreisverkehr) bis Abzweig B
+        54, 48341 Altenberge (Kreis Steinfurt)
 
 
 *    *   Gemeindestraße
@@ -12165,6 +12540,12 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         59199 Bönen (Kreis Unna)
 
 
+*    *   Gemeindestraße
+
+    *   Weetfelder Straße von Siemensstraße bis Weetfelder Str. 38, 59199
+        Bönen
+
+
 *    *   L 663
 
     *   L 663 (Brackeler Hellweg) von Brackeler Hellweg 301 – 305 bis Abzweig
@@ -12185,7 +12566,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Lindnerstraße von Lindnerstraße 21 bis Abzweig K 3 (Fürst-Hardenberg-
+    *   Lindnerstraße von Lindnerstraße 21 bis Abzweig K 3 (Fürst-Hardenberg-
         Allee), 44339 Dortmund-Eving (Stadt Dortmund)
 
 
@@ -12197,8 +12578,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 657
 
-    *   L 657 (Ellinghauser Straße) von K 3 (Fürst-Hardenberg-Allee) bis
-        Abzweig L 609 (Emscherallee), 44359 Dortmund-Mengede (Stadt Dortmund)
+    *   L 657 (Ellinghauser Straße) von K 3 (Fürst-Hardenberg-Allee) bis
+        Abzweig L 609 (Emscherallee), 44359 Dortmund-Mengede (Stadt Dortmund)
 
 
 *    *   L 609
@@ -12226,13 +12607,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 415
 
-    *   L 415 (Bismarckstraße) von B 229 (Neuenkamper Straße) bis Abzweig
-        L 407 (Burger Straße), 42857 Remscheid
+    *   L 415 (Bismarckstraße) von B 229 (Neuenkamper Straße) bis Abzweig L
+        407 (Burger Straße), 42857 Remscheid
 
 
 *    *   L 407
 
-    *   L 407 (Burgerstraße) von L 415 (Bismarckstraße) bis Abzweig Reinhard-
+    *   L 407 (Burgerstraße) von L 415 (Bismarckstraße) bis Abzweig Reinhard-
         Mannesmann-Straße, 42859 Remscheid
 
 
@@ -12244,7 +12625,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Menninghauser Straße von Reinhard-Mannesmann-Straße bis Menninghauser
+    *   Menninghauser Straße von Rheinhard-Mannesmann-Straße bis Menninghauser
         Straße 30, 42859 Remscheid
 
 
@@ -12336,7 +12717,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   B 8
 
     *   B 8 (Europaring) von Kreisverkehr B 8 (Friedrich-Ebert-
-        Straße/Peschstraße bis Manforter Straße), 51373 Leverkusen (nur
+        Straße/Peschstraße) bis Manforter Straße, 51373 Leverkusen (nur
         Fahrtrichtung Ost)
 
 
@@ -12361,14 +12742,14 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   Gemeindestraße
 
     *   Industriestraße von Kreisverkehr K 11 (Bremerhavener
-        Straße)/Industriestraße) (Niehler Ei) bis A 1 AS Köln-Niehl [100] (nur
+        Straße/Industriestraße) (Niehler Ei) bis A 1 AS Köln-Niehl [100] (nur
         Fahrtrichtung Nord), 50735 Köln-Niehl
 
 
 *    *   Gemeindestraße
 
-    *   Emdener Straße von Industriestraße/A 1 Köln-Niehl [100] bis Abzweig
-        K 11 (Emdener Straße) (nur Fahrtrichtung Süd), 50735 Köln-Niehl
+    *   Emdener Straße von Industriestraße/A 1 Köln-Niehl [100] bis Abzweig K
+        11 (Emdener Straße) (nur Fahrtrichtung Süd), 50735 Köln-Niehl
 
 
 *    *   K 11
@@ -12398,7 +12779,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Rappaportstraße von Paul-Baumann-Straße bis A 52 AS Marl-Zentrum [48],
+    *   Rappaportstraße von Paul-Baumann-Straße bis A 52 AS Marl-Zentrum [48],
         45772 Marl (Kreis Recklinghausen)
 
 
@@ -12434,7 +12815,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 889
 
-    *   L 889 (Röllinghäuser Straße) von der A 2 AS Recklinghausen-Ost [10]
+    *   L 889 (Röllinghäuser Straße) von der A 2 AS Recklinghausen-Ost [10]
         bis Abzweig Schmalkalder Straße, 45665 Recklinghausen
 
 
@@ -12446,7 +12827,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   K 23
 
-    *   K 23 (Alte Grenzstraße) von Schmalkalder Straße bis Abzweig
+    *   K 23 (Alte Grenzstraße) von Schmalkalder Straße bis Abzweig
         Auerstraße, 45665 Recklinghausen
 
 
@@ -12489,24 +12870,24 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   Gemeindestraße
 
     *   Alte Escher Straße von A57 AS Köln-Longerich [28] bis L 34
-        (Militärringstraße), 50829 Köln
+        (Militäringstraße), 50829 Köln
 
 
 *    *   L 34
 
-    *   L 34 (Militärringstraße ) von A 57 AS Köln-Longerich [28] bis Mathias-
+    *   L 34 (Militäringstraße) von A 57 AS Köln-Longerich [28] bis Mathias-
         Brüggen-Straße, 50737 Köln
 
 
 *    *   Gemeindestraße
 
-    *   Mathias-Brüggen-Straße von L 34 (Militärringstraße) bis Von-Hünefeld-
+    *   Mathias-Brüggen-Straße von L 34 (Militäringstraße) bis Von-Hünefeld-
         Straße, 50829 Köln
 
 
 *    *   Gemeindestraße
 
-    *   Von-Hünefeld-Straße von Mathias-Brüggen-Straße bis Alte Escher-
+    *   Von-Hünefeld-Straße von Mathias-Brüggen-Straße bis Alte Escher
         Straße/A 57 AS Longerich [28], 50829 Köln (nur diese Fahrtrichtung)
 
 
@@ -12536,13 +12917,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 481
 
-    *   B 481 (Schifffahrter Damm) von A 1 AS Greven [76] bis B 481
+    *   B 481 (Schiffahrter Damm) von A 1 AS Greven [76] bis B 481
         (Emsdettener Damm), 48268 Greven (Kreis Steinfurt)
 
 
 *    *   B 481
 
-    *   B 481 (Emsdettener Damm) von B 481 (Schifffahrter Damm) bis Abzweig B
+    *   B 481 (Emsdettener Damm) von B 481 (Schiffahrer Damm) bis Abzweig B
         219 (Ibbenbürener Damm), 48268 Greven (Kreis Steinfurt)
 
 
@@ -12602,7 +12983,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 889
 
-    *   L 889 (Röllinghäuser Straße) von der A 2 AS Recklinghausen-Ost [10]
+    *   L 889 (Röllinghäuser Straße) von der A 2 AS Recklinghausen-Ost [10]
         bis Abzweig Schmalkalder Straße, 45665 Recklinghausen
 
 
@@ -12614,7 +12995,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   K 23
 
-    *   K 23 (Alte Grenzstraße) von Schmalkalder Straße bis Abzweig
+    *   K 23 (Alte Grenzstraße) von Schmalkalder Straße bis Abzweig
         Auerstraße, 45665 Recklinghausen
 
 
@@ -12660,7 +13041,12 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Overweg von B 475 bis Abzweig Sälzerweg, 59494 Soest (Kreis Soest)
+    *   Overweg von B 475 bis bis Lange Wende, 59494 Soest (Kreis Soest)
+
+
+*    *   Gemeindestraße
+
+    *   Lange Wende von Overweg bis Lange Wende 6, 59494 Soest
 
 
 *    *   Gemeindestraße
@@ -12676,7 +13062,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Salinger Feld von L 660 (Dortmunder Straße) bis Salinger Feld 16 c,
+    *   Salinger Feld von L 660 (Dortmunder Straße) bis Salinger Feld 16c,
         58454 Witten
 
 
@@ -12760,8 +13146,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 61
 
-    *   B 61 (Abschnitte 59, 59.1, 59.2 und 60.1; Ostwestfalendamm, Südring)
-        von A 33 AS Bielefeld-Brackwede [19] bis L 756 (Südring), 33647
+    *   B 61 (Abschnitte 59, 59.1, 59.2 und 60.1; Ostwestfalendamm, Südring)
+        von A 33 AS Bielefeld-Brackwede [19] bis L 756 (Südring), 33647
         Bielefeld
 
 
@@ -12791,7 +13177,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 778
 
-    *   L 778 (Elverdisser Straße) von L 712n (Ostwestfalenstraße) bis
+    *   L 778 (Elverdisser Straße) von L 712n (Ostwestfalenstraße) bis
         Röntgenstraße, 32052 Herford
 
 
@@ -12980,13 +13366,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   K 11
 
-    *   K 11 (Saerbecker Straße/Am Kanal) von B 475 bis Heinrich-Büssing-
+    *   K 11 (Saerbecker Straße/Am Kanal) von B 475 bis Heinrich-Büssing-
         Straße, 49549 Ladbergen
 
 
 *    *   Gemeindestraße
 
-    *   Heinrich-Büssing-Straße von K 11 (Am Kanal) bis Heinrich-Büssing-
+    *   Heinrich-Büssing-Straße von K 11 (Am Kanal) bis Heinrich-Büssing-
         Straße 6, 49549 Ladbergen
 
 
@@ -13099,8 +13485,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 355
 
-    *   L 355 (Asbrucher Straße) von A 535 AS Wülfrath [4] bis Kreisverkehr
-        L74/Dieselstraße, 42489 Wülfrath
+    *   L 355 (Asbrucher Straße) von A 535 AS Wülfrath [4] bis Kreisverkehr L
+        74/Dieselstraße, 42489 Wülfrath
 
 
 *    *   Gemeindestraße
@@ -13191,7 +13577,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 167
 
-    *   L 167 von B 258 bis L 65, 53945 Blankenheim
+    *   L 167 von B 258 bis L 65, 5394 Blankenheim
 
 
 *    *   L 65
@@ -13201,7 +13587,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Hitdorfer Straße von A 59 AS Monheim-Süd [26/1] bis Langenfelder
+    *   Hitdorfer Straße von A 59 AS Monheim-Süd [26/1] bis Langenfelder
         Straße, 53171 Leverkusen
 
 
@@ -13211,7 +13597,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Monheim am Rhein
 
 
-*    *   Landesstraße
+*    *   L 773
 
     *   L 776 von A 44 AS Büren [60] bis Oberer Westring, 33142 Büren
 
@@ -13233,7 +13619,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Lehrhovebruch von A 42 AS Gelsenkirchen-Heßler [15] bis Bruchstraße,
+    *   Lehrhovebruch von A 42 AS Gelsenkirchen-Heßler [15] bis Bruchstraße,
         45883 Gelsenkirchen
 
 
@@ -13245,7 +13631,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B1
 
-    *   Völklinger Straße zwischen Südring und Plockstraße, 40221 Düsseldorf
+    *   B 1 (Völklinger Straße) zwischen Südring und Plockstraße, 40221
+        Düsseldorf
 
 
 *    *   Gemeindestraße
@@ -13271,8 +13658,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Wesermünder Straße zwischen Hamburger Straße und Hausnummer 17, DCH
+    *   Wesermünderstraße zwischen Hamburger Straße und Hausnummer 17, DCH
         Düsseldorfer Container Hafen GmbH, 40221 Düsseldorf
+
+
+*    *   Gemeindestraße
+
+    *   Am Fallhammer, 40221 Düsseldorf
 
 
 *    *   L 336
@@ -13283,7 +13675,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Krottdorfer Straße von L 336 (Waldbröler Straße) bis Starenweg in
+    *   Krottdorfer Straße von L 336 (Waldbröler Straße) bis Starenweg in
         51597 Morsbach (Oberbergischer Kreis)
 
 
@@ -13305,109 +13697,114 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Köln-Niehl
 
 
-*    *   L 336
+*    *   B 475
 
-    *   L 336 (Waldbröler Straße) von B 256 in 51580 Reichshof bis Krottdorfer
-        Straße in 51597 Morsbach (Oberbergischer Kreis)
-
-
-*    *   Gemeindestraße
-
-    *   Krottdorfer Straße von L 336 (Waldbröler Straße) bis Starenweg in
-        51597 Morsbach (Oberbergischer Kreis)
+    *   B 475 von A 44 AS Soest-Ost [57] bis Oestinghauser Landstraße, 59494
+        Soest
 
 
 *    *   Gemeindestraße
 
-    *   Starenweg von Krottdorfer Straße bis Starenweg 2 in 51597 Morsbach
-        (Oberbergischer Kreis)
+    *   Oestinghauser Landstraße von B 475 bis Schleswiger Ring, 59494 Soest
 
 
 *    *   Gemeindestraße
 
-    *   Hammer Landstraße von Hammer Landstraße 1 bis Bergenring, 59494 Soest
+    *   Schleswiger Ring/Bergenring von Oestinghauser Landstraße bis K 10
+        (Bergenring), 59494 Soest
+
+
+*    *   K 10
+
+    *   K 10 (Bergenring) von Bergenring/Schleswiger Ring bis L 670 (Hammer
+        Landstraße), 59494 Soest
+
+
+*    *   L 670
+
+    *   L 670 (Hammer Landstraße) von K 10 (Bergenring) bis Hammer Landstraße,
+        59494 Soest
 
 
 *    *   Gemeindestraße
 
-    *   Bergenring von Hammer Landstraße bis Schleswiger Ring, 59494 Soest
+    *   Hammer Landstraße von L 670 (Hammer Landstraße) bis Hammer Landstraße
+        1, 59494 Soest
+
+
+*    *   L 549
+
+    *   L 549 (Bürener Straße) von A 44 AS Geseke [59] bis B 1 (Südring –
+        Salzkottener Straße), 59590 Geseke
+
+
+*    *   B 1
+
+    *   B 1 (Salzkottener Straße) von L 549 (Bürener Straße) bis K 55
+        (Sundern), 33154 Salzkotten
+
+
+*    *   B 1
+
+    *   B 1 von A 33 AS Paderborn-Elsen [26] bis Dubelohstraße, 33104
+        Paderborn
 
 
 *    *   Gemeindestraße
 
-    *   Schleswiger Ring von Bergenring bis Oestinghauser Landstraße
+    *   Dubelohstraße von B 1 bis Marienlohstraße, 33104 Paderborn
 
 
 *    *   Gemeindestraße
 
-    *   Oestinghauser Landstraße von Schleswiger Ring bis L 475
+    *   Marienlohstraße von Dubelohstraße bis An der Talle, 33102 Paderborn
 
 
-*    *   Landesstraße
+*    *   Gemeindestraße
 
-    *   L 475 von Oestinghauser Landstraße bis A 44 AS Soest-Ost [57]
-
-
-*    *   Landesstraße
-
-    *   L 549 von A 44 AS Geseke [59] bis B 1, 59590 Geseke
+    *   An der Talle von Marienlohstraße bis An der Talle 27 – 31, 33102
+        Paderborn
 
 
-*    *   Bundesstraße
+*    *   B 1
 
-    *   B 1 von L 549 bis Bezirksgrenze Arnsberg/Detmold
-
-
-*    *   Gemeindesstraße Paderborn
-
-    *   Von An der Talle 27 – 31 auf die Marienloherstraße
+    *   B 1 (Salzkottener Straße – Paderborner Straße) von A 33 AS Paderborn-
+        Zentrum [27] bis L 776, 33154 Salzkotten
 
 
-*    *   Gemeindesstraße Paderborn
+*    *   L 776
 
-    *   Marienloherstraße in Dubelohstraße
-
-
-*    *   Gemeindesstraße Paderboorn
-
-    *   Dubelohstraße bis B1
+    *   L 776 von B 1 (Paderborner Straße) bis A 44 AS Büren [60], 33142 Büren
 
 
-*    *   B1
+*    *   K 55
 
-    *   Von Dubelohstraße bis Auffahrt A33
-
-
-*    *   L776
-
-    *   Von Abfahrt A33 Ausfahrt PB-Zentrum bis Auffahrt Büren auf die A44
+    *   K 55 (Sundern) von B1 (Salzkottener Straße) bis L 636 (Hauptstraße),
+        33154 Salzkotten-Verne
 
 
-*    *   Kreisstraße
+*    *   L 636
 
-    *   K55 Sundern von B1 bis Hauptstraße Verne, 33154 Salzkotten-Verne
-
-
-*    *   Landesstraße
-
-    *   L636 Hauptstraße von Sundern bis Mühlendamm, 33154 Salzkotten-Verne
+    *   L 636 (Hauptstraße) von K 55 (Sundern) bis K 55 (Mühlendamm), 33154
+        Salzkotten-Verne
 
 
-*    *   Kreisstraße
+*    *   K 55
 
-    *   K55 Mühlendamm, Boker Damm und Verner Straße von Hauptstraße Verne bis
-        Heitwinkel Ringboke, 33129 Delbrück
-
-
-*    *   Landesstraße
-
-    *   K55 Heitwinkel von Verner Straße bis Boker Straße,33129 Delbrück
+    *   K 55 (Mühlendamm – Boker Damm – Verner Straße) von L 636 (Hauptstraße)
+        bis L 549 (Heitwinkel), 33129 Delbrück
 
 
-*    *   Landesstraße
+*    *   L 549
 
-    *   L549 Boker Staße und Thülerstraße von Heitwinkel bis Thülerstraße 102,
-        33154 Salzkotten
+    *   L 549 (Heitwinkel) von K 55 (Verner Straße) bis L 751 (Boker Straße),
+        33129 Delbrück
+
+
+*    *   L 751
+
+    *   L 751 (Boker Straße – Thüler Straße) von L 549 (Heitwinkel) bis Thüler
+        Straße 102, 33154 Salzkotten
 
 
 *    *   Gemeindestraße
@@ -13457,7 +13854,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Am Eckenbach von Kölner Straße bis Am Eckenbach 10-14, 57439 Attendorn
+    *   Am Eckenbach von Kölner Straße bis Am Eckenbach 10 – 14, 57439
+        Attendorn
 
 
 *    *   Gemeindestraße
@@ -13492,15 +13890,16 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Straße, 57439 Attendorn
 
 
-*    *   Gemeindestraße
+*    *   L 644
 
-    *   Hammerschmidtstraße von A 42 AS Herne-Wanne [19] bis L 639, 44649
-        Herne
+    *   L 644 (Hammerschmidtstraße – Schlachthofstraße – Wakefield Straße) von
+        A 42 AS Herne-Wanne [19] bis L 639 (Berliner Straße), 44649 Herne
 
 
-*    *   Landesstraße
+*    *   L 639
 
-    *   L 639 von Hammerschmidtstraße bis Bezirksgrenze Münster
+    *   L 639 (Berliner Straße) von L 644 (Wakefield Straße) bis Bezirksgrenze
+        Münster
 
 
 *    *   L 597
@@ -13527,34 +13926,32 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         7, 49549 Ladbergen
 
 
-*    *   Gemeindestraße
+*    *   B 482
 
-    *   Harmsweg 1 bis K 40
+    *   B 482 von A 2 AS Ports Westfalica [33] bis K 40 (Vlothoer Straße),
+        32457 Porta Westfalica
 
 
 *    *   K 40
 
-    *   Vlothoer Str. von Harmsweg bis B 482
+    *   K 40 (Vlothoer Straße) von B 482 bis Harmsweg, 32457 Porta Westfalica
 
 
-*    *   Bundesstraße
+*    *   Gemeindestraße
 
-    *   B 7 Kasseler Straße von A44 AS Marsberg [63] bis B 7 Westheimer Straße
-
-
-*    *   Bundesstraße
-
-    *   B 7 Westheimer Straße von B7 Kasseler Straße bis B 7 Bredelarer Straße
+    *   Harmsweg von K 40 (Vlothoer Straße) bis Harmsweg 1, 32457 Porta
+        Westfalica
 
 
-*    *   Bundesstraße
+*    *   B 7
 
-    *   B 7 Bredelarer Straße von B7 Westheimer Straße bis L 870
+    *   B 7 (Kasseler Straße – Westheimer Straße – Bredelarer Straße) von A44
+        AS Marsberg [63] bis L 870, 34431 Marsberg
 
 
-*    *   Landesstraße
+*    *   L 870
 
-    *   L 870 von B 7 Bredelarer Straße bis Am Meilenstein, 34431 Marsberg
+    *   L 870 von B 7 (Bredelarer Straße) bis Am Meilenstein, 34431 Marsberg
 
 
 *    *   Gemeindestraße
@@ -13565,44 +13962,285 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Hans-Günther-Sohl Straße Ein- und Ausfahrt in das Krefelder DSV-
-        Firmengelände über das Tor 1 und 2 Hans-Günther-Sohl Straße bis
-        Nirostastraße, 47807 Krefeld
+    *   Nirostastraße von B 9 (Oberschlesienstraße) bis Hans-Günther-Sohl-
+        Straße, 47807 Krefeld
 
 
 *    *   Gemeindestraße
 
-    *   Nirostastraße in Fahrtrichtung B9 bis Bundestraße B9 Kreuzung
-        Oberschlesienstraße, 47807 Krefeld
-
-
-*    *   B 9
-
-    *   Freigabe von Kreuzung B9 Oberschlesienstr./Nirostastr. bis A44
-        Anschlussstelle Krefeld-Fichtenhain [25] ist bereits durch die
-        Freigabe der Zufahrt ab A44 AS-Fichtenhain [25] bis zum Autohof
-        Fichtenhain erteilt.
+    *   Hans-Günther-Sohl-Straße von Nirostastraße bis Hans-Günther-Sohl-
+        Straße 1, 47807 Krefeld
 
 
 *    *   L 860
 
-    *   Von L 546 bis L 777 KVP Löhner Str./Brückenstr. Inklusive der
-        Auffahrtsarme zur B 61 (ehem. BAB 30)
+    *   L 860 (Brückenstraße) von L 546 (Werster Straße), 32549 Bad
+        Oeynhausen, bis L 777 KVP Löhner Straße/Brückenstraße inklusive der
+        Auffahrtsarme zur L 777, 32584 Löhne
 
 
 *    *   Gemeindestraße
 
-    *   Löhner Str vom KVP bis Kampstraße
+    *   Löhner Straße vom KVP L 777/L860 bis Kampstraße, 32584 Löhne
 
 
 *    *   Gemeindestraße
 
-    *   Kampstraße von der Löhner Straße bis zur Betriebsstraße
+    *   Kampstraße von Löhner Straße bis Betriebsstraße, 32584 Löhne
 
 
 *    *   Gemeindestraße
 
-    *   Betriebsstraße von der Kampstraße bis Frimengelände Kottmeyer
+    *   Betriebsstraße von Kampstraße bis Betriebsstraße 1, 32584 Löhne
+
+
+*    *   L 155
+
+    *   L 155 (Rheinberger Straße) von A 57 AS Rheinberg [7] bis L 137
+        (Moerser Straße), 47495 Rheinberg
+
+
+*    *   L 137
+
+    *   L 137 (Moerser Straße) von L 155 (Rheinberger Straße) bis K 35 (Alte
+        Landstraße), 47495 Rheinberg
+
+
+*    *   K 35
+
+    *   K 35 (Alte Landstraße) von L 137 (Moerser Straße) bis Alte Landstraße
+        2, 47495 Rheinberg
+
+
+*    *   Gemeindestraße
+
+    *   Minkeldonk von K 31 (Rheinberger Heide) bis K 35 (Alte Landstraße),
+        47495 Rheinberg
+
+
+*    *   B 233
+
+    *   B 233 (Unnaer Straße) von A 1 AS Kamen-Zentrum [83] bis L 678 (Unnaer
+        Straße), 59174 Kamen
+
+
+*    *   L 678
+
+    *   L 678 (Unnaer Straße) von B 233 (Unnaer Straße) bis Kamen Karree,
+        51974 Kamen
+
+
+*    *   Gemeindestraße
+
+    *   Kamen Karree von L 678 (Unnaer Straße) bis Mönninghoffs Feld, 59425
+        Unna
+
+
+*    *   Gemeindestraße
+
+    *   Mönningshoffs Feld von Kamen Karree bis Mönningshoffs 5, 59425 Unna
+
+
+*    *   L 422
+
+    *   L 422 (Brachter Straße – Meiersberger Straße), 40882 Ratingen, von A
+        44 AS Ratingen-Ost [34] bis L 403 (Mettmanner Straße), 42489 Wülfrath
+
+
+*    *   L 355
+
+    *   L 355 (Asbrucher Sraße) von A 535 AS Wülfrath [4] bis Dieselstraße,
+        42489 Wülfrath
+
+
+*    *   Gemeindestraße
+
+    *   Dieselstraße von L 355 (Asbrucher Straße) bis Kruppstraße, 42489
+        Wülfrath
+
+
+*    *   Gemeindestraße
+
+    *   Kurppstraße von Dieselstraße bis Tönisheider Straße, 42489 Wülfrath
+
+
+*    *   Gemeindestraße
+
+    *   Tönisheider Straße von Kruppstraße bis L 403 (Wilhelm Straße), 42489
+        Wülfrath
+
+
+*    *   L 403
+
+    *   L 403 (Wilhelm Straße – Mettmanner Straße) von Tönisheider Straße bis
+        L 422 (Meiersberger Straße), 42489 Wülfrath
+
+
+*    *   Gemeindestraße
+
+    *   Zur Fliethe von L 422 (Meiersberger Straße) bis Fortuna Straße, 42489
+        Wülfrath
+
+
+*    *   Gemeindestraße
+
+    *   Fortuna Straße von Zur Fliethe bis Fortuna Straße 11, 42489 Wülfrath
+
+
+*    *   B 233
+
+    *   B 233 (Unnaer Straße) von A 1 AS Kamen-Zentrum [83] bis Henry-
+        Everling-Straße, 59174 Kamen
+
+
+*    *   Gemeindestraße
+
+    *   Henry-Everling-Straße von B 233 (Unnaer Straße) bis Henry-Everling-
+        Straße 1, 59174 Kamen
+
+
+*    *   B 56
+
+    *   B 56 von A 46 AS Heinberg [4] bis Grenzübergang D/NL, 52538 Selfkant
+
+
+*    *   L 410
+
+    *   L 410 von B 56 bis Grenzübergang D/NL, 52538 Gangelt
+
+
+*    *   B 221
+
+    *   B 221 von A 46 AS Heinsberg [4] bis K 5 (Karl-Arnold-Straße), 52525
+        Heinsberg
+
+
+*    *   K 5
+
+    *   K 5 (Gladbacher Straße/Karl-Arnold-Straße) von A 46 AS Dremmen [5] bis
+        Industriestraße, 52525 Heinsberg
+
+
+*    *   Gemeindestraße
+
+    *   Industriestraße von K 5 (Karl-Arnold-Straße) bis Rudolf-Diesel-Straße,
+        52525 Heinsberg
+
+
+*    *   Gemeindestraße
+
+    *   Rudolf-Diesel-Straße von Industriestraße über Abzweig Rudolf-Diesel-
+        Straße bis Humboldtstraße, 52525 Heinsberg
+
+
+*    *   Gemeindestraße
+
+    *   Humboldtstraße von Rudolf-Diesel-Straße bis Siemensstraße, 52525
+        Heinsberg
+
+
+*    *   Gemeindestraße
+
+    *   Siemensstraße von Humboldtstraße bis Industriestraße in 52525
+        Heinsberg
+
+
+*    *   Gemeindestraße
+
+    *   Am Weidenhof von K 5 (Gladbacher Straße) bis Am Weidenhof 3, 52525
+        Heinsberg
+
+
+*    *   B 57
+
+    *   B 57 von A 46 AS Erkelenz-Süd [8] bis Luxemburger Straße, 41812
+        Erkelenz
+
+
+*    *   Gemeindestraße
+
+    *   Luxemburger Straße von B 57 bis Brüsseler Allee, 41812 Erkelenz
+
+
+*    *   Gemeindestraße
+
+    *   Brüsseler Allee von Luxemburger Straße bis Straßburger Allee, 41812
+        Erkelenz
+
+
+*    *   Gemeindestraße
+
+    *   Straßburger Allee bis Straßburger Allee 4, 41812 Erkelenz
+
+
+*    *   L 518
+
+    *   L 518 (Nordlippestraße) von A 1 AS Hamm Bockum [80] bis B 54
+        (Nordlippering), 59368 Werne
+
+
+*    *   B 54
+
+    *   B 54 (Nordlippering) von L 518 (Nordlippestraße) bis L 507 (Selmer
+        Landstraße), 59368 Werne
+
+
+*    *   L 507
+
+    *   L 507 (Selmer Landstraße/Werner Straße) von B 54 (Nordlippering),
+        59368 Werne, bis K 44 (Zeche-Hermann-Wall), 59379 Selm
+
+
+*    *   K 44
+
+    *   K 44 (Zeche-Hermann-Wall) von L 507 (Werner Straße) bis B 236
+        (Kreisstraße), 59379 Selm
+
+
+*    *   B 236
+
+    *   B 236 von K 44 (Zeche-Hermann-Wall) bis K 8 (Gutenbergstraße), 59379
+        Selm
+
+
+*    *   K 8
+
+    *   K 8 (Gutenbergstraße) von B 236 (Kreisstraße) bis Harkortstraße, 59379
+        Selm
+
+
+*    *   Gemeindestraße
+
+    *   Harkortstraße von K 8 (Gutenbergstraße) bis Harkortstraße 14, 59379
+        Selm
+
+
+*    *   L 403
+
+    *   L 403 (Hochdahler Straße/Ostring) von A 46 Kreuz Hilden [28] bis L 208
+        (Nordring), 40724 Hilden
+
+
+*    *   L 208
+
+    *   L 208 (Nordring) von L 403 (Ostring) bis Diekhaus, 40724 Hilden
+
+
+*    *   Gemeindestraße
+
+    *   Diekhaus von L 208 (Nordring) bis Diekhaus 22 – 24, 40724 Hilden
+
+
+*    *   K 6
+
+    *   K 6 (Brassertstraße – Wulfener Straße) von A 52 AS Marl-Brassert [47]
+        bis Brassertstraße, 45768 Marl
+
+
+*    *   Gemeindestraße
+
+    *   Brassertstraße von K 6 (Wulfener Straße) bis Brassertstraße 212, 45768
+        Marl
 
 
 
@@ -13820,7 +14458,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 540
 
-    *   von B 9 Ausfahrt Bahnhofstraße/Maximilianstraße, 76744 Wörth am Rhein
+    *   von B 9 Ausfahrt Bahnhofstraße/Maximilianstraße, 76744 Wörth am Rhein
         bis Mercedesstraße, 76744 Wörth am Rhein
 
 
@@ -13906,7 +14544,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   von K 47 über Hans-Julius-Ahlmann-Straße, Augsbergweg bis Werftstraße
+    *   von B 271 über Karl-Heinz-Kipp-Straße bis Justus-von-Liebig-Straße 5,
+        55232 Alzey
+
+
+*    *   Gemeindestraße
+
+    *   von K 47 über Hans-Julius-Ahlmann-Straße, Augsbergweg bis Werftstraße
         2, 56626 Andernach
 
 
@@ -13934,7 +14578,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   von L141 bis Europa-Allee 65, 54343 Föhren
+    *   von L 141 bis Europa-Allee 65, 54343 Föhren
 
 
 *    *   Gemeindestraße
@@ -13945,7 +14589,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   von B 35 über Hafenstraße bis Siegfried-Jantzer-Straße 6, bis
+    *   von B 35 über Hafenstraße bis Siegfried-Jantzer-Straße 6, bis
         Siebeinstraße 1 und bis Mercedes-Benz-Straße 1, 76726 Germersheim
 
 
@@ -13994,8 +14638,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   von A6 (AS Kaiserslautern-Einsiedlerhof) über Jacob-Pfeiffer-Straße,
-        bis Von-Miller-Straße und von B 270 über Opelkreisel bis Von-Miller-
+    *   von A 6 (AS Kaiserslautern-Einsiedlerhof) über Jacob-Pfeiffer-Straße,
+        bis Von-Miller-Straße und von B 270 über Opelkreisel bis Von-Miller-
         Straße und Von-Miller-Straße, 67661 Kaiserslautern
 
 
@@ -14003,6 +14647,37 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
     *   von L 542 über Industriestraße, Barthelsmühlring, Horstring bis
         Erlenbachweg 1a und 1b, 76870 Kandel
+
+
+*    *   Gemeindestraße
+
+    *   von B 9 bis August-Horch-Straße 7a, 56070 Koblenz
+
+
+*    *   Gemeindestraße
+
+    *   von L 125 bis Am Rübenacher Wald 9, Zaunheimer Straße 7 und Im
+        Sinderfeld 4, 56072 Koblenz
+
+
+*    *   Gemeindestraße
+
+    *   Meurinstraße, 56630 Kretz
+
+
+*    *   Gemeindestraße
+
+    *   von B 256 über Alliger Weg bis Waldstraße 17, 56642 Kruft
+
+
+*    *   Gemeindestraße
+
+    *   von B 42 bis Max-Schwarz-Straße 3, 56112 Lahnstein
+
+
+*    *   Gemeindestraße
+
+    *   von L 509 bis Landkommissärstraße 3, 76829 Landau in der Pfalz
 
 
 *    *   Gemeindestraße
@@ -14077,6 +14752,17 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
+    *   von B 327 bis Hans-Georg-Mettler-Straße 8, 54497 Morbach
+
+
+*    *   Gemeindestraße
+
+    *   von Abzweig B 269 über Bischofsdhroner Straße, Industriestraße bis
+        Hochwaldstraße 22, 54497 Morbach
+
+
+*    *   Gemeindestraße
+
     *   von K 93 über Rudolf-Diesel-Straße bis Nikolaus-Otto-Straße 3, 56727
         Mayen
 
@@ -14141,7 +14827,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   von L123 über Auf dem Dorn bis Ochtendunger Straße 30, 56648 Saffig
+    *   von L 123 über Auf dem Dorn bis Ochtendunger Straße 30, 56648 Saffig
 
 
 *    *   Gemeindestraße
@@ -14186,7 +14872,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   von L 317 bis Bongard-und-Lind-Straße 1, 56414 Weroth
+    *   von L 317 bis Bongard-und-Lindstraße 1, 56414 Weroth
 
 
 *    *   Gemeindestraße
@@ -14227,7 +14913,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   von L 425 bis Mittelrheinstraße 23 und bis Hochrheinstraße 12, 67550
+    *   von L 425 bis Mittelrheinstraße 23 und bis Hochrheinstraße 12, 67550
         Worms-Rheindürkheim
 
 
@@ -14300,7 +14986,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 111
 
-    *   von A 6 (AS St. Ingbert-Mitte) bis Südstraße 51, 66386 St. Ingbert
+    *   von A 6 (AS St. Ingbert-Mitte) bis Abzweig Südstraße, 66386 St.
+        Ingbert
 
 
 *    *   L 119
@@ -14345,7 +15032,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 287
 
-    *   von A8 (AS Neunkirchen-Wellesweiler) bis Abzweig L 226
+    *   von A 8 (AS Neunkirchen-Wellesweiler) bis Abzweig L 226
 
 
 *    *   L 315
@@ -14367,7 +15054,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Südstraße,66701 Beckingen, von Abzweig L 347 bis Südstraße 6, 66701
+    *   Südstraße, 66701 Beckingen, von Abzweig L 347 bis Südstraße 6, 66701
         Beckingen
 
 
@@ -14451,7 +15138,18 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Gemeindestraße
 
-    *   Südstraße, 66386 St. Ingbert, von L111 bis Südstraße 51
+    *   Südstraße, 66386 St. Ingbert, von Abzweig L111 bis Einmündung
+        Heinrich-Imbusch-Straße
+
+
+*    *   Gemeindestraße
+
+    *   Heinrich-Imbusch-Straße, 66386 St. Ingbert
+
+
+*    *   Gemeindestraße
+
+    *   Im Schiffelland, 66386 St. Ingbert
 
 
 *    *   Gemeindestraße
@@ -14493,6 +15191,11 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
     *   Thomas-Dachser-Straße, 66802 Überherrn
 
 
+*    *   Gemeindestraße
+
+    *   Werner-Stickling-Straße, 66740 Saarlouis
+
+
 
 
 **Nachgeordnetes Streckennetz Sachsen:**
@@ -14519,7 +15222,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   B 6
         S 8a
 
-    *   von A 9 (AS Goßkugel) über B 6, S 8a und Hans-Wittwer-Straße bis
+    *   von A 9 (AS Großkugel) über B 6, S 8a und Hans-Wittwer-Straße bis
         Zufahrt Flughafen Leipzig/Halle TOR 71 und weiter bis TOR 70
 
 
@@ -14539,7 +15242,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
     *   von A 14 (AS Leipzig-Mitte) über B 2 bis Abzweig Pröttitz über K
         7424/Pröttitzer Straße nach Krostitz, Mutschlenaer Straße 14
-        (in Krostitz ausschließlich auf Kreisstraße K 7424 bleibend/die von
+        (in Krostitz ausschließlich auf Kreisstraße K 7424 bleibend/die von
         dieser Straße abzweigenden kommunalen Teilstücke, die ebenfalls die
         Straßennamen Pröttitzer Straße oder Mutschlenaer Straße haben, dürfen
         nicht befahren werden)
@@ -14566,8 +15269,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
     *   von LG Thüringen/Sachsen über B 7 Eschefelder Kreuz auf S 51 Richtung
         Niederfrohna, weiter S 57, weiter über S 241 auf A 72 (AS
-        Niederfrohna) über AK Chemnitz auf A 4 über AD Dresden-Westauf A 17
-        bis AS Dresden-Prohlis über S 191n/Tschirnhausstraße und
+        Niederfrohna) über AK Chemnitz auf A 4 über AD Dresden-Westauf A 17
+        bis AS Dresden-Prohlis über S 191n/Tschirnhausstraße und
         Michaelisstraße bis Nickerner Weg 8
 
 
@@ -14597,7 +15300,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         S 312
 
     *   von A 72 (AS Plauen-Süd) über B 92 und S 312, bis Theumaer Straße 9 in
-        Oelsnitz oder ab B 92, S 311, Gewerbegebiet An der neuen Welt bis Am
+        Oelsnitz oder ab B 92, S 311, Gewerbegebiet An der neuen Welt bis Am
         Alten Bahndamm, Oelsnitz
 
 
@@ -14640,7 +15343,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Pölbitzer Straße, Alfred-Schön-Allee bis Zwickau, Dorotheenstraße 41
 
 
-*    *   B 173
+*    *   S 298
         K 7816
 
     *   von A 72 (AS Treuen) über S 298 und K 7816 bis Treuen, Treuener Höhe 1
@@ -14664,7 +15367,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   B 173
 
     *   von A 17 (AS Dresden-Gorbitz) über B 173/Coventrystraße, Fröbelstraße
-        über Waltherstraße bis Dresden, Potthoffstraße (GVZDresden)
+        über Waltherstraße bis Dresden, Potthoffstraße (GVZ Dresden)
 
 
 *    *   B 92
@@ -14687,7 +15390,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   K6529
 
-    *   von A 14 (AS Leipzig-Messegelände) über Messe-Allee/K 6529 bis
+    *   von A 14 (AS Leipzig-Messegelände) über Messe-Allee/K 6529 bis
         Leipzig, Am alten Flughafen 1
 
 
@@ -14715,8 +15418,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
     *   von A 14 (AS Leipzig-Mitte) über B 2 bis Kossaer Straße, Leipzig
 
 
-*    *   B 2 Gemeinde-
-        verbindungsstraße (Regensburger Straße/ehem. S9), K6529
+*    *   B 2 Gemeindeverbindungsstraße (Regensburger Straße/ehem. S9), K6529
 
     *   von Kossaer Straße, Leipzig über B 2 Regensburger Straße und K 6529
         bis BMW-Allee, Leipzig
@@ -14724,12 +15426,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 2
 
-    *   von Kossaer Straße, Leipzig über B 2, A 14 (AS Leipzig-Mitte), A 14
+    *   von Kossaer Straße, Leipzig über B 2, A 14 (AS Leipzig-Mitte), A 14
         (AS Leipzig-Messegelände) bis BMW-Allee, Leipzig
 
 
-*    *
-    *   von A 4 (AS Dresden-Flughafen) über Hermann-Reichelt-Straße bis
+*    *   B 97
+
+    *   von A 4 (AS Dresden-Flughafen) über B97 Hermann-Reichelt-Straße bis
         Grenzstraße, Dresden
 
 
@@ -14740,8 +15443,9 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *   S 282
+        S 293
 
-    *   von A 72 (AS Zwickau-West) über S 293, S 282/Lengenfelder Straße bis
+    *   von A 72 (AS Zwickau-West) über S 293, S 282/Lengenfelder Straße bis
         Christoph-Graupner-Straße 2, Kirchberg
 
 
@@ -14761,7 +15465,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   B 169
         S 200
 
-    *   von A 4 (AS Chemnitz-Ost) über S 200, Ortsdurchfahrt Lichtenau, S 200,
+    *   von A 4 (AS Chemnitz-Ost) über S 200, Ortsdurchfahrt Lichtenau, S 200,
         Kreuzung Brettmühle, B 169 bis Chemnitzer Straße 61B, Frankenberg
 
 
@@ -14785,9 +15489,6 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
     *   von A 4 (AS Hainichen) über S 201, B 169 bis Chemnitzer Straße 61B,
         Frankenberg
 
-
-*    *
-    *
 
 *    *   B 175
 
@@ -14815,24 +15516,16 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   S 34
 
-    *   von A 4 (AS Berbersdorf) über S 34 Richtung Roßwein bis Zufahrt
+    *   von A 4 (AS Berbersdorf) über S 34 Richtung Roßwein bis Zufahrt
         Gewerbegebiet Logistikzentrum Edeka
-
-
-*    *   B 93
-        B 176
-
-    *   von Knoten A 72/B 93 bei Borna über Leipziger Straße B 176/B 93,
-        Sachsenallee, B 176/B 93, B 93, Luckaer Straße, Altenburger Straße bis
-        Stauffenbergstraße 16, Borna
 
 
 *    *   B 93
         B 175
         S 283
 
-    *   von A 72 (AS Zwickau-West) über S 293, B 175 Sorge, Werdauer Straße,
-        Kopernikusstraße, Jahnstraße, Pölbitzer Straße, Alfred-Schön-Allee bis
+    *   von A 72 (AS Zwickau-Ost) über S 283, B93, B 175 Thurmer Straße,
+        Pölbitzer Brücke, Pölbitzer Straße, Alfred-Schön-Allee bis
         Dorotheenstraße 41, Zwickau
 
 
@@ -14841,9 +15534,10 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         B 175
         S 293
 
-    *   von A 72 (AS Zwickau-West) über S 293, B173 Reichenbacher Straße,
-        Humboldtstraße, B175/Crimmitschauer Straße, Horchstraße, Pölbitzer
-        Straße, Alfred-Schön-Allee bis Dorotheenstraße 41, Zwickau
+    *   von A 72 (AS Zwickau-West) über S 293, B 173 Reichenbacher Straße,
+        Humboldtstraße, B175/Crimmitschauer Straße, Horchstraße,
+        Kolpingstraße, Pölbitzer Straße, Alfred-Schön-Allee bis
+        Dorotheenstraße 41, Zwickau
 
 
 *    *   S 1
@@ -14862,7 +15556,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Leipzig oder An der Salzstraße, Leipzig
 
 
-*    *   B169
+*    *   B 169
+        K 7814
 
     *   von A 72 (AS Plauen-Ost) über B 169, K 7814 bis Zum Plom
         (Gewerbegebiet), Neuensalz
@@ -14889,10 +15584,10 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Werdauer Allee, Meerane
 
 
-*    *   S 95
+*    *   S 177
 
-    *   von A 4 (AS Pulsnitz) über S 95, Pulsnitzer Straße bis An den Breiten,
-        01454 Leppersdorf
+    *   von A 4 (AS Pulsnitz) über S 177, Pulsnitzer Straße bis An den
+        Breiten, 01454 Leppersdorf
 
 
 *    *   B 93
@@ -14917,12 +15612,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   S 283
 
-    *   von A72 (AS Zwickau-Ost) über S 283 nach Reinsdorf, Gabelsbergerstraße
+    *   von A 72 (AS Zwickau-Ost) über S 283 nach Reinsdorf,
+        Gabelsbergerstraße
 
 
 *    *   S 1
 
-    *   von A9 (AS Wiedemar) über S 1 zur Airterminal-Straße, bis
+    *   von A 9 (AS Wiedemar) über S 1 zur Airterminal-Straße, bis
         Kreisverkehr, Ausfahrt Airterminal-Straße. Airterminal-Straße 4
         Zufahrt Fa. Harry-Brot GmbH
         Rückfahrt:
@@ -14933,51 +15629,91 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   S 200
         B 169
 
-    *   von A4 (AS Chemnitz-Ost) über S 200, Ortsdurchfahrt Lichtenau, S 200,
+    *   von A 4 (AS Chemnitz-Ost) über S 200, Ortsdurchfahrt Lichtenau, S 200,
         Kreuzung Brettmühle, B 169 bis Frankenberger Straße 151a
 
 
-*    *   B97
+*    *   B 97
 
-    *   von A4 (AS Dresden-Flughafen) über Hermann-Reichelt-Straße, B97,
+    *   von A 4 (AS Dresden-Flughafen) über Hermann-Reichelt-Straße, B 97,
         Flughafenstraße, Karl-Marx-Straße, Königsbrücker Landstraße,
         Königsbrücker Straße, Meschwitzstraße, Am Kohleplatz, An der Schleife
         6
 
 
-*    *   B94
-        B169
-        S299
+*    *   B 94
+        B 169
+        S 299
 
-    *   von A72 (AS Treuen) über S299 auf B169 bis Rodewisch, B94 auf B169 bis
-        Am Graben 2, Rodewisch
+    *   von A 72 (AS Treuen) über S299 auf B169 bis Rodewisch, B 94 auf B 169
+        bis Am Graben 2, Rodewisch
 
 
-*    *   B169
+*    *   B 169
 
-    *   von Am Graben 2, 08228 Rodewisch über B169 bis Erschließungsstraße,
+    *   von Am Graben 2, 08228 Rodewisch über B 169 bis Erschließungsstraße,
         08237 Wernesgrün/Steinberg (Wernesgrüner Brauerei GmbH)
 
 
-*    *   S1
-        S8
-        B6
+*    *   S 1
+        S 8
+        B 6
 
     *   von A 14 (AS Schkeuditz) über S 8 oder von A 14 (AS Leipzig/Nord) über
         S 1, Poststraße; weiter über S 8a, Radefelder Allee, B6 Neue Hallesche
-        Straße, rechts Strahmelner Allee, Kreisverkehr 1. Ausfahrt Zufahrt
+        Straße, rechts Stahmelner Allee, Kreisverkehr 1. Ausfahrt Zufahrt
         Firma DHG Dräxlmaier
         Rückfahrt: Firma DHG Dräxlmaier Kreisverkehr 3. Ausfahrt, Wiesenring,
-        Stahmelner Allee, links B6 Neue Hallesche Straße, S 8a Radefelder
+        Stahmelner Allee, links B 6 Neue Hallesche Straße, S 8a Radefelder
         Allee über S 1 Poststraße zur A 14 (AS Leipzig/Nord) oder S 8 zur A 14
         (AS Schkeuditz)
 
 
-*    *   B176
-        B93
+*    *   B 176
+        B 93
 
-    *   Von A72 (AS Borna/Nord) über Leipziger Straße B176/B93, links
+    *   Von A 72 (AS Borna/Nord) über Leipziger Straße B 176/B 93, links
         Gewerbepark Borna-Ost bis Zufahrt Fa. Lekkerland
+
+
+*    *   B 101
+
+    *   von Gewerbestraße 12, Nossen über Zellsteig, B 101, Augustusberg 62a
+        und weiter über B 101, A 4 (AS Siebenlehn)
+
+
+*    *   S 243
+        S 244
+
+    *   von A 72 (AS Chemnitz-Röhrsdorf) über S 243, Hartmannsdorfer Straße
+        bis S 244, Ostring 6, 09212 Limbach-Oberfrohna
+
+
+*    *   Landstraße
+        Ortsstraße
+
+    *   Abfahrt von BAB A 4 AS Glauchau-West
+        Links abbiegend in die Höckendorfer Straße
+        Übergehend in den Seiferitzer Weg
+        Danach übergehend in die S288
+        Kurz nach dem Ortseingang links abbiegend in die Siemensstraße
+        Übergehend in die Ludwig-Erhardt-Straße
+        Rechts abbiegend in die Peniger Straße
+        Übergehend in die Boschstraße
+        Emons Spedition GmbH, Boschstr. 16, 08371 Glauchau ist Zielstation
+
+
+*    *   Ortsstraße
+        Landstraße
+
+    *   Emons Spedition GmbH, Boschstr. 16, 08371 Glauchau ist Startpunkt
+        Übergehend in die Peniger Straße
+        Linksabbiegend in die Ludwig-Erhardt-Straße
+        Übergehend in die Siemensstraße
+        Rechts abbiegend auf die S288
+        Übergehend in den Seiferitzer Weg
+        Übergehend in die Höckendorfer Straße
+        Rechts abbiegend auf die BAB A 4 AS Glauchau-West
 
 
 *    *   **Sonderziele Sachsen:**
@@ -15026,6 +15762,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         06116 Halle (Saale)
 
 
+*    *   L 169
+        Gemeindestraßen
+
+    *   von A 14 (AS Gröbers) über L 169, Delitzscher Str. – Südstraße –
+        Industriestraße
+
+
 
 
 **Nachgeordnetes Streckennetz Schleswig-Holstein:**
@@ -15063,7 +15806,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   B 203
 
-    *   von A 7 (AS Rendsburg/Büdelsdorf) über B 203 (Borgstedtfelde,
+    *   von A 7 (AS Rendsburg/Büdelsdorf) über B 203 (Borgstedtfelde,
         Hollerstraße) bis Ulrich-Harms-Straße, 24782 Büdelsdorf
 
 
@@ -15104,19 +15847,19 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   K 13
         K 15
 
-    *   von A 20 (AS Lübeck-Genin) über K 15 (Baltische Allee), K 13
+    *   von A 20 (AS Lübeck-Genin) über K 15 (Baltische Allee), K 13
         (Malmöstraße) bis Revalstraße 1, 23560 Lübeck
 
 
 *    *
-    *   von A 1 (AS Lübeck-Moisling) über Padelügger Weg, Kieler Straße bis
+    *   von A 1 (AS Lübeck-Moisling) über Padelügger Weg, Kieler Straße bis
         Gewerbegebiet Roggenhorst, 23556 Lübeck
 
 
 *    *   K 5
         K 25
 
-    *   von A 1 (AS Lübeck-Zentrum) über K 5 (Stockelsdorfer Straße), K 25
+    *   von A 1 (AS Lübeck-Zentrum) über K 5 (Stockelsdorfer Straße), K 25
         (Bei der Lohmühle), Karlstraße, Einsiedelstraße, Frankfurter Straße
         bis Nordlandkai, 23554 Lübeck
 
@@ -15208,14 +15951,14 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         B 76
         K 1
 
-    *   von A 215 (AS Kiel Zentrum) über B 76, K 1 (Wellseedamm), K 16
+    *   von A 215 (AS Kiel Zentrum) über B 76, K 1 (Wellseedamm), K 16
         (Edisonstraße), Bunsenstraße bis Bunsenstraße 1d, 24145 Kiel
 
 
 *    *   A 21/B 404
         K 16
 
-    *   von A 21/B 404 (Stadtgrenze Kiel) über K 16 (Edisonstraße),
+    *   von A 21/B 404 (Stadtgrenze Kiel) über K 16 (Edisonstraße),
         Bunsenstraße bis Bunsenstraße 1d, 24145 Kiel
 
 
@@ -15261,7 +16004,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   L 15
 
-    *   von A 7 (AS Tarp) über L 15, Industriestraße, Boschstraße,
+    *   von A 7 (AS Tarp) über L 15, Industriestraße, Boschstraße,
         Gutenbergring bis Industriestraße 32, 24963 Tarp
 
 
@@ -15406,7 +16149,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   K 52
 
-    *   von A 21 (AS Trappenkamp) auf K 52 Ricklinger Straße über Segeberger
+    *   von A 21 (AS Trappenkamp) auf K 52 Ricklinger Straße über Segeberger
         Straße, Hermannstädter Straße bis Neue Straße
 
 
@@ -15414,8 +16157,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         K 26
         L 314
 
-    *   von A 24 (AS Reinbek) über K 80, K 26 (Sachsenwaldstraße), L 314 bis
-        Sachsenwaldstraße 55–65, 24165 Reinbek
+    *   von A 24 (AS Reinbek) über K 80, K 26 (Sachsenwaldstraße), L 314 bis
+        Sachsenwaldstraße 55 – 65, 24165 Reinbek
 
 
 *    *   L 52
@@ -15466,28 +16209,28 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 *    *   L 328
         L 121
 
-    *   von A7 (AS 13 Neumünster Nord) über L 328, weiter über L 121 Itzehoer
+    *   von A 7 (AS 13 Neumünster Nord) über L 328, weiter über L 121 Itzehoer
         Straße bis Aldi Zentrallager Nortorf, An der Automeile 1, 24589
         Nortorf
 
 
 *    *   B 432
 
-    *   von A 1 (AS 16 Scharbeutz) über B 432 weiter über Hinrichskrog bis
+    *   von A 1 (AS 16 Scharbeutz) über B 432 weiter über Hinrichskrog bis
         Aldi Zentrallager Scharbeutz, Hinrichskrog 1, 23684 Scharbeutz
 
 
 *    *   B 202
         L 255
 
-    *   von A 210 (AS Schacht-Audorf) bis L 255 Zum Hafen, über Marie-Curie-
+    *   Von A 210 (AS Schacht-Audorf) bis L 255 Zum Hafen, über Marie-Curie-
         Straße bis Sport Tiedje GmbH, Gustav-Robert-Kirchhoff-Straße
 
 
 *    *   L 328
 
-    *   Gewerbepark Eichhof, Neuenbrook (Gemeindestraße) Neumünster über L 328
-        bis A 7 (AS 15 Neumünster Süd)
+    *   Gewerbepark Eichhof, Neuenbrook (Gemeindestraße) Neumünster über L 328
+        bis A 7 (AS 15 Neumünster Süd)
 
 
 *    *   B 76
@@ -15514,10 +16257,13 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *   L 320
-        L 210
 
     *   von AS 18 Kaltenkirchen (A 7), über L 320 (Kieler Straße), L 210
-        (Norderstraße), L 210 (Barmstedter Straße), Am Springmoor bis
+
+
+*    *   L 210
+
+    *   (Norderstraße), L 210 (Barmstedter Straße), Am Springmoor bis
         Gewerbegebiet Moorkaten, 24568 Kaltenkirchen
 
 
@@ -15531,13 +16277,15 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         jeweils in beide Fahrtrichtungen
 
 
-*    *   Gemeindestraße zu L 3007
+*    *   Gemeindestraße
+        zu L 3007
 
     *   von Rudolf-Loh-Straße 1 über Ferdinand-Porsche-Straße, Siemensstraße
         bis L 3007, 07501 Gera
 
 
-*    *   Gemeindestraße zu A 4
+*    *   Gemeindestraße
+        zu A 4
 
     *   von A 4 (AS Gera-Langenberg) über L 3007 bis Abzweig Siemensstraße,
         07501 Gera
@@ -15562,7 +16310,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         247, 99885 Ohrdruf
 
 
-*    *   Gemeindestraße über B 7, B 247 zu A 4
+*    *   Gemeindestraße über B 7, B 247
+        zu A 4
 
     *   von A 4 (AS Gotha) über B 247, B 7, Gleichestraße bis Kindleber Straße
         99, 99867 Gotha
@@ -15580,7 +16329,9 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         22, 37327 Leinefelde-Worbis
 
 
-*    *   Gemeindestraße, L 1021, L 1022 zu A 4
+*    *   Gemeindestraße,
+        L 1021, L 1022
+        zu A 4
 
     *   von A 4 (AS Gerstungen) über L 1022, L 1021 bis Auf der Höhe 2, 99834
         Gerstungen/Untersuhl
@@ -15607,7 +16358,9 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Hermsdorf
 
 
-*    *   Gemeindestraße, K 564, L 1095 zu B 90
+*    *   Gemeindestraße,
+        K 564, L 1095
+        zu B 90
 
     *   von Empestraße 1 über Am Pfaffenhügel, An der Linde, K 564, L 1095 bis
         B 90, 07929 Saalburg-Ebersdorf
@@ -15619,7 +16372,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         Leinefelde-Worbis
 
 
-*    *   Gemeindestraße zu A 4
+*    *   Gemeindestraße
+        zu A 4
 
     *   von Im Gewerbepark 5 über K 102, Quirla bis A 4 (AS Stadtroda), 07646
         Bollberg
@@ -15638,52 +16392,116 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
     *   Industriestraße bis L 1095 und B 282 bis A 9, 07907 Schleiz
 
 
-*    *   Gemeindestraße zu A 4
+*    *   Gemeindestraße
+        zu A 4
 
     *   von A 4 (AS Nohra) über B 85, Abzweig Am Troistedter Weg bis
         Stangenallee 1, 99425 Nohra
 
 
-*    *   Gemeindestraße zu A 4
+*    *   Gemeindestraße
+        zu A 4
 
     *   von A 4 (AS Ronneburg) bis Neue Straße 2, 04626 Löbichau
 
 
-*    *   Gemeindestraße zu A 4
+*    *   Gemeindestraße
+        zu A 4
 
     *   von A 4 (AS Neudietendorf) über L 1044
-        Thöreyer Straße, Industriestraße, Garantstraße, Arnstädter Straße,
-        L 1044 bis A 4 (AS Neudietendorf)
-        Am Sülzenbrückener Weg zwischen Thöreyer Straße und Garantstraße
-        Am Burgsteig 99334 Amt Wachsenburg
+
+        –   Thöreyer Straße, Industriestraße, Garantstraße, Arnstädter Straße, L
+            1044 bis A 4 (AS Neudietendorf)
 
 
-*    *   Gemeindestraße zu A 9
+        –   Am Sülzenbrückener Weg zwischen Thöreyer Straße und Garantstraße
+
+
+        –   Am Burgsteig
+
+
+
+        99334 Amt Wachsenburg
+
+
+*    *   Gemeindestraße
+        zu A 9
 
     *   von A 9 (AS Dittersdorf) über L 1077 bis Leiten 3, 07907 Dittersdorf
 
 
-*    *   Gemeindestraße, L 1358, L 1359 zu L 1361
+*    *   Gemeindestraße,
+        L 1358, L 1359
+        zu L 1361
 
     *   von A 4 (AS Schmölln) über L 1361, L 1359, L 1358 bis Industriegebiet
         Nörditzer Höhe, 04639 Gößnitz
 
 
-*    *   GVZ Erfurt und ILZ über B 7, L 1056 zu A 4
+*    *   GVZ Erfurt und ILZ über B 7, L 1056
+        zu A 4
 
     *   von A 4 (AS Erfurt-Vieselbach) über L 1056, B 7, GVZ und ILZ in 99098
         Erfurt
         GVZ Erfurt:
-        – August-Borsig-Straße
-        – Bei den Foschäckern
-        – Im Mittelfelde
-        – In der Hochstedter Ecke
-        – In der Langen Else
-        – Heinrich-Queva-Straße
-        – An der Büßlebener Grenze
-        – An der Flurscheide
+
+        –   August-Borsig-Straße
+
+
+        –   Bei den Foschäckern
+
+
+        –   Im Mittelfelde
+
+
+        –   In der Hochstedter Ecke
+
+
+        –   In der Langen Else
+
+
+        –   Heinrich-Queva-Straße
+
+
+        –   An der Büßlebener Grenze
+
+
+        –   An der Flurscheide
+
+
+
         ILZ Erfurt:
-        – Joseph-Meyer-Straße
+
+        –   Joseph-Meyer-Straße
+
+
+
+
+
+*    *   Gemeindestraße über L 3080 zu A 38
+
+    *   von A 38 (AS Nordhausen-West) über L 3080, Abzweig Darrweg,
+        Kreisverkehr in Richtung Zeppelinweg bis Straße der Einheit 56, 99734
+        Nordhausen
+
+
+*    *   Gemeindestraße über B 247 zu A 38
+
+    *   von A 38 (AS Leinefelde-Worbis) über B 247, L 1032 bis Kreisverkehr
+        Birkunger Straße/Abzweig Milchhof bis Birkunger Straße 63, 37327
+        Leinefelde
+
+
+*    *   Gemeindestraße über B 84 zu A 4
+
+    *   von A 4 (AS Eisenach-Ost) über B 84 (alt L 2113), Abzweig
+        Gewerbegebiet Kindel bis Industriestraße 6, 99820 Hörselberg-Hainich
+
+
+*    *   A 4 (AS Bucha)
+        über L 2309
+
+    *   Ortsdurchfahrt Schorba bis Abzweig Am Amselberg 1, 07751 Bucha
 
 
 
@@ -15708,7 +16526,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Autohof Geiselwind
         (Scheinfelder Straße 15,
-        96160 Geiselwind
+        96160 Geiselwind)
 
     *   AS Geiselwind (76)
 
@@ -15719,10 +16537,9 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
         (Ludwig-Erhard-Ring 2,
         92348 Berg bei Neumarkt in der Oberpfalz)
 
-    *   AS Neumarkt idOPf (92a)
+    *   AS Neumarkt i.d.OPf. (92a)
 
-    *   A 3/Karl-Schiller-Straße/Ludwig-
-        Erhard-Ring
+    *   A 3/Karl-Schiller-Straße/Ludwig-Erhard-Ring
 
 
 *    *   Autohof Parsberg
@@ -15740,8 +16557,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
     *   AS Hengersberg (111)
 
-    *   A 3/B 533/St 2125/St 2126/
-        Donaustraße
+    *   A 3/B 533/St 2125/St 2126/Donaustraße
 
 
 *    *   Autohof Aurach
@@ -15803,7 +16619,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *   Autohof Hilpoltstein
-        (An der Autobahn K 4, 91161 Hilpoltstein)
+        (An der Autobahn K 4,
+        91161 Hilpoltstein)
 
     *   AS Hilpoltstein (56)
 
@@ -15811,12 +16628,12 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *   Autohof Schweinfurt
-        (Straßburgstraße 1, 97424 Schweinfurt)
+        (Straßburgstraße 1,
+        97424 Schweinfurt)
 
     *   AS Schweinfurt-Hafen (6)
 
-    *   A 70/Europa-Allee/Romstraße/
-        Straßburgstraße
+    *   A 70/Europa-Allee/Romstraße/Straßburgstraße
 
 
 *    *   Autohof Knetzgau
@@ -15845,7 +16662,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *   Autohof Mitterteich
-        (Gottlieb-Daimler-Straße 4-6,
+        (Gottlieb-Daimler-Straße 4 – 6,
         95666 Mitterteich)
 
     *   AS Mitterteich-Süd (17)
@@ -15854,7 +16671,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 
 *    *   Autohof Bergler
-        (Am Gewerbepark 2 A,
+        (Am Gewerbepark 2a,
         92670 Windischeschenbach)
 
     *   AS Windischeschenbach (20)
@@ -15868,7 +16685,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
     *   AS Wernberg-Köblitz (27)
 
-    *   A 93/B14/Klaus-Conrad-Straße/Keplerstraße 1
+    *   A 93/B14/Klaus-Conrad-Straße/
+        Keplerstraße 1
 
 
 *    *   Autohof Schwandorf-Mitte
@@ -15877,8 +16695,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
     *   AS Schwandorf-Mitte (33)
 
-    *   A 93/B 85/AS Industriegebiet Alberndorf/Gewerbepark Alberndorf/
-        Am Richtfeld 1
+    *   A 93/B 85/AS Industriegebiet Alberndorf/Gewerbepark Alberndorf/Am
+        Richtfeld 1
 
 
 *    *   Inntaler Autohof Raubling
@@ -15905,7 +16723,8 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
     *   AS Bad Wörishofen (20)
 
-    *   A 96/St 2015/Mindelheimer Straße (St 2518)
+    *   A 96/St 2015/Mindelheimer Straße
+        (St 2518)
 
 
 
@@ -15925,7 +16744,7 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
     *   AS Pfaffenhofen (66)
 
-    *   A9/St 2045/Robert-Koch-Straße
+    *   A 9/St 2045/Robert-Koch-Straße
 
 
 
@@ -16167,28 +16986,29 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
     *   zwischen AS Schmölln und AD Kreuz Uckermark
 
-    *   A11
+    *   A 11
 
 
 *    *   Rastanlage Randow-Bruch-Süd
 
     *   zwischen AD Kreuz Uckermark und AS Schmölln
 
-    *   A11
+    *   A 11
 
 
 *    *   Tank- und Rastanlage Biegener Hellen – Süd
 
     *   zwischen AS Müllrose und AS Frankfurt (Oder) – West
 
-    *   A12
+    *   A 12
 
 
 *    *   Tank- und Rastanlage Biegener Hellen – Nord
 
-    *   zwischen AS Frankfurt (Oder) – West und AS Müllrose
+    *   zwischen AS Frankfurt (Oder) – West und
+        AS Müllrose
 
-    *   A12
+    *   A 12
 
 
 *    *   Tank- und Rastanlage Rüblingsheide
@@ -16200,35 +17020,40 @@ Nummer 15 und Absatz 2 erst ab dem 1. Juli 2022 anzuwenden.
 
 *    *   Rastanlage mit WC Klockow-Ost
 
-    *   zwischen LG Mecklenburg-Vorpommern und AS Prenzlau-Ost
+    *   zwischen LG Mecklenburg-Vorpommern und
+        AS Prenzlau-Ost
 
     *   A 20
 
 
 *    *   Rastanlage Ravensmühle-Ost
 
-    *   zwischen LG Mecklenburg-Vorpommern und AS Strasburg (Uckermark)
+    *   zwischen LG Mecklenburg-Vorpommern und
+        AS Strasburg (Uckermark)
 
-    *   A20
+    *   A 20
 
 
 *    *   Rastanlage Ravensmühle-West
 
-    *   zwischen AS Strasburg (Uckermark) und LG Mecklenburg-Vorpommern
+    *   zwischen AS Strasburg (Uckermark) und
+        LG Mecklenburg-Vorpommern
 
-    *   A20
+    *   A 20
 
 
 *    *   Rastanlage (R) Km 141,800
 
-    *   zwischen LG Mecklenburg-Vorpommern und AS Putlitz
+    *   zwischen LG Mecklenburg-Vorpommern und
+        AS Putlitz
 
     *   A 24
 
 
 *    *   Rastanlage (L) Km 141,800
 
-    *   zwischen LG Mecklenburg-Vorpommern und AS Putlitz
+    *   zwischen LG Mecklenburg-Vorpommern und
+        AS Putlitz
 
     *   A 24
 
@@ -16379,8 +17204,7 @@ Vorpommern):**
 
     *   AS 5 Rostock-Nord
 
-    *   A 19/L 22/Große Rampe,
-        18146 Rostock
+    *   A 19/L 22/Große Rampe, 18146 Rostock
 
 
 *    *   Autohof Müritz
@@ -16716,8 +17540,7 @@ Vorpommern:**
 
     *   AS Bad Honnef/Linz [34]
 
-    *   A 3/L 247/K 30
-        (Gewerbepark Dachsberg)
+    *   A 3/L 247/K 30 (Gewerbepark Dachsberg)
 
 
 *    *   Autohof Werne
@@ -16738,8 +17561,7 @@ Vorpommern:**
 
     *   AS Holthausen [25]
 
-    *   A 46/Oerschbachstraße/
-        Am Dammsteg/Burgenlandweg
+    *   A 46/Oerschbachstraße/Am Dammsteg/Burgenlandweg
 
 
 *    *   Autohof Wilnsdorf
@@ -16905,66 +17727,65 @@ Vorpommern:**
 
 
     AS = Anschlussstelle.
-[^F832460_1_BJNR614410011BJNE001511123]:     AK = Autobahnkreuz.
-[^F832460_2_BJNR614410011BJNE001511123]:     AD = Autobahndreieck.
-[^F832460_3_BJNR614410011BJNE001511123]:     BG = Bundesgrenze.
-[^F832460_4_BJNR614410011BJNE001511123]:     LG = Landesgrenze.
-[^F832460_5_BJNR614410011BJNE001511123]:     Weitere Bundesstraßen sind in den Aufzählungen zum nachgeordneten
+[^F837982_1_BJNR614410011BJNE001512123]:     AK = Autobahnkreuz.
+[^F837982_2_BJNR614410011BJNE001512123]:     AD = Autobahndreieck.
+[^F837982_3_BJNR614410011BJNE001512123]:     BG = Bundesgrenze.
+[^F837982_4_BJNR614410011BJNE001512123]:     Weitere Bundesstraßen sind in den Aufzählungen zum nachgeordneten
     Streckennetz der Länder aufgeführt.
-[^F832460_6_BJNR614410011BJNE001511123]:     Kommunale Straße in der Baulast der Stadt Fürth.
-[^F832460_7_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Oberallgäu.
-[^F832460_8_BJNR614410011BJNE001511123]:     GVZ = Güterverkehrszentrum
-[^F832460_9_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Ludwigslust-Parchim.
-[^F832460_10_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Augsburg.
-[^F832460_11_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Hof.
-[^F832460_12_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Aichach-Friedberg.
-[^F832460_13_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Würzburg.
-[^F832460_14_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Regensburg.
-[^F832460_15_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Nürnberger Land.
-[^F832460_16_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Schwandorf.
-[^F832460_17_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Ostallgäu.
-[^F832460_18_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Tirschenreuth.
-[^F832460_19_BJNR614410011BJNE001511123]:     Kreisstraße in der Stadt Regensburg.
-[^F832460_20_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Neuburg-Schrobenhausen.
-[^F832460_21_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Eichstätt.
-[^F832460_22_BJNR614410011BJNE001511123]:     Fl. Nr. 2361 Gemarkung Eßleben.
-[^F832460_23_BJNR614410011BJNE001511123]:     Fl. Nr. 2469 Gemarkung Eßleben.
-[^F832460_24_BJNR614410011BJNE001511123]:     Fl. Nr. 2495 Gemarkung Eßleben.
-[^F832460_25_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Straubing-Bogen.
-[^F832460_26_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Dingolfing-Landau.
-[^F832460_27_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Aschaffenburg.
-[^F832460_28_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Amberg-Sulzbach.
-[^F832460_29_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Schweinfurt.
-[^F832460_30_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Bad Kissingen.
-[^F832460_31_BJNR614410011BJNE001511123]:     Kreisstraße 13 neu im Landkreis Coburg.
-[^F832460_32_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Landshut.
-[^F832460_33_BJNR614410011BJNE001511123]:     Kommunale Straße in der Baulast der Stadt Landshut.
-[^F832460_34_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Altötting.
-[^F832460_35_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Freising.
-[^F832460_36_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Wunsiedel.
-[^F832460_37_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Miltenberg.
-[^F832460_38_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Passau.
-[^F832460_39_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Erding.
-[^F832460_40_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Ansbach.
-[^F832460_41_BJNR614410011BJNE001511123]:     Kommunale Straße in der Baulast der Stadt Weiden i. d. OPf.
-[^F832460_42_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Neumarkt i. d. OPf.
-[^F832460_43_BJNR614410011BJNE001511123]:     Kommunale Straße in der Baulast der Stadt Ingolstadt.
-[^F832460_44_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Neustadt a. d. Aisch-Bad Windsheim.
-[^F832460_45_BJNR614410011BJNE001511123]:     Kommunale Straße in der Baulast der Stadt Augsburg.
-[^F832460_46_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Bamberg.
-[^F832460_47_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Donau-Ries
-[^F832460_48_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Landsberg am Lech.
-[^F832460_49_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis München.
-[^F832460_50_BJNR614410011BJNE001511123]:     Kommunale Straße in der Baulast der Stadt Memmingen.
-[^F832460_51_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Neu-Ulm.
-[^F832460_52_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Roth.
-[^F832460_53_BJNR614410011BJNE001511123]:     Kreisstraße 14 im Stadtgebiet der Großen Kreisstadt Marktredwitz
-[^F832460_54_BJNR614410011BJNE001511123]:     öffentlich-rechtliche Ortsstraße der Großen Kreisstadt Marktredwitz
-    (unbenannt)
-[^F832460_55_BJNR614410011BJNE001511123]:     Fläche im Eigentum der Großen Kreisstadt Marktredwitz für künftige
-    öffentlich-rechtliche Straße
-[^F832460_56_BJNR614410011BJNE001511123]:     Kreisstraße in der Stadt Neubrandenburg.
-[^F832460_57_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Rostock.
-[^F832460_58_BJNR614410011BJNE001511123]:     Kreisstraße im Landkreis Nordwestmecklenburg.
-[^F832460_59_BJNR614410011BJNE001511123]:     KVP = Kreisverkehrsplatz.
-[^F832460_60_BJNR614410011BJNE001511123]: 
+[^F837982_5_BJNR614410011BJNE001512123]:     Kommunale Straße in der Baulast der Stadt Fürth.
+[^F837982_6_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Oberallgäu.
+[^F837982_7_BJNR614410011BJNE001512123]:     GVZ = Güterverkehrszentrum.
+[^F837982_8_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Ludwigslust-Parchim.
+[^F837982_9_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Augsburg.
+[^F837982_10_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Hof.
+[^F837982_11_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Aichach-Friedberg.
+[^F837982_12_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Würzburg.
+[^F837982_13_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Regensburg.
+[^F837982_14_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Nürnberger Land.
+[^F837982_15_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Schwandorf.
+[^F837982_16_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Ostallgäu.
+[^F837982_17_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Tirschenreuth.
+[^F837982_18_BJNR614410011BJNE001512123]:     Kreisstraße in der Stadt Regensburg.
+[^F837982_19_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Neuburg-Schrobenhausen.
+[^F837982_20_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Eichstätt.
+[^F837982_21_BJNR614410011BJNE001512123]:     Fl. Nr. 2361 Gemarkung Eßleben.
+[^F837982_22_BJNR614410011BJNE001512123]:     Fl. Nr. 2469 Gemarkung Eßleben.
+[^F837982_23_BJNR614410011BJNE001512123]:     Fl. Nr. 2495 Gemarkung Eßleben.
+[^F837982_24_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Straubing-Bogen.
+[^F837982_25_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Dingolfing-Landau.
+[^F837982_26_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Aschaffenburg.
+[^F837982_27_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Amberg-Sulzbach.
+[^F837982_28_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Schweinfurt.
+[^F837982_29_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Bad Kissingen.
+[^F837982_30_BJNR614410011BJNE001512123]:     Kreisstraße 13 neu im Landkreis Coburg.
+[^F837982_31_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Landshut.
+[^F837982_32_BJNR614410011BJNE001512123]:     Kommunale Straße in der Baulast der Stadt Landshut.
+[^F837982_33_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Altötting.
+[^F837982_34_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Freising.
+[^F837982_35_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Wunsiedel.
+[^F837982_36_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Miltenberg.
+[^F837982_37_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Passau.
+[^F837982_38_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Erding.
+[^F837982_39_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Ansbach.
+[^F837982_40_BJNR614410011BJNE001512123]:     Kommunale Straße in der Baulast der Stadt Weiden i. d. OPf.
+[^F837982_41_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Neumarkt i. d. OPf.
+[^F837982_42_BJNR614410011BJNE001512123]:     Kommunale Straße in der Baulast der Stadt Ingolstadt.
+[^F837982_43_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Neustadt a. d. Aisch-Bad Windsheim.
+[^F837982_44_BJNR614410011BJNE001512123]:     Kommunale Straße in der Baulast der Stadt Augsburg.
+[^F837982_45_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Bamberg.
+[^F837982_46_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Donau-Ries.
+[^F837982_47_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Landsberg am Lech.
+[^F837982_48_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis München.
+[^F837982_49_BJNR614410011BJNE001512123]:     Kommunale Straße in der Baulast der Stadt Memmingen.
+[^F837982_50_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Neu-Ulm.
+[^F837982_51_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Roth.
+[^F837982_52_BJNR614410011BJNE001512123]:     Kreisstraße 14 im Stadtgebiet der Großen Kreisstadt Marktredwitz.
+[^F837982_53_BJNR614410011BJNE001512123]:     öffentlich-rechtliche Ortsstraße der Großen Kreisstadt Marktredwitz
+    (unbenannt).
+[^F837982_54_BJNR614410011BJNE001512123]:     Fläche im Eigentum der Großen Kreisstadt Marktredwitz für künftige
+    öffentlich-rechtliche Straße.
+[^F837982_55_BJNR614410011BJNE001512123]:     Kreisstraße in der Stadt Neubrandenburg.
+[^F837982_56_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Rostock.
+[^F837982_57_BJNR614410011BJNE001512123]:     Kreisstraße im Landkreis Nordwestmecklenburg.
+[^F837982_58_BJNR614410011BJNE001512123]:     KVP = Kreisverkehrsplatz.
+[^F837982_59_BJNR614410011BJNE001512123]: 
