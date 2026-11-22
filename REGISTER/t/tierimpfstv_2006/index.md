@@ -15,26 +15,14 @@ Ausfertigungsdatum
 Fundstelle
 :   BGBl I: 2006, 2355
 
-Zuletzt geändert durch
-:   Art. 3 Abs. 2 G v. 4.3.2026 I Nr. 60
+Neugefasst durch
+:   Bek. v. 12.11.2026 I Nr. 344
 
 Diese Verordnung dient der Umsetzung der Richtlinie 2001/82/EG des
 Europäischen Parlaments und des Rates vom 6. November 2001 zur
 Schaffung eines Gemeinschaftskodexes für Tierarzneimittel (ABl. EG Nr.
 L 311 S. 1), geändert durch die Richtlinie 2004/28/EG des Europäischen
 Parlaments und des Rates vom 31. März 2004 (ABl. EU Nr. L 136 S. 58).
-
-
-## Eingangsformel
-
-Auf Grund des § 7 Abs. 1 und 1a Nr. 2, des § 17c Abs. 2, des § 17d
-Abs. 6, 6a Nr. 2 und Abs. 7 Nr. 1, des § 73a Satz 1, auch in
-Verbindung mit Satz 2 Nr. 4, des § 79 Abs. 1 Nr. 1 in Verbindung mit §
-17 Abs. 1 Nr. 11, 14 und 20 und des § 79 Abs. 1 Nr. 2 in Verbindung
-mit den §§ 18 und 24 Abs. 1 bis 3 des Tierseuchengesetzes in der
-Fassung der Bekanntmachung vom 22. Juni 2004 (BGBl. I S. 1260, 3588)
-verordnet das Bundesministerium für Ernährung, Landwirtschaft und
-Verbraucherschutz:
 
 
 ## Abschnitt 1 - Allgemeines
@@ -45,7 +33,7 @@ Verbraucherschutz:
 
 Im Sinne dieser Verordnung ist oder sind
 
-1.  In-vitro-Diagnostikum: ein In-vitro-Diagnostikum im Sinne des § 2
+1.  In-vitro-Diagnostikum: ein In-vitro-Diagnostikum im Sinne des § 2
     Absatz 3 Nummer 3 des Tiergesundheitsgesetzes;
 
 
@@ -136,8 +124,7 @@ und Unterlagen enthalten:
 
 
 2.  eine Beschreibung der Räume und Einrichtungen für die Herstellung,
-    Prüfung und Lagerung der
-    In-vitro-Diagnostika,
+    Prüfung und Lagerung der In-vitro-Diagnostika,
 
 
 3.  eine Beschreibung der Betriebsorganisation einschließlich der Aufgaben
@@ -153,7 +140,7 @@ und Unterlagen enthalten:
 
 
 
-Aus der Beschreibung nach Satz 1 Nr. 3 muss insbesondere die
+Aus der Beschreibung nach Satz 1 Nummer 3 muss insbesondere die
 Abgrenzung der Aufgaben und Verantwortungsbereiche des
 Herstellungsleiters und des Kontrollleiters hervorgehen.
 
@@ -304,7 +291,7 @@ weiter ausüben.
 
 
 
-§ 5 Abs. 1 Satz 3 gilt entsprechend.
+§ 5 Absatz 1 Satz 3 gilt entsprechend.
 
 (2) Bei einem unvorhergesehenen Wechsel in der Person des
 Herstellungsleiters, des Kontrollleiters, der sachkundigen Person oder
@@ -614,7 +601,7 @@ der Zulassung im Hinblick auf die Kennzeichnung der Behältnisse oder
 Inhaber der Herstellungserlaubnis für das In-vitro-Diagnostikum hat
 sicherzustellen, dass die Identität der Proben mit der Charge gewahrt
 ist. Für die Aufbewahrung der Proben gelten die Anforderungen an die
-Lagerung nach § 8 Absatz 1 und 2 Satz 1 Nummer 4 sowie Absatz 4
+Lagerung nach § 8 Absatz 1 und 2 Satz 1 Nummer 4 sowie Absatz 4
 entsprechend.
 
 (2) Der Inhaber der Herstellungserlaubnis hat der zuständigen Behörde
@@ -682,7 +669,7 @@ gesundheitlichen Gefahren hervorrufen können.
 des Tiergesundheitsgesetzes ist vom pharmazeutischen Unternehmer
 schriftlich oder elektronisch und in deutscher Sprache nach einem von
 der zuständigen Zulassungsstelle im Bundesanzeiger bekannt gemachten
-Muster zu beantragen.Abweichend von Satz 1 kann die zuständige
+Muster zu beantragen. Abweichend von Satz 1 kann die zuständige
 Zulassungsstelle in begründeten Ausnahmefällen die Verwendung einer
 anderen als der deutschen Sprache, insbesondere hinsichtlich der dem
 Antrag beizufügenden Unterlagen, zulassen.
@@ -773,8 +760,8 @@ Angaben und Unterlagen nicht behoben hat.
 des Satzes 2 nur versagen, wenn die Prüfung des In-vitro-Diagnostikums
 ergeben hat, dass
 
-1.  die vorgelegten Angaben und Unterlagen nicht den Anforderungen nach
-    § 20 Absatz 3 oder § 21 entsprechen oder der Antragsteller einem
+1.  die vorgelegten Angaben und Unterlagen nicht den Anforderungen nach §
+    20 Absatz 3 oder § 21 entsprechen oder der Antragsteller einem
     Verlangen der zuständigen Zulassungsstelle nach § 20 Absatz 5 nicht
     oder nur unzureichend nachgekommen ist,
 
@@ -904,7 +891,7 @@ Bekanntmachung des Erlöschens nach § 31 Absatz 1 Nummer 4 folgenden 1.
 Januar oder 1. Juli, abgegeben und angewendet werden. Dies gilt nicht,
 wenn die zuständige Zulassungsstelle feststellt, dass eine der
 Voraussetzungen für die Rücknahme oder den Widerruf der Zulassung nach
-§ 27 vorgelegen hat.
+§ 27 vorgelegen hat.
 
 
 ### § 26 Verlängerung der Zulassung
@@ -933,7 +920,7 @@ Diagnostikums nicht auszuschließen sind.
 
 ### § 27 Rücknahme, Widerruf und Ruhen der Zulassung
 
-(1) Die zuständige Zulassungsstelle hat die Zulassung nach § 23
+(1) Die zuständige Zulassungsstelle hat die Zulassung nach § 23
 zurückzunehmen, wenn nachträglich bekannt wird, dass einer der
 Versagungsgründe des § 23 Absatz 1 Satz 1 Nummer 2, 3 oder 4 oder Satz
 2 vorgelegen hat. Sie hat die Zulassung nach § 23 zu widerrufen, wenn
@@ -977,7 +964,7 @@ oder des Widerrufs nach Absatz 1 Satz 2 oder Absatz 2 Nummer 2 kann
 die zuständige Zulassungsstelle bis zur Beseitigung der Rücknahme-
 oder Widerrufsgründe das Ruhen der Zulassung anordnen.
 
-(4) In den Fällen des Absatzes 2 Nummer 2 Buchstabe b ist § 49 Absatz
+(4) In den Fällen des Absatzes 2 Nummer 2 Buchstabe b ist § 49 Absatz
 6 des Verwaltungsverfahrensgesetzes nicht anzuwenden. Im Übrigen
 bleiben die verwaltungsverfahrensrechtlichen Vorschriften über die
 Aufhebung von Verwaltungsakten unberührt.
@@ -1028,8 +1015,8 @@ anzuzeigen.
 
 ### § 29a Änderung der Zulassung eines In-vitro-Diagnostikums
 
-(1) Soweit sich Änderungen gegenüber den Angaben und Unterlagen nach
-§ 20 Absatz 3 oder der Zusammenfassung nach § 21 ergeben, hat der
+(1) Soweit sich Änderungen gegenüber den Angaben und Unterlagen nach §
+20 Absatz 3 oder der Zusammenfassung nach § 21 ergeben, hat der
 Zulassungsinhaber dies der zuständigen Zulassungsstelle unverzüglich
 anzuzeigen. Der Anzeige sind die Angaben und Unterlagen beizufügen,
 die die Änderungen belegen.
@@ -1179,7 +1166,7 @@ festgestellt hat, dass die Voraussetzungen nach Satz 1 erfüllt sind.
 (5) Die Freigabe der Charge wird schriftlich oder elektronisch
 erteilt.
 
-(6) Die Freigabe der Charge kann mit Auflagen verbunden werden. § 23
+(6) Die Freigabe der Charge kann mit Auflagen verbunden werden. § 23
 Absatz 4 Satz 2 und 3 gilt entsprechend.
 
 (7) Die zuständige Zulassungsstelle hat den für die Chargenprüfung
@@ -1220,7 +1207,7 @@ Dabei berücksichtigt sie
 
 
 (2) Auf Antrag kann die zuständige Zulassungsstelle In-vitro-
-Diagnostika abweichend von § 32 Absatz 1 aufgrund einer
+Diagnostika abweichend von § 32 Absatz 1 aufgrund einer
 Risikoabschätzung im Hinblick auf das In-vitro-Diagnostikum von der
 staatlichen Chargenprüfung freistellen. Die zuständige
 Zulassungsstelle hat dem Antragsteller die Freistellung schriftlich
@@ -1445,7 +1432,7 @@ Verfalls abgelaufen ist.
 
 In-vitro-Diagnostika, die an den Tierhalter oder eine von diesem
 beauftragte Person abgegeben worden sind, dürfen nicht zusammen mit
-Lebensmitteln oder Bedarfsgegenständen im Sinne des § 2 Absatz 6 des
+Lebensmitteln oder Bedarfsgegenständen im Sinne des § 2 Absatz 6 des
 Lebensmittel- und Futtermittelgesetzbuches gelagert werden.
 
 
@@ -1470,7 +1457,7 @@ Hochschulbereich oder der pharmazeutischen Industrie tätig sind.
 (1) Ordnungswidrig im Sinne des § 32 Absatz 2 Nummer 4 Buchstabe a des
 Tiergesundheitsgesetzes handelt, wer vorsätzlich oder fahrlässig
 
-1.  entgegen § 9 Absatz 3 Satz 2 oder Satz 3 ein Kleidungsstück, einen
+1.  entgegen § 9 Absatz 3 Satz 2 oder Satz 3 ein Kleidungsstück, einen
     sonstigen Gegenstand oder eine Schutzkleidung nicht oder nicht
     rechtzeitig ablegt oder eine dort genannte Schutzkleidung nicht oder
     nicht rechtzeitig anlegt,
@@ -1528,7 +1515,7 @@ Tiergesundheitsgesetzes handelt, wer vorsätzlich oder fahrlässig
     genannte Probe entnommen wird,
 
 
-8.  entgegen § 15 Absatz 1 Satz 3 nicht sicherstellt, dass die Identität
+8.  entgegen § 15 Absatz 1 Satz 3 nicht sicherstellt, dass die Identität
     einer Probe mit der Charge gewahrt ist, oder
 
 
@@ -1543,19 +1530,13 @@ Tiergesundheitsgesetzes handelt, wer vorsätzlich oder fahrlässig
 
 
 
-### § 49 Inkrafttreten, Außerkrafttreten
+### § 49 (Inkrafttreten, Außerkrafttreten)
 
-Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
-
-
-### Schlussformel
-
-Der Bundesrat hat zugestimmt.
 
 
 ### Anlage 1 (zu § 20 Absatz 3 und § 29a Absatz 4)
 
-(Fundstelle: BGBl. 2026 I Nr. 60, S. 43)
+(Fundstelle: BGBl. 2026 I Nr. 344, S. 19)
 
 Angaben und Unterlagen, die einem Antrag nach § 20 Absatz 3 beizufügen
 sind:
@@ -1646,7 +1627,7 @@ sind:
 
 ### Anlage 2 (zu § 21)
 
-(Fundstelle: BGBl. 2026 I Nr. 60, S. 43 – 44)
+(Fundstelle: BGBl. 2026 I Nr. 344, S. 20)
 
 Zusammenfassung der Merkmale, die einem Antrag nach § 20 Absatz 3
 beizufügen ist:
