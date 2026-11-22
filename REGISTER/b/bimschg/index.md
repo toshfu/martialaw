@@ -20,13 +20,7 @@ Neugefasst durch
 :   Bek. v. 17.5.2013 I 1274; 2021, 123;
 
 Zuletzt geändert durch
-:   Art. 2 G v. 29.3.2026 I Nr. 84
-
-Änderung durch
-:   Art. 1 G v. 1.6.2026 I Nr. 163 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
-
-Änderung durch
-:   Art. 3 G v. 18.6.2026 I Nr. 183 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+:   Art. 3 G v. 18.6.2026 I Nr. 183
 
 Änderung durch
 :   Art. 1 G v. 13.10.2026 I Nr. 304 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
