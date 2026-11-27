@@ -18,6 +18,9 @@ Fundstelle
 Zuletzt geändert durch
 :   Art. 18 G v. 22.7.2026 I Nr. 224
 
+Änderung durch
+:   Art. 7 V v. 19.11.2026 I Nr. 352 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+
 
 ## Teil 1 - Allgemeine Bestimmungen
 
@@ -280,7 +283,7 @@ In dieser Verordnung gelten folgende Begriffsbestimmungen:
 
 22. Langzeitlager:
     Anlage zur Lagerung von Abfällen nach § 4 Absatz 1 des Bundes-
-    Immissionsschutzgesetzes in Verbindung mit Nummer 8.14 des Anhangs 1
+    Immissionsschutzgesetzes in Verbindung mit Nummer 8.7 des Anhangs 1
     zur Verordnung über genehmigungsbedürftige Anlagen;
 
 
@@ -1903,16 +1906,43 @@ lassen, den sie nach Anhörung des Trägers des Vorhabens bestimmt.
 
 ### § 21a Öffentliche Bekanntmachung
 
-(1) Die Entscheidung über den Antrag auf Planfeststellung einer
-Deponie ist im Internet öffentlich bekannt zu machen; davon
-ausgenommen sind die mit dem Antrag eingereichten Unterlagen. Sofern
-der Planfeststellungsbeschluss Hinweise auf Geschäfts- oder
-Betriebsgeheimnisse enthält, sind die entsprechenden Stellen
-unkenntlich zu machen.
+Bei Deponien nach der Richtlinie 2010/75/EU gemäß § 3 Absatz 27a des
+Kreislaufwirtschaftsgesetzes sind ab dem 25. November 2026 folgende
+Unterlagen im Internet öffentlich bekannt zu machen:
 
-(2) Absatz 1 gilt entsprechend für Anordnungen zur Stilllegung einer
-planfeststellungsbedürftigen Deponie nach § 40 Absatz 2 und 3 des
-Kreislaufwirtschaftsgesetzes.
+1.  der Planfeststellungsbeschluss oder die Plangenehmigung und die
+    Nebenbestimmungen zu diesen Entscheidungen mit Ausnahme in Bezug
+    genommener Antragsunterlagen,
+
+
+2.  die Bezeichnung des für die betreffende Anlage maßgeblichen BVT-
+    Merkblatts im Sinne von § 3 Absätze 6a des Bundes-
+    Immissionsschutzgesetzes,
+
+
+3.  eine konsolidierte Fassung der Inhalts- und Nebenbestimmungen sowie
+    nachträglichen Anordnungen, sofern eine solche bei der zuständigen
+    Behörde vorliegt,
+
+
+4.  die bei der zuständigen Behörde vorliegenden Ergebnisse der
+    Überwachung der von einer Deponie ausgehenden Emissionen,
+
+
+5.  die relevanten Informationen zu den von dem Betreiber der Deponie
+    durchzuführenden Rekultivierung und sonstigen im Rahmen der
+    Stilllegung vorzunehmenden Vorkehrungen zum Schutz des Wohls der
+    Allgemeinheit.
+
+
+
+Die Bekanntmachung der Unterlagen im Internet hat systematisch,
+kostenlos und ohne Einschränkung des Zugangs auf angemeldete Benutzer
+auf einer leicht auffindbaren Internetseite bis zur Feststellung des
+Abschlusses der Stilllegung gemäß § 40 Absatz 3 des
+Kreislaufwirtschaftsgesetzes zu erfolgen. Soweit die zu
+veröffentlichenden Unterlagen Geschäfts- oder Betriebsgeheimnisse
+enthalten, sind die entsprechenden Stellen unkenntlich zu machen.
 
 
 ### § 22 Überprüfung behördlicher Entscheidungen
@@ -2028,10 +2058,10 @@ einen Bericht mit den relevanten Feststellungen über die Einhaltung
 der Zulassungsanforderungen und mit Schlussfolgerungen, ob weitere
 Maßnahmen notwendig sind. Der Bericht ist dem Deponiebetreiber
 innerhalb von zwei Monaten nach der Vor-Ort-Besichtigung durch die
-zuständige Behörde zu übermitteln. Der Bericht ist der Öffentlichkeit
-nach den Vorschriften des Bundes und der Länder über den Zugang zu
-Umweltinformationen innerhalb von vier Monaten nach der Vor-Ort-
-Besichtigung zugänglich zu machen.
+zuständige Behörde zu übermitteln. Der Bericht ist innerhalb von vier
+Monaten nach der Vor-Ort-Besichtigung im Internet öffentlich bekannt
+zu machen. Für die Internetbekanntmachung gilt § 21a Absatz 1 Satz 2
+und 3 entsprechend.
 
 
 ## Teil 5 - Langzeitlager
@@ -4174,7 +4204,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
             Deponiekörpers sowie Trag- und Ausgleichsschicht und Gasdränschicht
             des Oberflächen-
             abdichtungssystems bei Deponien
-[^f772033_14_BJNR090010009BJNE003205129]
+[^f772033_14_BJNR090010009BJNE003206130]
             **oder Deponieabschnitten, die**
 
         *
@@ -4204,7 +4234,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 
         *   5
 
-        *[^f772033_15_BJNR090010009BJNE003205129]
+        *[^f772033_15_BJNR090010009BJNE003206130]
    5
 
         *   6
@@ -4218,7 +4248,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
             geologische Barriere noch die Anforderungen an das
             Basisabdichtungssystem nach Anhang 1 vollständig einhalten
 
-        *[^f772033_16_BJNR090010009BJNE003205129]
+        *[^f772033_16_BJNR090010009BJNE003206130]
 
         *   5
             2                             )
@@ -4260,7 +4290,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 
         *
         *
-        *[^f772033_17_BJNR090010009BJNE003205129]
+        *[^f772033_17_BJNR090010009BJNE003206130]
 
         *   4                             )
 
@@ -4442,8 +4472,9 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 
         *   8
 
-        *[^F775746_02_BJNR090010009BJNE003205129]
+        *[^F775746_02_BJNR090010009BJNE003206130]
    9
+[^F775746_1a_BJNR090010009BJNE003206130]
 
 
     *        *   Nr.
@@ -4475,7 +4506,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
         *   organischer
             Anteil des
             Trockenrückstandes der Original-
-[^F775746_03_BJNR090010009BJNE003205129]
+[^F775746_03_BJNR090010009BJNE003206130]
             **substanz**
 
         *
@@ -4493,15 +4524,15 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 
         *   Masse% TM
 
-        *[^F775746_18_BJNR090010009BJNE003205129]
+        *[^F775746_18_BJNR090010009BJNE003206130]
    *                              3
 
         *   *                              3
 
         *   *                              3
-[^F775746_04_BJNR090010009BJNE003205129]
-[^F775746_05_BJNR090010009BJNE003205129]
-[^F775746_06_BJNR090010009BJNE003205129]
+[^F775746_04_BJNR090010009BJNE003206130]
+[^F775746_05_BJNR090010009BJNE003206130]
+[^F775746_06_BJNR090010009BJNE003206130]
 
         *   *                              5
             3                             )
@@ -4615,7 +4646,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
         *
         *
         *
-        *[^F775746_07_BJNR090010009BJNE003205129]
+        *[^F775746_07_BJNR090010009BJNE003206130]
    *                              5
 
 
@@ -4646,7 +4677,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
             gefährlichen
             Abfällen
             ermittelt
-[^F775746_08_BJNR090010009BJNE003205129]
+[^F775746_08_BJNR090010009BJNE003206130]
             werden
 
         *   muss bei
@@ -4794,7 +4825,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 
     *        *   3.01
 
-        *[^F775746_09_BJNR090010009BJNE003205129]
+        *[^F775746_09_BJNR090010009BJNE003206130]
    pH-Wert
 
         *
@@ -4813,7 +4844,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 
     *        *   3.02
 
-        *[^F775746_10_BJNR090010009BJNE003205129]
+        *[^F775746_10_BJNR090010009BJNE003206130]
    DOC
 
         *   mg/l
@@ -4822,12 +4853,12 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
         *   *                              50
 
         *   *                              50
-[^F775746_11_BJNR090010009BJNE003205129]
+[^F775746_11_BJNR090010009BJNE003206130]
             3                             )
 
         *   *                              80
             3                             )
-[^F775746_12_BJNR090010009BJNE003205129]
+[^F775746_12_BJNR090010009BJNE003206130]
             10                             )
 
         *   *                              100
@@ -5128,7 +5159,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 
     *        *   3.18a
 
-        *[^F775746_17_BJNR090010009BJNE003205129]
+        *[^F775746_17_BJNR090010009BJNE003206130]
    Antimon
 
         *   mg/l
@@ -5189,7 +5220,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
     *        *   3.20
 
         *   Gesamtgehalt an
-[^F775746_13_BJNR090010009BJNE003205129]
+[^F775746_13_BJNR090010009BJNE003206130]
             gelösten Feststoffen
 
         *   mg/l
@@ -5218,14 +5249,14 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
         *
         *
         *
-        *[^F775746_19_BJNR090010009BJNE003205129]
+        *[^F775746_19_BJNR090010009BJNE003206130]
    *                              500
 
 
 
-[^F775746_14_BJNR090010009BJNE003205129]
-[^F775746_15_BJNR090010009BJNE003205129]
-[^F775746_16_BJNR090010009BJNE003205129]
+[^F775746_14_BJNR090010009BJNE003206130]
+[^F775746_15_BJNR090010009BJNE003206130]
+[^F775746_16_BJNR090010009BJNE003206130]
 
 
 
@@ -5236,7 +5267,17 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
     wenn einzelne Zuordnungswerte nach Nummer 2 Tabelle 2 überschritten
     werden. Dabei dürfen keine nachteiligen Auswirkungen auf das
     Deponieverhalten zu erwarten sein.
-[^f772033_14_BJNR090010009BJNE003205129]:     Kann der Deponiebetreiber gegenüber der zuständigen Behörde auf Grund
+[^f772033_14_BJNR090010009BJNE003206130]:     Mineralische Ersatzbaustoffe der Materialklassen BM-0 und BG-0 im
+    Sinne der Ersatzbaustoffverordnung vom 9. Juli 2021 (BGBl. I S. 2598),
+    die durch Artikel 1 der Verordnung vom 13. Juli 2023 (BGBl. 2023 I Nr.
+    186) geändert worden ist, die nach Abschnitt 3 Unterabschnitt 1 der
+    Ersatzbaustoffverordnung güteüberwacht und klassifiziert sind, oder
+    nicht aufbereitetes Bodenmaterial und nicht aufbereitetes Baggergut,
+    das nach Abschnitt 3 Unterabschnitt 3 der Ersatzbaustoffverordnung
+    untersucht und klassifiziert ist, können ohne weitere chemisch-
+    analytische Untersuchungen als Material für die Rekultivierungsschicht
+    eingesetzt werden.
+[^F775746_1a_BJNR090010009BJNE003206130]:     Kann der Deponiebetreiber gegenüber der zuständigen Behörde auf Grund
     einer Bewertung der Risiken für die Umwelt den Nachweis erbringen,
     dass die Verwendung von Deponieersatzbaustoffen, die einzelne
     Zuordnungswerte nach Nummer 2 Tabelle 2 Spalte 5 nicht einhalten,
@@ -5254,27 +5295,27 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
     Klasse II mindestens die Zuordnungswerte nach Tabelle 2 Spalte 6 und
     bei einer Deponie der Klasse III mindestens die Zuordnungswerte nach
     Tabelle 2 Spalte 7 eingehalten werden.
-[^f772033_15_BJNR090010009BJNE003205129]:     Deponieersatzbaustoffe müssen bei einem Einsatz auf einer Deponie der
+[^f772033_15_BJNR090010009BJNE003206130]:     Deponieersatzbaustoffe müssen bei einem Einsatz auf einer Deponie der
     Klasse 0, die über keine vollständige geologische Barriere nach Anhang
     1 Tabelle 1 verfügt, mindestens die Anforderungen einhalten, unter
     denen eine Verwertung entsprechender Abfälle außerhalb des
     Deponiekörpers zulässig wäre.
-[^f772033_16_BJNR090010009BJNE003205129]:     In diesen Einsatzbereichen müssen die Deponieersatzbaustoffe
+[^f772033_16_BJNR090010009BJNE003206130]:     In diesen Einsatzbereichen müssen die Deponieersatzbaustoffe
     mindestens die Anforderungen für ein vergleichbares Einsatzgebiet
     außerhalb von Deponien in technischen Bauwerken ohne besondere
     Anforderungen an den Standort und ohne technische Sicherungsmaßnahmen
     einhalten.
-[^f772033_17_BJNR090010009BJNE003205129]:     In Gebieten mit naturbedingt oder großflächig siedlungsbedingt
+[^f772033_17_BJNR090010009BJNE003206130]:     In Gebieten mit naturbedingt oder großflächig siedlungsbedingt
     erhöhten Schadstoffgehalten in Böden ist eine Verwendung von
     Bodenmaterial aus diesen Gebieten zulässig, welches die
     Hintergrundgehalte des Gebietes nicht überschreitet, sofern die
     Funktion der Rekultivierungsschicht nicht beeinträchtigt wird.
-[^F775746_02_BJNR090010009BJNE003205129]:     Nummer 1.01 kann gleichwertig zu Nummer 1.02 angewandt werden.
-[^F775746_03_BJNR090010009BJNE003205129]:     Für Bodenmaterial ohne Fremdbestandteile sind Überschreitungen beim
+[^F775746_02_BJNR090010009BJNE003206130]:     Nummer 1.01 kann gleichwertig zu Nummer 1.02 angewandt werden.
+[^F775746_03_BJNR090010009BJNE003206130]:     Für Bodenmaterial ohne Fremdbestandteile sind Überschreitungen beim
     Glühverlust bis 5 Masse% oder beim TOC bis 3 Masse% zulässig, wenn die
     Überschreitung ausschließlich auf natürliche Bestandteile des
     Bodenmaterials zurückgeht.
-[^F775746_18_BJNR090010009BJNE003205129]: [^F775746_04_BJNR090010009BJNE003205129]:     Eine Überschreitung des Zuordnungswertes ist mit Zustimmung der
+[^F775746_18_BJNR090010009BJNE003206130]: [^F775746_04_BJNR090010009BJNE003206130]:     Eine Überschreitung des Zuordnungswertes ist mit Zustimmung der
     zuständigen Behörde bei Bodenaushub (Abfallschlüssel 17 05 04 und 20
     02 02 nach der Anlage zur Abfallverzeichnis-Verordnung) und bei
     Baggergut (Abfallschlüssel 17 05 06 nach der Anlage zur
@@ -5314,41 +5355,41 @@ gemeinsamer Ablagerung mit gipshaltigen Abfällen darf der TOC-Wert der
 in Satz 1 genannten Abfälle oder Deponieersatzbaustoffe maximal 5
 Masseprozent betragen. Eine Überschreitung dieses TOC-Wertes ist
 zulässig, wenn der DOC-Wert maximal 80 mg/l beträgt.
-[^F775746_05_BJNR090010009BJNE003205129]: Gilt nicht für Asphalt auf Bitumen- oder auf Teerbasis.
-[^F775746_06_BJNR090010009BJNE003205129]: Bei PAK-Gehalten von mehr als 3 mg/kg ist mit Hilfe eines
+[^F775746_05_BJNR090010009BJNE003206130]: Gilt nicht für Asphalt auf Bitumen- oder auf Teerbasis.
+[^F775746_06_BJNR090010009BJNE003206130]: Bei PAK-Gehalten von mehr als 3 mg/kg ist mit Hilfe eines
 Säulenversuches nach Anhang 4 Nummer 3.2.2 nachzuweisen, dass in dem
 Säuleneluat bei einem Flüssigkeits-Feststoffverhältnis von 2:1 ein
 Wert von 0,2 µg/l nicht überschritten wird.
-[^F775746_07_BJNR090010009BJNE003205129]: Nicht erforderlich bei asbesthaltigen Abfällen und Abfällen, die
+[^F775746_07_BJNR090010009BJNE003206130]: Nicht erforderlich bei asbesthaltigen Abfällen und Abfällen, die
 andere gefährliche Mineralfasern enthalten.
-[^F775746_08_BJNR090010009BJNE003205129]: Abweichende pH-Werte stellen allein kein Ausschlusskriterium dar. Bei
+[^F775746_08_BJNR090010009BJNE003206130]: Abweichende pH-Werte stellen allein kein Ausschlusskriterium dar. Bei
 Über- oder Unterschreitungen ist die Ursache zu prüfen. Werden jedoch
 auf Deponien der Klassen I und II gefährliche Abfälle abgelagert, muss
 deren pH-Wert mindestens 6,0 betragen.
-[^F775746_09_BJNR090010009BJNE003205129]: Der Zuordnungswert für DOC ist auch eingehalten, wenn der Abfall oder
+[^F775746_09_BJNR090010009BJNE003206130]: Der Zuordnungswert für DOC ist auch eingehalten, wenn der Abfall oder
 der Deponieersatzbaustoff den Zuordnungswert nicht bei seinem eigenen
 pH-Wert, aber bei einem pH-Wert zwischen 7,5 und 8,0 einhält.
-[^F775746_10_BJNR090010009BJNE003205129]: Auf Abfälle oder Deponieersatzbaustoffe auf Gipsbasis nur anzuwenden,
+[^F775746_10_BJNR090010009BJNE003206130]: Auf Abfälle oder Deponieersatzbaustoffe auf Gipsbasis nur anzuwenden,
 wenn sie gemeinsam mit gefährlichen Abfällen abgelagert oder
 eingesetzt werden.
-[^F775746_11_BJNR090010009BJNE003205129]: Überschreitungen des DOC-Wertes bis maximal 100 mg/l sind zulässig,
+[^F775746_11_BJNR090010009BJNE003206130]: Überschreitungen des DOC-Wertes bis maximal 100 mg/l sind zulässig,
 wenn auf der Deponie oder dem Deponieabschnitt keine gipshaltigen
 Abfälle und seit dem 16. Juli 2005 ausschließlich nicht gefährliche
 Abfälle oder Deponieersatzbaustoffe abgelagert oder eingesetzt werden.
-[^F775746_12_BJNR090010009BJNE003205129]: Nummer 3.20 kann, außer in den Fällen gemäß Spalte 9
+[^F775746_12_BJNR090010009BJNE003206130]: Nummer 3.20 kann, außer in den Fällen gemäß Spalte 9
 (Rekultivierungsschicht), gleichwertig zu den Nummern 3.11 und 3.12
 angewandt werden.
-[^F775746_13_BJNR090010009BJNE003205129]: Der Zuordnungswert gilt nicht, wenn auf der Deponie oder dem
+[^F775746_13_BJNR090010009BJNE003206130]: Der Zuordnungswert gilt nicht, wenn auf der Deponie oder dem
 Deponieabschnitt seit dem 16. Juli 2005 ausschließlich nicht
 gefährliche Abfälle oder Deponieersatzbaustoffe abgelagert oder
 eingesetzt werden.
-[^F775746_14_BJNR090010009BJNE003205129]: Untersuchung entfällt bei Bodenmaterial ohne mineralische
+[^F775746_14_BJNR090010009BJNE003206130]: Untersuchung entfällt bei Bodenmaterial ohne mineralische
 Fremdbestandteile.
-[^F775746_15_BJNR090010009BJNE003205129]: [^F775746_16_BJNR090010009BJNE003205129]: Überschreitungen des Sulfatwertes bis zu einem Wert von 600 mg/l sind
+[^F775746_15_BJNR090010009BJNE003206130]: [^F775746_16_BJNR090010009BJNE003206130]: Überschreitungen des Sulfatwertes bis zu einem Wert von 600 mg/l sind
 zulässig, wenn der C             o             -Wert der
 Perkolationsprüfung den Wert von 1 500 mg/l bei L/S = 0,1 l/kg nicht
 überschreitet.
-[^F775746_17_BJNR090010009BJNE003205129]: Überschreitungen des Antimonwertes nach Nummer 3.18a sind zulässig,
+[^F775746_17_BJNR090010009BJNE003206130]: Überschreitungen des Antimonwertes nach Nummer 3.18a sind zulässig,
 wenn der C             o             -Wert der Perkolationsprüfung bei
 L/S = 0,1 l/kg nach Nummer 3.18b nicht überschritten wird.
 Bei Überschreitung des Zuordnungswertes ist die Ursache zu prüfen. Im
@@ -5357,7 +5398,7 @@ des Zuordnungswertes bei Bodenmaterial oder aufbereitetem Baggergut
 mit Zustimmung der zuständigen Behörde im Einzelfall zulässig, wenn
 eine Wasserhaushaltsschicht gemäß Anhang 1 Nummer 2.3.1.1 errichtet
 wird.
-[^F775746_19_BJNR090010009BJNE003205129]: 
+[^F775746_19_BJNR090010009BJNE003206130]: 
 
 ### Anhang 4 Vorgaben zur Beprobung (Probenahme, Probevorbereitung und Untersuchung von Abfällen und Deponieersatzbaustoffen) (zu § 6 Absatz 2, § 8 Absatz 1, 3 und 5, § 23)
 
@@ -5410,21 +5451,22 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
     Anteils**
 
     Die Bestimmung der in Anhang 3 aufgeführten Zuordnungswerte ist nach
-    folgenden Verfahren durchzuführen. Gleichwertige Verfahren nach dem
+    folgendem Verfahren durchzuführen. Gleichwertige Verfahren nach dem
     Stand der Technik sind mit Zustimmung der zuständigen Behörde am Sitz
     der Untersuchungsstelle zulässig. Dabei kann als Entscheidungshilfe
     die Methodensammlung Feststoffuntersuchung der LAGA herangezogen
     werden, abrufbar unter https://www.laga-
-    online.de/Publikationen-50-Informationen.html, wobei insbesondere die
-    grün gekennzeichneten Verfahren heranzuziehen sind. Soweit weitere,
-    nachfolgend nicht genannte Parameter zu untersuchen sind, legt die
-    zuständige Behörde das Untersuchungsverfahren fest. Dabei muss die
-    Bestimmungsgrenze eines gewählten Analysenverfahrens um mindestens
-    einen Faktor von drei kleiner sein als der Wert des entsprechenden
-    Parameters. Die Ermittlung der Nachweis- und Bestimmungsgrenze erfolgt
-    nach DIN 32645, Ausgabe November 2008, Chemische Analytik – Nachweis-,
-    Erfassungs- und Bestimmungsgrenze unter Wiederholbedingungen –,
-    Begriffe, Verfahren, Auswertung.
+    online.de/Publikationen-50-Informationen.html. In der Methodensammlung
+    Feststoffuntersuchung grün gekennzeichnete Verfahren können ohne
+    gesonderte behördliche Zustimmung als gleichwertig angewendet werden.
+    Soweit weitere, nachfolgend nicht genannte Parameter zu untersuchen
+    sind, legt die zuständige Behörde das Untersuchungsverfahren fest.
+    Dabei muss die Bestimmungsgrenze eines gewählten Analysenverfahrens um
+    mindestens einen Faktor von drei kleiner sein als der Wert des
+    entsprechenden Parameters. Die Ermittlung der Nachweis- und
+    Bestimmungsgrenze erfolgt nach DIN 32645, Ausgabe November 2008,
+    Chemische Analytik – Nachweis-, Erfassungs- und Bestimmungsgrenze
+    unter Wiederholbedingungen –, Begriffe, Verfahren, Auswertung.
 
 
 **3.1** **Bestimmung der Gesamtgehalte im Feststoff**
@@ -5577,13 +5619,13 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 **3.2.1.2** **Eluatherstellung mit jeweils konstantem pH-Wert 4 und
     11/Säureneutralisationskapazität**
 
-    Bestimmung der Eluierbarkeit mit wässrigen Medien bei konstantem pH-
-    Wert – Kapitel 5 der von der Länderarbeitsgemeinschaft Abfall
-    herausgegebenen Richtlinie für das Vorgehen bei physikalischen und
-    chemischen Untersuchungen von Abfällen, verunreinigten Böden und
-    Materialien aus dem Altlastenbereich (LAGA-Richtlinie EW 98), Stand
-    September 2017, abrufbar unter https://www.laga-
-    online.de/Publikationen-50-Mitteilungen.html
+    DIN EN 14997, Ausgabe Mai 2015
+    Charakterisierung von Abfällen – Untersuchung des Elutionsverhaltens –
+    Einfluss des pH-Wertes auf die Elution bei kontinuierlicher pH-Wert-
+    Kontrolle
+    Abweichend von den Vorgaben der genannten Norm wird die Elution
+    lediglich bei pH-Wert 4 und 11, mit einer maximalen Korngröße von 10
+    mm und bei einer Elutionsdauer von 24 h durchgeführt.
 
 
 **3.2.2** **Perkolationsprüfung im Aufwärtsstrom**
@@ -5614,15 +5656,16 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
     Kohlenstoffs (TOC) und des gelösten organischen Kohlenstoffs (DOC)
 
 
-**3.2.4.2** **DOC bei einem pH-Wert zwischen 7,5 und 8**
+**3.2.4.2** **Eluatherstellung für die DOC-Bestimmung bei einem pH-Wert zwischen
+    7,5 und 8**
 
-    Bestimmung der Eluierbarkeit mit wässrigen Medien bei konstantem pH-
-    Wert – Kapitel 5 der Richtlinie für das Vorgehen bei physikalischen
-    und chemischen Untersuchungen von Abfällen, verunreinigten Böden und
-    Materialien aus dem Altlastenbereich – Herstellung und Untersuchung
-    von wässrigen Eluaten (LAGA-Richtlinie EW 98), Stand September 2017,
-    abrufbar unter https://www.laga-
-    online.de/Publikationen-50-Mitteilungen.html
+    DIN EN 14997, Ausgabe Mai 2015
+    Charakterisierung von Abfällen – Untersuchung des Elutionsverhaltens –
+    Einfluss des pH-Wertes auf die Elution bei kontinuierlicher pH-Wert-
+    Kontrolle
+    Abweichend von den Vorgaben der genannten Norm wird die Elution
+    lediglich bei pH-Wert 7,5 – 8, mit einer maximalen Korngröße von 10 mm
+    und bei einer Elutionsdauer von 24 h durchgeführt.
 
 
 **3.2.5** **Phenole**
@@ -6590,7 +6633,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 
     *        *   Parameter nach Anhang 3 Nummer 2
 
-        *[^f772033_34_BJNR090010009BJNE003303116]
+        *[^f772033_34_BJNR090010009BJNE003304130]
    maximal zulässige Abweichung
 
 
@@ -6700,13 +6743,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
         https://www.laga-online.de/Publikationen-50-Mitteilungen.html.
 
 
-    3.  LAGA-Mitteilung 33, LAGA EW 98 – Richtlinie für das Vorgehen bei
-        physikalischen und chemischen Untersuchungen von Abfällen,
-        verunreinigten Böden und Materialien aus dem Altlastenbereich –
-        Herstellung und Untersuchung von wässrigen Eluaten – Kapitel 5
-        Bestimmung der Eluierbarkeit mit wässrigen Medien bei konstantem pH-
-        Wert (Kurzbezeichnung EW 98 p), Stand September 2017, abrufbar unter
-        https://www.laga-online.de/Publikationen-50-Mitteilungen.html.
+    3.  (weggefallen)
 
 
     4.  LAGA-Mitteilung 35, Bestimmung des Gehaltes an Kohlenwasserstoffen in
@@ -6725,7 +6762,7 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 
     Bei Parametern, die in Prozent angegeben sind: relative
     Abweichungsmöglichkeit.
-[^f772033_34_BJNR090010009BJNE003303116]: 
+[^f772033_34_BJNR090010009BJNE003304130]: 
 
 ### Anhang 5 Information, Dokumentation, Kontrollen, Betrieb (zu § 4 Nummer 2, den §§ 9, 10 Absatz 2, § 11 Absatz 2, § 12 Absatz 1 bis 3, § 13 Absatz 1 bis 3 und 5, § 17 Absatz 2, § 23 Satz 1)
 
