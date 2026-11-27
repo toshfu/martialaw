@@ -1574,15 +1574,15 @@ Zerlegungsanteil oder der Steuermessbetrag entfallen würde.
         unter Satz 3 fallen;
 
 
-    3.  bei Betrieben, die ausschließlich Energiespeicheranlagen im Sinne des
-        § 3 Nummer 15d des Energiewirtschaftsgesetzes betreiben, zu einem
-        Zehntel das in Nummer 1 bezeichnete Verhältnis und zu neun Zehnteln
-        das Verhältnis, in dem die Summe der installierten Leistung in allen
-        Betriebsstätten (§ 28) zur installierten Leistung in den einzelnen
-        Betriebsstätten steht.
 
 
 
+3.  bei Betrieben, die ausschließlich Energiespeicheranlagen im Sinne des
+    § 3 Nummer 15d des Energiewirtschaftsgesetzes betreiben, zu einem
+    Zehntel das in Nummer 1 bezeichnete Verhältnis und zu neun Zehnteln
+    das Verhältnis, in dem die Summe der installierten Leistung in allen
+    Betriebsstätten (§ 28) zur installierten Leistung in den einzelnen
+    Betriebsstätten steht.
 
 
 
