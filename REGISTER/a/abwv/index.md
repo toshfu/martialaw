@@ -1,5 +1,5 @@
 ---
-Title: Verordnung über Anforderungen an das Einleiten von Abwasser in Gewässer
+Title: Verordnung über Anforderungen an das Einleiten von Abwasser
 jurabk: AbwV
 layout: default
 origslug: abwv
@@ -7,7 +7,7 @@ slug: abwv
 
 ---
 
-# Verordnung über Anforderungen an das Einleiten von Abwasser in Gewässer (AbwV)
+# Verordnung über Anforderungen an das Einleiten von Abwasser (AbwV)
 
 Ausfertigungsdatum
 :   1997-03-21
@@ -19,7 +19,7 @@ Neugefasst durch
 :   Bek. v. 17.6.2004 I 1108, 2625;
 
 Zuletzt geändert durch
-:   Art. 1 V v. 17.4.2024 I Nr. 132
+:   Art. 8 Abs. 4 V v. 19.11.2026 I Nr. 352
 
 Diese Verordnung dient in Teilen auch der Umsetzung der Richtlinien
 des Rates
@@ -101,7 +101,7 @@ des Rates
 ## § 1 Anwendungsbereich
 
 (1) Diese Verordnung bestimmt die Mindestanforderungen für das
-Einleiten von Abwasser in Gewässer aus den in den Anhängen bestimmten
+Einleiten von Abwasser aus den in den Anhängen bestimmten
 Herkunftsbereichen sowie Anforderungen an die Errichtung, den Betrieb
 und die Benutzung von Abwasseranlagen.
 
@@ -255,14 +255,14 @@ Anhängen Anforderungen an den Ort des Anfalls des Abwassers oder vor
 der Vermischung gestellt, bleiben Absätze 4 und 5 unberührt.
 
 
-## § 4 Analyse- und Messverfahren
+## § 4 Analyse- und Messverfahren; Anforderungen an Laboratorien
 
 (1) Die Anforderungen in den Anhängen beziehen sich auf die Analyse-
 und Messverfahren gemäß der Anlage 1. Die in der Anlage 1 und den
 Anhängen genannten Deutschen Einheitsverfahren zur Wasser-, Abwasser-
 und Schlammuntersuchung (DEV), DIN-, DIN EN-, DIN ISO-, DIN EN ISO-
 Normen und technischen Regeln der Wasserchemische Gesellschaft werden
-vom Beuth Verlag GmbH, Berlin, und von der Wasserchemischen
+von der DIN Media GmbH, Berlin, und von der Wasserchemischen
 Gesellschaft in der Gesellschaft Deutscher Chemiker, Wiley-VCH Verlag,
 Weinheim (Bergstraße), herausgegeben. Die genannten
 Verfahrensvorschriften sind beim Deutschen Patentamt in München
@@ -270,6 +270,13 @@ archivmäßig gesichert niedergelegt.
 
 (2) In der wasserrechtlichen Zulassung können andere, gleichwertige
 Verfahren festgesetzt werden.
+
+(3) Die Laboratorien, die Analysen- und Messverfahren für die
+Einleitung von Abwasser aus Anlagen nach § 1 Absatz 3 der
+Industriekläranlagen-Zulassungs- und Überwachungsverordnung
+durchführen, haben ein Qualitätsmanagementsystem anzuwenden, das den
+allgemein anerkannten Regeln der Technik entspricht und sicherstellt,
+dass Daten von gleicher wissenschaftlicher Qualität erhoben werden.
 
 
 ## § 5 Bezugspunkt der Anforderungen
