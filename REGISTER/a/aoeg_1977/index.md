@@ -1189,7 +1189,7 @@ Fassung nicht erfüllt sind.
 
 ### § 19a Aufbewahrungsfristen
 
-(1)§ 147 Abs. 3 der Abgabenordnung in der Fassung des Artikels 2 des
+(1) § 147 Abs. 3 der Abgabenordnung in der Fassung des Artikels 2 des
 Gesetzes vom 19. Dezember 1998 (BGBl. I S. 3816) gilt erstmals für
 Unterlagen, deren Aufbewahrungsfrist nach § 147 Abs. 3 der
 Abgabenordnung in der bis zum 23. Dezember 1998 geltenden Fassung noch
