@@ -19,6 +19,9 @@ Fundstelle
 Zuletzt geändert durch
 :   Art. 3 Abs. 1 G v. 13.7.2026 I Nr. 207
 
+Änderung durch
+:   Art. 4 V v. 19.11.2026 I Nr. 352 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+
 
 ## Abschnitt 1 - Allgemeine Vorschriften
 
@@ -631,10 +634,10 @@ informationstechnischen Systems regeln die Länder durch Vereinbarung.
 
 (1) Ungeachtet des § 54 Absatz 3 des Kreislaufwirtschaftsgesetzes, des
 § 2 Absatz 1 des Verpackungsrecht-Durchführungsgesetzes, des § 2
-Absatz 3 Satz 1 des Elektro- und Elektronikgerätegesetzes und des § 1
-Absatz 3 Satz 1 des Batteriegesetzes sind von der Erlaubnispflicht
-nach § 54 Absatz 1 Satz 1 des Kreislaufwirtschaftsgesetzes auch
-ausgenommen:
+Absatz 3 Satz 1 des Elektro- und Elektronikgerätegesetzes und des § 2
+Absatz 2 Satz 1 des Batterierecht-Durchführungsgesetzes sind von der
+Erlaubnispflicht nach § 54 Absatz 1 Satz 1 des
+Kreislaufwirtschaftsgesetzes auch ausgenommen:
 
 1.  Sammler, Beförderer, Händler und Makler von gefährlichen Abfällen, die
     im Rahmen wirtschaftlicher Unternehmen tätig sind,
@@ -702,22 +705,27 @@ bestätigten Anzeige mitzuführen. Sofern die Behörde die Anzeige noch
 nicht bestätigt hat, ist dies von dem Anzeigenden auf der Kopie oder
 dem Ausdruck der Anzeige zu vermerken. In diesem Fall ist die mit dem
 Vermerk versehene Kopie oder der mit dem Vermerk versehene Ausdruck
-der Anzeige mitzuführen. Als Entsorgungsfachbetriebe zertifizierte
-Sammler und Beförderer von gefährlichen Abfällen, die nach § 54 Absatz
-3 Nummer 2 von der Erlaubnispflicht nach § 54 Absatz 1 Satz 1 des
-Kreislaufwirtschaftsgesetzes ausgenommen sind, haben das aktuell
+der Anzeige mitzuführen. Die Kopie oder der Ausdruck kann statt durch
+Aushändigen des Dokumentes auch elektronisch zugänglich gemacht
+werden. Als Entsorgungsfachbetriebe zertifizierte Sammler und
+Beförderer von gefährlichen Abfällen, die nach § 54 Absatz 3 Nummer 2
+von der Erlaubnispflicht nach § 54 Absatz 1 Satz 1 des
+Kreislaufwirtschaftsgesetzes ausgenommen sind, haben zudem das aktuell
 gültige Zertifikat nach § 56 Absatz 3 des Kreislaufwirtschaftsgesetzes
 elektronisch oder als Ausdruck mitzuführen. Sammler und Beförderer von
 gefährlichen Abfällen, die einen EMAS-Standort betreiben und nach § 12
 Absatz 1 Nummer 4 von der Erlaubnispflicht nach § 54 Absatz 1 Satz 1
-des Kreislaufwirtschaftsgesetzes ausgenommen sind, haben zudem eine
-Kopie der aktuell gültigen Registrierungsurkunde mitzuführen.
+des Kreislaufwirtschaftsgesetzes ausgenommen sind, haben zudem die
+aktuell gültige Registrierungsurkunde elektronisch oder als Ausdruck
+oder als Kopie mitzuführen.
 
 (2) Soweit die Tätigkeit erlaubnispflichtig ist, haben Sammler und
 Beförderer von gefährlichen Abfällen eine Kopie oder einen Ausdruck
 der Erlaubnis mitzuführen. Die Mitführungspflicht gilt auch bei der
-Beförderung von nicht gefährlichen Abfällen. Im Falle des Eintritts
-der Genehmigungsfiktion nach § 54 Absatz 6 Satz 2 des
+Beförderung von nicht gefährlichen Abfällen. Die Kopie oder der
+Ausdruck kann statt durch Aushändigen des Dokumentes auch elektronisch
+zugänglich gemacht werden. Im Falle des Eintritts der
+Genehmigungsfiktion nach § 54 Absatz 6 Satz 2 des
 Kreislaufwirtschaftsgesetzes in Verbindung mit § 42a des
 Verwaltungsverfahrensgesetzes ist eine Kopie des Antrags nach § 9
 Absatz 1 oder ein Ausdruck des Antrags nach § 11 Absatz 1 und sofern
