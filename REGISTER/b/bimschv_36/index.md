@@ -17,10 +17,7 @@ Fundstelle
 :   BGBl I: 2007, 60
 
 Zuletzt geändert durch
-:   Art. 1 V v. 4.6.2024 I Nr. 183
-
-Änderung durch
-:   Art. 4 G v. 1.6.2026 I Nr. 163 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+:   Art. 4 G v. 1.6.2026 I Nr. 163
 
 
 
@@ -218,10 +215,6 @@ den Sätzen 1 und 2 zur Verfügung stellt.
 DIN-Normen, auf die in dieser Verordnung verwiesen wird, sind im Beuth
 Verlag GmbH, Berlin, erschienen und in der Deutschen
 Nationalbibliothek archivmäßig gesichert hinterlegt.
-
-
-## § 11 (weggefallen)
-
 
 (zu § 4)
 
