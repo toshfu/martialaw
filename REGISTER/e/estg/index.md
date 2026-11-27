@@ -2072,8 +2072,8 @@ veranlassten unentgeltlichen Überlassung von Wirtschaftsgütern an
 diese Körperschaft oder bei einer teilentgeltlichen Überlassung von
 Wirtschaftsgütern mit dem unentgeltlichen Teil in Zusammenhang stehen
 und der Steuerpflichtige zu mehr als einem Viertel unmittelbar oder
-mittelbar am Grund-oder Stammkapital dieser Körperschaft beteiligt ist
-oder war.
+mittelbar am Grund- oder Stammkapital dieser Körperschaft beteiligt
+ist oder war.
 7             Für die Anwendung des Satzes 1 ist die Absicht zur
 Erzielung von Betriebsvermögensmehrungen oder Einnahmen im Sinne des §
 3 Nummer 40 oder von Vergütungen im Sinne des § 3 Nummer 40a
@@ -11310,7 +11310,7 @@ Sonstige Einkünfte sind
     93 Absatz 3 ist § 34 Absatz 1 entsprechend anzuwenden.
     14                   § 20 Absatz 1 Nummer 6 Satz 9 in der ab dem 27.
     Juli 2016 geltenden Fassung findet keine Anwendung.
-    16                   Nummer 1 Satz 3 Buchstabe a Doppelbuchstabe aa
+    15                   Nummer 1 Satz 3 Buchstabe a Doppelbuchstabe aa
     Satz 9 gilt entsprechend.
 
 
@@ -12865,7 +12865,7 @@ Einkunftsart im Sinne des Satzes 1 die Einkünfte beider Ehegatten
 zusammengerechnet.
 
 (4) Bei der Ermittlung der tatsächlichen und der durchschnittlichen
-Einkünfte aus Land-und Forstwirtschaft im Sinne der Absätze 2 und 3
+Einkünfte aus Land- und Forstwirtschaft im Sinne der Absätze 2 und 3
 bleiben außer Betracht:
 
 1.  außerordentliche Einkünfte nach § 34 Absatz 2,
@@ -19777,12 +19777,11 @@ worden ist, so wird eine Veranlagung nur durchgeführt,
     und der im Kalenderjahr insgesamt erzielte Arbeitslohn höher ist als
     die Summe aus dem Grundfreibetrag (§ 32a Absatz 1 Satz 2 Nummer 1),
     dem Arbeitnehmer-Pauschbetrag (§ 9a Satz 1 Nummer 1 Buchstabe a) und
-    dem Sonderausgaben- Pauschbetrag (§ 10c Satz 1) oder bei Ehegatten,
-    die die Voraussetzungen des § 26 Absatz 1 erfüllen, höher ist als die
-    Summe aus dem doppelten Grundfreibetrag, dem Arbeitnehmer-
-    Pauschbetrag und dem doppelten Sonderausgaben- Pauschbetrag; dasselbe
-    gilt für einen Steuerpflichtigen, der zum Personenkreis des § 1 Absatz
-    2 gehört;
+    dem Sonderausgaben-Pauschbetrag (§ 10c Satz 1) oder bei Ehegatten, die
+    die Voraussetzungen des § 26 Absatz 1 erfüllen, höher ist als die
+    Summe aus dem doppelten Grundfreibetrag, dem Arbeitnehmer-Pauschbetrag
+    und dem doppelten Sonderausgaben-Pauschbetrag; dasselbe gilt für einen
+    Steuerpflichtigen, der zum Personenkreis des § 1 Absatz 2 gehört;
 
 
 4a. wenn bei einem Elternpaar, bei dem die Voraussetzungen des § 26 Absatz
