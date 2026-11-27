@@ -16,7 +16,7 @@ Fundstelle
 :   BGBl I: 2021, 1858
 
 Zuletzt geändert durch
-:   Art. 12 Abs. 15 G v. 22.10.2026 I Nr. 318
+:   Art. 2 G v. 20.11.2026 I Nr. 355
 
 Stand: Ersetzt G v. 22.6.2004 I 1190 (TKG 2004)
 
@@ -9795,18 +9795,12 @@ personenbezogener Daten fest:
 1.  Einzelheiten der nach § 165 Absatz 1 bis 7 zu treffenden technischen
     Vorkehrungen und sonstigen Maßnahmen unter Beachtung der verschiedenen
     Gefährdungspotenziale der öffentlichen Telekommunikationsnetze und
-    öffentlich zugänglichen Telekommunikationsdienste,
+    öffentlich zugänglichen Telekommunikationsdienste und
 
 
-2.  welche Funktionen kritische Funktionen im Sinne von § 2 Nummer 23
-    Buchstabe c Doppelbuchstabe bb des BSI-Gesetzes sind, die von
-    kritischen Komponenten im Sinne von § 2 Nummer 23 des BSI-Gesetzes
-    realisiert werden, und
-
-
-3.  wer als Betreiber öffentlicher Telekommunikationsnetze und als
-    Anbieter öffentlich zugänglicher Telekommunikationsdienste mit
-    erhöhtem Gefährdungspotenzial einzustufen ist.
+2.  welche Funktionen kritische Funktionen sind, die von kritischen
+    Komponenten im Sinne von § 2 Nummer 23 des BSI-Gesetzes realisiert
+    werden.
 
 
 
