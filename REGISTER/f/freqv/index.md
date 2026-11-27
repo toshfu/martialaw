@@ -18,6 +18,9 @@ Fundstelle
 Zuletzt geändert durch
 :   Art. 1 V v. 3.6.2021 I 1372
 
+Änderung durch
+:   Art. 1 V v. 18.11.2026 I Nr. 347 mWv 24.11.2026 noch nicht berücksichtigt
+
 [^f780695_01_BJNR332600013]:     Die Verpflichtungen aus der Richtlinie 98/34/EG des Europäischen
     Parlaments und des Rates vom 22. Juni 1998 über ein
     Informationsverfahren auf dem Gebiet der Normen und technischen
