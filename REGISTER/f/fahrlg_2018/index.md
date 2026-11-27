@@ -18,7 +18,10 @@ Fundstelle
 Zuletzt geändert durch
 :   Art. 122 G v. 10.8.2021 I 3436
 
-Stand: Ersetzt G 9231-7 v. 25.08.1969 I 1336 (FahrlG);
+Änderung durch
+:   Art. 3 G v. 20.11.2026 I Nr. 356 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+
+Stand: Ersetzt G 9231-7 v. 25.08.1969 I 1336 (FahrlG)
 
 ## Inhaltsverzeichnis
 
