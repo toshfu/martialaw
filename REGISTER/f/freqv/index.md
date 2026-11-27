@@ -16,10 +16,7 @@ Fundstelle
 :   BGBl I: 2013, 3326
 
 Zuletzt geändert durch
-:   Art. 1 V v. 3.6.2021 I 1372
-
-Änderung durch
-:   Art. 1 V v. 18.11.2026 I Nr. 347 mWv 24.11.2026 noch nicht berücksichtigt
+:   Art. 1 V v. 18.11.2026 I Nr. 347
 
 [^f780695_01_BJNR332600013]:     Die Verpflichtungen aus der Richtlinie 98/34/EG des Europäischen
     Parlaments und des Rates vom 22. Juni 1998 über ein
@@ -89,7 +86,8 @@ Teil A Frequenzzuweisungen und Nutzungsbestimmungen;
 
 Teil B Erläuterung der Nutzungsbestimmungen;
 
-    1.  Internationale Nutzungsbestimmungen;
+    1.  Internationale Nutzungsbestimmungen, denen der Buchstabe „D“
+        vorangestellt ist;
 
 
     2.  Nationale Nutzungsbestimmungen.
@@ -509,16 +507,18 @@ außer Kraft.
 
 Der Bundesrat hat zugestimmt.
 
+(zu § 2 Absatz 1)
 
 ## Anlage Frequenzzuweisungstabelle für die Bundesrepublik Deutschland
 
-(BGBl. I 2013, 3330 – 3382; bzgl. der einzelnen Änderungen vgl.
-Fußnote)
+(Fundstelle: BGBl. 2026 I Nr. 347, S. 3 – 54)
 
 
 ## **Teil A**
 
 ## **Frequenzzuweisungen und Nutzungsbestimmungen**
+
+
 
 
 *    *   Lfd.
@@ -545,8 +545,7 @@ Fußnote)
 
     *   **8,3 – 9**
 
-    *[^f780695_02_BJNR332600013BJNE000804119]
-   WETTERHILFENFUNKDIENST D54A
+    *   WETTERHILFENFUNKDIENST D54A
 
     *   ziv.
 
@@ -860,7 +859,7 @@ Fußnote)
 *    *   30
 
     *   **495 – 505**
-        D82C
+        D82C D82D
         2 5
 
     *   MOBILER SEEFUNKDIENST
@@ -882,7 +881,7 @@ Fußnote)
 *    *   32
 
     *   **526,5 – 1 606,5**
-        2 5 6
+        2 3 5 6
 
     *   RUNDFUNKDIENST
 
@@ -1022,7 +1021,7 @@ Fußnote)
 *    *   44
 
     *   **2 170 – 2 173,5**
-        2 5
+        2 3 5
 
     *   MOBILER SEEFUNKDIENST
 
@@ -1032,8 +1031,7 @@ Fußnote)
 *    *   45
 
     *   **2 173,5 – 2 190,5**
-        D108 D109 D110
-        D111
+        D108 D109 D110 D111
         2 5
 
     *   MOBILFUNKDIENST
@@ -1045,7 +1043,7 @@ Fußnote)
 *    *   46
 
     *   **2 190,5 – 2 194**
-        2 5
+        2 3 5
 
     *   MOBILER SEEFUNKDIENST
 
@@ -1243,8 +1241,7 @@ Fußnote)
 *    *   64
 
     *   **4 063 – 4 438**
-        D109 D110 D128
-        D130 D131 D132
+        D82D D109 D110 D128 D130 D131 D132
         2 3 5
 
     *   MOBILER SEEFUNKDIENST
@@ -1334,8 +1331,7 @@ Fußnote)
     *   **5 003 – 5 005**
         2 5
 
-    *   NORMALFREQUENZ- UND ZEITZEICHENFUNKDIENST
-        Weltraumforschungsfunkdienst
+    *   NORMALFREQUENZ- UND ZEITZEICHENFUNKDIENST Weltraumforschungsfunkdienst
 
     *   ziv.
 
@@ -1376,16 +1372,13 @@ Fußnote)
 *    *   75A
 
     *   **5 351,5 – 5 366,5**
+        2 5
 
     *   FESTER FUNKDIENST
         MOBILFUNKDIENST außer mobiler Flugfunkdienst
+        Amateurfunkdienst D133B
 
     *   ziv., mil.
-
-
-*    *   2 5
-
-    *   Amateurfunkdienst D133B
 
 
 *    *   76
@@ -1458,7 +1451,7 @@ Fußnote)
 
     *   **6 200 – 6 525**
         D109 D110 D130
-        D132 D137
+        D132 D137 D137A
         2 3 5
 
     *   MOBILER SEEFUNKDIENST
@@ -1536,8 +1529,8 @@ Fußnote)
         D143B
         2 5
 
-    *   RUNDFUNKDIENST
-        FESTER FUNKDIENST
+    *   FESTER FUNKDIENST
+        RUNDFUNKDIENST
         Mobiler Landfunkdienst
 
     *   ziv., mil.
@@ -1569,7 +1562,7 @@ Fußnote)
 
     *   **8 195 – 8 815**
         D109 D110 D111
-        D132 D145
+        D132 D137A D145
         2 3 5
 
     *   MOBILER SEEFUNKDIENST
@@ -1762,7 +1755,7 @@ Fußnote)
 
     *   **11 650 – 12 050**
         D147
-        2 5
+        2 3 5
 
     *   RUNDFUNKDIENST
 
@@ -1806,6 +1799,7 @@ Fußnote)
 
     *   **12 330 – 13 200**
         D109 D110 D132
+        D137A
         2 3 5
 
     *   MOBILER SEEFUNKDIENST
@@ -1894,7 +1888,7 @@ Fußnote)
 *    *   122
 
     *   **13 600 – 13 800**
-        2 5
+        2 3 5
 
     *   RUNDFUNKDIENST
 
@@ -1991,7 +1985,7 @@ Fußnote)
 *    *   131
 
     *   **15 100 – 15 600**
-        2 5
+        2 3 5
 
     *   RUNDFUNKDIENST
 
@@ -2055,6 +2049,7 @@ Fußnote)
 
     *   **16 460 – 17 360**
         D109 D110 D132
+        D137A
         2 3 5
 
     *   MOBILER SEEFUNKDIENST
@@ -2096,7 +2091,7 @@ Fußnote)
 *    *   141
 
     *   **17 550 – 17 900**
-        2 5
+        2 3 5
 
     *   RUNDFUNKDIENST
 
@@ -2256,7 +2251,7 @@ Fußnote)
 *    *   156
 
     *   **21 450 – 21 850**
-        2 5 8
+        2 3 5 8
 
     *   RUNDFUNKDIENST
 
@@ -2287,7 +2282,7 @@ Fußnote)
 *    *   159
 
     *   **22 000 – 22 720**
-        D132
+        D132 D137A
         2 3 5 8
 
     *   MOBILER SEEFUNKDIENST
@@ -2461,7 +2456,7 @@ Fußnote)
 
     *   **25 550 – 25 670**
         D149
-        2 5 8
+        2 3 5 8
 
     *   RADIOASTRONOMIEFUNKDIENST
 
@@ -2471,7 +2466,7 @@ Fußnote)
 *    *   176
 
     *   **25 670 – 26 100**
-        2 5 8
+        2 3 5 8
 
     *   RUNDFUNKDIENST
 
@@ -2654,7 +2649,7 @@ Fußnote)
 *    *   191
 
     *   **39 – 39,5**
-        5 31
+        3 5 31
 
     *   MOBILFUNKDIENST
         Fester Funkdienst
@@ -2666,7 +2661,7 @@ Fußnote)
 *    *   192
 
     *   **39,5 – 39,85**
-        5 31
+        3 5 31
 
     *   MOBILFUNKDIENST
         Fester Funkdienst
@@ -2676,11 +2671,23 @@ Fußnote)
 
 *    *   193
 
-    *   **39,85 – 41**
+    *   **39,85 – 40**
+        5 10 31
+
+    *   MOBILFUNKDIENST
+        Fester Funkdienst
+
+    *   ziv., mil.
+
+
+*    *   193A
+
+    *   **40 – 41**
         D150
         5 10 31
 
     *   MOBILFUNKDIENST
+        Erderkundungsfunkdienst über Satelliten (aktiv) D159A
         Fester Funkdienst
 
     *   ziv., mil.
@@ -2693,6 +2700,7 @@ Fußnote)
         5 31
 
     *   MOBILFUNKDIENST
+        Erderkundungsfunkdienst über Satelliten (aktiv) D159A
         Fester Funkdienst
 
     *   mil.
@@ -2705,6 +2713,7 @@ Fußnote)
         5 31
 
     *   MOBILER LANDFUNKDIENST
+        Erderkundungsfunkdienst über Satelliten (aktiv) D159A
 
     *   mil.
 
@@ -2735,7 +2744,7 @@ Fußnote)
 *    *   196
 
     *   **68 – 70**
-        5 31
+        3 5 31
 
     *   MOBILER LANDFUNKDIENST
 
@@ -2745,7 +2754,7 @@ Fußnote)
 *    *   197
 
     *   **70 – 74,2**
-        5 13 31
+        5 12 13 31
 
     *   FESTER FUNKDIENST
         MOBILFUNKDIENST außer mobiler Flugfunkdienst
@@ -2756,7 +2765,7 @@ Fußnote)
 *    *   198
 
     *   **74,2 – 74,8**
-        5 31
+        3 5 31
 
     *   MOBILER LANDFUNKDIENST
 
@@ -2777,7 +2786,7 @@ Fußnote)
 *    *   200
 
     *   **75,2 – 78,7**
-        5 31
+        3 5 31
 
     *   MOBILER LANDFUNKDIENST
 
@@ -2833,6 +2842,7 @@ Fußnote)
         5 31
 
     *   MOBILER FLUGFUNKDIENST (R)
+        MOBILER FLUGFUNKDIENST ÜBER SATELLITEN (R) D198A D198B
 
     *   ziv., mil.
 
@@ -3038,10 +3048,6 @@ Fußnote)
     *   ziv.
 
 
-*    *
-
-*    *
-
 *    *   219B
 
     *   **157,3375 – 161,7875**
@@ -3068,7 +3074,7 @@ Fußnote)
 
 *    *   219D
 
-    *   **161,9375 - 161,9625**
+    *   **161,9375 – 161,9625**
         D226
         3 5 31
 
@@ -3098,8 +3104,8 @@ Fußnote)
         3 5 31
 
     *   MOBILFUNKDIENST außer mobiler Flugfunkdienst
-        Mobiler Seefunkdienst über Satelliten (Richtung Erde – Weltraum)
-        D228AA
+        Mobiler Seefunkdienst über Satelliten
+        (Richtung Erde – Weltraum) D228AA
 
     *   ziv.
 
@@ -3332,7 +3338,8 @@ Fußnote)
     *   **401 – 402**
         5 31
 
-    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (Richtung Erde – Weltraum)
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN
+        (Richtung Erde – Weltraum)
         WELTRAUMFERNWIRKFUNKDIENST
         (Richtung Weltraum – Erde)
         WETTERHILFENFUNKDIENST
@@ -3347,7 +3354,8 @@ Fußnote)
     *   **402 – 403**
         5 31
 
-    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (Richtung Erde – Weltraum)
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN
+        (Richtung Erde – Weltraum)
         WETTERHILFENFUNKDIENST
         WETTERFUNKDIENST ÜBER SATELLITEN
         (Richtung Erde – Weltraum)
@@ -3369,8 +3377,7 @@ Fußnote)
 *    *   243
 
     *   **406 – 406,1**
-        D265
-        D266
+        D265 D266
         5 31
 
     *   MOBILFUNKDIENST ÜBER SATELLITEN
@@ -3382,8 +3389,7 @@ Fußnote)
 *    *   244
 
     *   **406,1 – 410**
-        D149
-        D265
+        D149 D265
         5 31
 
     *   MOBILER LANDFUNKDIENST
@@ -3444,7 +3450,7 @@ Fußnote)
         3 5 21 31
 
     *   RUNDFUNKDIENST 6 14
-        Mobiler Landfunkdienst D296
+        Mobilfunkdienst außer mobiler Flugfunkdienst D296
 
     *   ziv.
 
@@ -3454,7 +3460,7 @@ Fußnote)
     *   **694 – 790**
         5 31 36A 41
 
-    *   MOBILFUNKDIENST außer mobiler Flugfunkdienst D317A
+    *   MOBILFUNKDIENST außer mobiler Flugfunkdienst D312B D317A
 
     *   ziv., mil.
 
@@ -3464,7 +3470,7 @@ Fußnote)
     *   **790 – 862**
         3 5 31
 
-    *   MOBILFUNKDIENST außer mobiler Flugfunkdienst D317A
+    *   MOBILFUNKDIENST außer mobiler Flugfunkdienst D312B D317A
 
     *   ziv.
 
@@ -3474,7 +3480,7 @@ Fußnote)
     *   **862 – 960**
         5 31
 
-    *   MOBILFUNKDIENST außer mobiler Flugfunkdienst D317A
+    *   MOBILFUNKDIENST außer mobiler Flugfunkdienst D312B D317A
 
     *   ziv., mil.
 
@@ -3522,12 +3528,13 @@ Fußnote)
 *    *   255
 
     *   **1 240 – 1 250**
+        D332A
         5 13 31
 
-    *   ORTUNGSFUNKDIENST
-        NAVIGATIONSFUNKDIENST ÜBER SATELLITEN
+    *   NAVIGATIONSFUNKDIENST ÜBER SATELLITEN
         (Richtung Weltraum – Erde) D329
         (Richtung Weltraum – Weltraum) D329A
+        ORTUNGSFUNKDIENST
         Amateurfunkdienst
         Erderkundungsfunkdienst über Satelliten (aktiv)
         Weltraumforschungsfunkdienst (aktiv)
@@ -3538,6 +3545,7 @@ Fußnote)
 *    *   256
 
     *   **1 250 – 1 260**
+        D332A
         5 31
 
     *   FLUGNAVIGATIONSFUNKDIENST
@@ -3554,7 +3562,7 @@ Fußnote)
 *    *   257
 
     *   **1 260 – 1 300**
-        D282
+        D282 D332A
         5 13 23 31
 
     *   NAVIGATIONSFUNKDIENST ÜBER SATELLITEN
@@ -3638,7 +3646,7 @@ Fußnote)
 
     *   **1 429 – 1 452**
         D338A
-        5 31
+        5 13 31
 
     *   FESTER FUNKDIENST
         MOBILFUNKDIENST außer mobiler Flugfunkdienst D341A
@@ -3649,7 +3657,7 @@ Fußnote)
 *    *   264
 
     *   **1 452 – 1 492**
-        5 31 38
+        3 5 31 38
 
     *   MOBILFUNKDIENST außer mobiler Flugfunkdienst
 
@@ -3834,8 +3842,8 @@ Fußnote)
         MOBILER SEEFUNKDIENST ÜBER SATELLITEN
         (Richtung Weltraum – Erde) D373 D373A
         Mobilfunkdienst über Satelliten
-        (Richtung Weltraum – Erde) außer mobiler Seefunkdienst über Satelliten
-        (Richtung Weltraum – Erde)
+        (Richtung Weltraum – Erde) außer mobiler Seefunkdienst über
+        Satelliten (Richtung Weltraum – Erde)
         Ortungsfunkdienst über Satelliten
         (Richtung Erde – Weltraum)
 
@@ -3987,10 +3995,10 @@ Fußnote)
     *   **1 690 – 1 700**
         5 31
 
-    *   WETTERHILFENFUNKDIENST
+    *   FESTER FUNKDIENST 25
         WETTERFUNKDIENST ÜBER SATELLITEN
         (Richtung Weltraum – Erde)
-        FESTER FUNKDIENST 25
+        WETTERHILFENFUNKDIENST
 
     *   mil.
 
@@ -4189,7 +4197,7 @@ Fußnote)
 *    *   304
 
     *   **2 483,5 – 2 500**
-        D150
+        D150 D402
         31
 
     *   MOBILFUNKDIENST ÜBER SATELLITEN
@@ -4205,7 +4213,7 @@ Fußnote)
     *   **2 500 – 2 520**
         5 31
 
-    *   MOBILFUNKDIENST außer mobiler Flugfunkdienst D384A 37
+    *   MOBILFUNKDIENST außer mobiler Flugfunkdienst D384A D409A 37
 
     *   ziv.
 
@@ -4216,7 +4224,7 @@ Fußnote)
         D339
         5 31
 
-    *   MOBILFUNKDIENST außer mobiler Flugfunkdienst D384A 37
+    *   MOBILFUNKDIENST außer mobiler Flugfunkdienst D384A D409A 37
 
     *   ziv.
 
@@ -4227,7 +4235,7 @@ Fußnote)
         D149
         5 31
 
-    *   MOBILFUNKDIENST außer mobiler Flugfunkdienst D384A 37
+    *   MOBILFUNKDIENST außer mobiler Flugfunkdienst D384A D409A 37
         Radioastronomiefunkdienst
 
     *   ziv.
@@ -4239,7 +4247,7 @@ Fußnote)
         D149
         5 31
 
-    *   MOBILFUNKDIENST außer mobiler Flugfunkdienst D384A 37
+    *   MOBILFUNKDIENST außer mobiler Flugfunkdienst D384A D409A 37
         Radioastronomiefunkdienst
 
     *   ziv.
@@ -4286,25 +4294,25 @@ Fußnote)
 
     *   **2 900 – 3 100**
         D425
-        5 31
+        5 13 31
 
     *   NAVIGATIONSFUNKDIENST D426
         NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
 
-    *   ziv., mil.
+    *   mil.
 
 
 *    *   313
 
     *   **3 100 – 3 300**
         D149
-        5 31
+        5 13 31
 
     *   NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
         Erderkundungsfunkdienst über Satelliten (aktiv)
         Weltraumforschungsfunkdienst (aktiv)
 
-    *   ziv., mil.
+    *   mil.
 
 
 *    *   314
@@ -4376,8 +4384,7 @@ Fußnote)
 *    *   319
 
     *   **4 200 – 4 400**
-        D436
-        D438
+        D436 D438
         5 31
 
     *   FLUGNAVIGATIONSFUNKDIENST
@@ -4523,8 +4530,7 @@ Fußnote)
     *   **5 350 – 5 460**
         5 31
 
-    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN
-        (aktiv) D448B
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (aktiv) D448B
         FLUGNAVIGATIONSFUNKDIENST D449
         NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST D448D
         WELTRAUMFORSCHUNGSFUNKDIENST (aktiv) D448C
@@ -4550,8 +4556,7 @@ Fußnote)
     *   **5 470 – 5 570**
         5 31
 
-    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN
-        (aktiv) D448B
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (aktiv) D448B
         MOBILFUNKDIENST außer mobiler Flugfunkdienst D446A D450A
         NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST D450B
         SEENAVIGATIONSFUNKDIENST
@@ -4648,7 +4653,7 @@ Fußnote)
     *   FESTER FUNKDIENST
         FESTER FUNKDIENST ÜBER SATELLITEN
         (Richtung Erde – Weltraum)
-        MOBILFUNKDIENST
+        MOBILFUNKDIENST D457E
 
     *   ziv.
 
@@ -4663,7 +4668,7 @@ Fußnote)
         FESTER FUNKDIENST ÜBER SATELLITEN
         (Richtung Erde – Weltraum)
         (Richtung Weltraum – Erde) D458B
-        MOBILFUNKDIENST
+        MOBILFUNKDIENST D457E
 
     *   ziv.
 
@@ -4671,10 +4676,11 @@ Fußnote)
 *    *   341
 
     *   **7 075 – 7 250**
-        D460A; 460B
+        D460A 460B
         5 31
 
     *   FESTER FUNKDIENST
+        MOBILFUNKDIENST D457E
         WELTRAUMFORSCHUNGSFUNKDIENST
         (Richtung Erde – Weltraum)
 
@@ -4710,36 +4716,24 @@ Fußnote)
 *    *   343A
 
     *   **7 375 – 7 550**
+        D461AC
+        5 31
 
     *   FESTER FUNKDIENST
+        MOBILER SEEFUNKDIENST ÜBER SATELLITEN
+        (Richtung Weltraum – Erde) D461AA D461AB
+        WETTERFUNKDIENST ÜBER SATELLITEN
+        (Richtung Weltraum – Erde) D461A
+        Fester Funkdienst über Satelliten
+        (Richtung Weltraum – Erde) 29
 
     *   ziv., mil.
-
-
-*    *   5 31
-
-    *   WETTERFUNKDIENST ÜBER SATELLITEN
-
-
-*    *
-    *   (Richtung Weltraum – Erde) D461A
-
-
-*    *
-    *   MOBILER SEEFUNKDIENST ÜBER SATELLITEN
-
-
-*    *
-    *   (Richtung Weltraum – Erde) D461AA D461AB
-
-
-*    *
-    *   Fester Funkdienst über Satelliten 29
 
 
 *    *   344
 
     *   **7 550 – 7 725**
+        D461AC
         5 31
 
     *   FESTER FUNKDIENST
@@ -4752,6 +4746,7 @@ Fußnote)
 *    *   345
 
     *   **7 725 – 7 750**
+        D461AC
         5 31
 
     *   FESTER FUNKDIENST
@@ -4871,8 +4866,8 @@ Fußnote)
         5 31
 
     *   FLUGNAVIGATIONSFUNKDIENST D337
-        SEENAVIGATIONSFUNKDIENST D472
         NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
+        SEENAVIGATIONSFUNKDIENST D472
 
     *   ziv., mil.
 
@@ -4883,9 +4878,9 @@ Fußnote)
         D474
         5 31
 
-    *   NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (aktiv) D474A D474D
+        NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
         SEENAVIGATIONSFUNKDIENST D472
-        ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (aktiv) D474A D474D
 
     *   ziv., mil.
 
@@ -4896,9 +4891,9 @@ Fußnote)
         D474 D475A D475B D476A
         5 31
 
-    *   NAVIGATIONSFUNKDIENST D475
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (aktiv)
+        NAVIGATIONSFUNKDIENST D475
         NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
-        ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (aktiv)
         WELTRAUMFORSCHUNGSFUNKDIENST (aktiv)
 
     *   ziv., mil.
@@ -4910,10 +4905,10 @@ Fußnote)
         D476A
         5 31
 
-    *   NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (aktiv) 13
         NAVIGATIONSFUNKDIENST
+        NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
         WELTRAUMFORSCHUNGSFUNKDIENST (aktiv) 13
-        ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (aktiv) 13
 
     *   mil.
 
@@ -4926,8 +4921,8 @@ Fußnote)
 
     *   NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
         Erderkundungsfunkdienst über Satelliten (aktiv) 13
-        Weltraumforschungsfunkdienst (aktiv) 13
         Fester Funkdienst
+        Weltraumforschungsfunkdienst (aktiv) 13
 
     *   mil.
 
@@ -4937,9 +4932,9 @@ Fußnote)
     *   **9 900 – 10 000**
         5 31
 
-    *   NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (aktiv) D474A D474D
+        NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
         Fester Funkdienst
-        ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (aktiv) D474A D474D
 
     *   mil.
 
@@ -4963,10 +4958,10 @@ Fußnote)
     *   **10 – 10,4**
         5 31
 
-    *   MOBILFUNKDIENST
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (aktiv) D474A
+        MOBILFUNKDIENST
         NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
         Amateurfunkdienst 13
-        ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (aktiv) D474A
 
     *   mil.
 
@@ -5076,7 +5071,7 @@ Fußnote)
 
     *   FESTER FUNKDIENST
         FESTER FUNKDIENST ÜBER SATELLITEN
-        (Richtung Erde – Weltraum)
+        (Richtung Erde – Weltraum) D496A
 
     *   ziv.
 
@@ -5227,6 +5222,7 @@ Fußnote)
 *    *   381
 
     *   **15,4 – 15,7**
+        D511G
         5 31
 
     *   FLUGNAVIGATIONSFUNKDIENST
@@ -5266,8 +5262,8 @@ Fußnote)
 
     *   FESTER FUNKDIENST
         FESTER FUNKDIENST ÜBER SATELLITEN
-        (Richtung Weltraum – Erde)
-        (Richtung Erde – Weltraum) D516
+        (Richtung Weltraum – Erde) D517B
+        (Richtung Erde – Weltraum) D516 D517B
 
     *   ziv.
 
@@ -5280,7 +5276,9 @@ Fußnote)
 
     *   FESTER FUNKDIENST
         FESTER FUNKDIENST ÜBER SATELLITEN
-        (Richtung Weltraum – Erde)
+        (Richtung Weltraum – Erde) D517B
+        (Richtung Erde – Weltraum) D520
+        INTERSATELLITENFUNKDIENST D521A
 
     *   ziv.
 
@@ -5292,7 +5290,8 @@ Fußnote)
 
     *   FESTER FUNKDIENST
         FESTER FUNKDIENST ÜBER SATELLITEN
-        (Richtung Weltraum – Erde)
+        (Richtung Weltraum – Erde) D517B
+        INTERSATELLITENFUNKDIENST D521A
 
     *   ziv.
 
@@ -5317,7 +5316,8 @@ Fußnote)
 
     *   FESTER FUNKDIENST
         FESTER FUNKDIENST ÜBER SATELLITEN
-        (Richtung Weltraum – Erde)
+        (Richtung Weltraum – Erde) D517B
+        INTERSATELLITENFUNKDIENST D521A
 
     *   ziv.
 
@@ -5331,6 +5331,7 @@ Fußnote)
         FESTER FUNKDIENST ÜBER SATELLITEN
         (Richtung Weltraum – Erde)
         (Richtung Erde – Weltraum) D523B
+        INTERSATELLITENFUNKDIENST D521A D523DA
 
     *   ziv.
 
@@ -5342,7 +5343,8 @@ Fußnote)
         5 31
 
     *   FESTER FUNKDIENST ÜBER SATELLITEN
-        (Richtung Weltraum – Erde)
+        (Richtung Weltraum – Erde) D517B
+        INTERSATELLITENFUNKDIENST D521A
 
     *   ziv.
 
@@ -5354,7 +5356,8 @@ Fußnote)
         5 31
 
     *   FESTER FUNKDIENST ÜBER SATELLITEN
-        (Richtung Weltraum – Erde)
+        (Richtung Weltraum – Erde) D517B
+        INTERSATELLITENFUNKDIENST D521A
         MOBILFUNKDIENST ÜBER SATELLITEN
         (Richtung Weltraum – Erde)
 
@@ -5364,6 +5367,7 @@ Fußnote)
 *    *   392
 
     *   **20,2 – 21,2**
+        D529A
         5 31
 
     *   FESTER FUNKDIENST ÜBER SATELLITEN
@@ -5402,8 +5406,9 @@ Fußnote)
         5 31 34 36
 
     *   FESTER FUNKDIENST
+        MOBILER FLUGFUNKDIENST (OR) D531A D531B D531C D531D D531F
 
-    *   ziv.
+    *   ziv., mil.
 
 
 *    *   396
@@ -5523,7 +5528,8 @@ Fußnote)
         5 31 34
 
     *   FESTER FUNKDIENST
-        FESTER FUNKDIENST ÜBER SATELLITEN D532B
+        FESTER FUNKDIENST ÜBER SATELLITEN
+        (Richtung Erde – Weltraum) D532B
         MOBILFUNKDIENST D338A D532AB
 
     *   ziv.
@@ -5548,12 +5554,13 @@ Fußnote)
     *   **25,5 – 26,5**
         5 31 34
 
-    *   FESTER FUNKDIENST
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN
+        (Richtung Weltraum – Erde)
+        FESTER FUNKDIENST
         INTERSATELLITENFUNKDIENST D536
         MOBILFUNKDIENST D338A D532AB
-        ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (Richtung Weltraum – Erde)
-        Normalfrequenz- und Zeitzeichenfunkdienst über Satelliten
-        (Richtung Erde – Weltraum)
+        Normalfrequenz- und Zeitzeichenfunkdienst über Satelliten (Richtung
+        Erde – Weltraum)
 
     *   ziv.
 
@@ -5563,12 +5570,13 @@ Fußnote)
     *   **26,5 – 27**
         5 31 34
 
-    *   FESTER FUNKDIENST
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN
+        (Richtung Weltraum – Erde)
+        FESTER FUNKDIENST
         INTERSATELLITENFUNKDIENST D536
         MOBILFUNKDIENST D338A D532AB
-        ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (Richtung Weltraum – Erde)
-        Normalfrequenz- und Zeitzeichenfunkdienst über Satelliten
-        (Richtung Erde – Weltraum)
+        Normalfrequenz- und Zeitzeichenfunkdienst über Satelliten (Richtung
+        Erde – Weltraum)
 
     *   ziv., mil.
 
@@ -5579,8 +5587,8 @@ Fußnote)
         5 31
 
     *   FESTER FUNKDIENST
-        MOBILFUNKDIENST D338A D532AB
         INTERSATELLITENFUNKDIENST D536
+        MOBILFUNKDIENST D338A D532AB
 
     *   ziv., mil.
 
@@ -5593,7 +5601,8 @@ Fußnote)
 
     *   FESTER FUNKDIENST
         FESTER FUNKDIENST ÜBER SATELLITEN
-        (Richtung Erde – Weltraum)
+        (Richtung Erde – Weltraum) D517B
+        INTERSATELLITENFUNKDIENST D521A
 
     *   ziv.
 
@@ -5606,7 +5615,8 @@ Fußnote)
 
     *   FESTER FUNKDIENST
         FESTER FUNKDIENST ÜBER SATELLITEN
-        (Richtung Erde – Weltraum)
+        (Richtung Erde – Weltraum) D517B
+        INTERSATELLITENFUNKDIENST D521A
 
     *   ziv.
 
@@ -5620,6 +5630,7 @@ Fußnote)
     *   FESTER FUNKDIENST
         FESTER FUNKDIENST ÜBER SATELLITEN
         (Richtung Erde – Weltraum) D535A D541A
+        INTERSATELLITENFUNKDIENST D521A
 
     *   ziv.
 
@@ -5631,7 +5642,8 @@ Fußnote)
         5 31
 
     *   FESTER FUNKDIENST ÜBER SATELLITEN
-        (Richtung Erde – Weltraum)
+        (Richtung Erde – Weltraum) D517B
+        INTERSATELLITENFUNKDIENST D521A
 
     *   ziv.
 
@@ -5639,7 +5651,7 @@ Fußnote)
 *    *   414
 
     *   **30 – 31**
-        D338A
+        D338A D529A
         5 31
 
     *   FESTER FUNKDIENST ÜBER SATELLITEN
@@ -5774,8 +5786,7 @@ Fußnote)
     *   **34,7 – 35,2**
         5 31
 
-    *   NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
-        Weltraumforschungsfunkdienst
+    *   NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST Weltraumforschungsfunkdienst
 
     *   ziv., mil.
 
@@ -5785,8 +5796,8 @@ Fußnote)
     *   **35,2 – 35,5**
         5 31
 
-    *   WETTERHILFENFUNKDIENST
-        NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
+    *   NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
+        WETTERHILFENFUNKDIENST
 
     *   ziv., mil.
 
@@ -5796,7 +5807,7 @@ Fußnote)
     *   **35,5 – 36**
         5 31
 
-    *   ERDERKUNDUNGSFUNKDIENST (aktiv)
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (aktiv)
         NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
         WELTRAUMFORSCHUNGSFUNKDIENST (aktiv)
         WETTERHILFENFUNKDIENST
@@ -5810,8 +5821,7 @@ Fußnote)
         D149 D550A
         5 31
 
-    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN
-        (passiv) 13
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (passiv) 13
         FESTER FUNKDIENST
         MOBILFUNKDIENST
         WELTRAUMFORSCHUNGSFUNKDIENST (passiv) 13
@@ -5835,11 +5845,11 @@ Fußnote)
 
     *   **37,5 – 39,5**
         D547
-        5 31
+        3 5 31
 
     *   FESTER FUNKDIENST D550D
         FESTER FUNKDIENST ÜBER SATELLITEN
-        (Richtung Weltraum – Erde) D550C
+        (Richtung Weltraum – Erde) D550C D550CA
         MOBILFUNKDIENST außer mobiler Flugfunkdienst D550B
 
     *   ziv.
@@ -5889,13 +5899,14 @@ Fußnote)
 
     *   **40,5 – 42,5**
         D547
-        5 31
+        3 5 31
 
     *   FESTER FUNKDIENST
-        RUNDFUNKDIENST ÜBER SATELLITEN
-        RUNDFUNKDIENST
-        FESTER FUNKDIENST ÜBER SATELLITEN (Richtung Weltraum – Erde) 550C
+        FESTER FUNKDIENST ÜBER SATELLITEN
+        (Richtung Weltraum – Erde) 550C
         MOBILER LANDFUNKDIENST D550B
+        RUNDFUNKDIENST
+        RUNDFUNKDIENST ÜBER SATELLITEN
 
     *   ziv.
 
@@ -5904,7 +5915,7 @@ Fußnote)
 
     *   **42,5 – 43,5**
         D149 D547
-        5 31
+        3 5 31
 
     *   FESTER FUNKDIENST
         FESTER FUNKDIENST ÜBER SATELLITEN
@@ -5919,7 +5930,7 @@ Fußnote)
 
     *   **43,5 – 47**
         D554
-        5 31
+        3 5 31
 
     *   MOBILFUNKDIENST D553
         MOBILFUNKDIENST ÜBER SATELLITEN
@@ -5944,7 +5955,7 @@ Fußnote)
 
     *   **47,2 – 47,5**
         D552A
-        5 31
+        3 5 31
 
     *   FESTER FUNKDIENST
         FESTER FUNKDIENST ÜBER SATELLITEN
@@ -5957,7 +5968,7 @@ Fußnote)
 *    *   437
 
     *   **47,5 – 47,9**
-        5 31
+        3 5 31
 
     *   FESTER FUNKDIENST
         FESTER FUNKDIENST ÜBER SATELLITEN
@@ -5972,7 +5983,7 @@ Fußnote)
 
     *   **47,9 – 48,2**
         D552A
-        5 31
+        3 5 31
 
     *   FESTER FUNKDIENST
         FESTER FUNKDIENST ÜBER SATELLITEN
@@ -5985,7 +5996,7 @@ Fußnote)
 *    *   439
 
     *   **48,2 – 48,54**
-        5 31
+        3 5 31
 
     *   FESTER FUNKDIENST
         FESTER FUNKDIENST ÜBER SATELLITEN
@@ -6000,7 +6011,7 @@ Fußnote)
 
     *   **48,54 – 49,44**
         D149 D340 D555
-        31
+        3 31
 
     *   FESTER FUNKDIENST
         FESTER FUNKDIENST ÜBER SATELLITEN
@@ -6014,7 +6025,7 @@ Fußnote)
 
     *   **49,44 – 50,2**
         D338A
-        5 31
+        3 5 31
 
     *   FESTER FUNKDIENST
         FESTER FUNKDIENST ÜBER SATELLITEN
@@ -6138,7 +6149,7 @@ Fußnote)
     *   **59 – 59,3**
         5 31
 
-    *   ERDERKUNDUNGSFUNKDIENST
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (passiv)
         FESTER FUNKDIENST
         INTERSATELLITENFUNKDIENST D556A
         MOBILFUNKDIENST D558
@@ -6212,10 +6223,10 @@ Fußnote)
 
     *   FESTER FUNKDIENST
         FESTER FUNKDIENST ÜBER SATELLITEN
-        (Richtung Erde – Weltraum)
+        (Richtung Weltraum – Erde)
         MOBILFUNKDIENST
         MOBILFUNKDIENST ÜBER SATELLITEN
-        (Richtung Erde – Weltraum)
+        (Richtung Weltraum – Erde)
 
     *   ziv., mil.
 
@@ -6228,7 +6239,7 @@ Fußnote)
 
     *   FESTER FUNKDIENST
         FESTER FUNKDIENST ÜBER SATELLITEN
-        (Richtung Erde – Weltraum)
+        (Richtung Weltraum – Erde)
         MOBILFUNKDIENST
         RUNDFUNKDIENST
         RUNDFUNKDIENST ÜBER SATELLITEN
@@ -6279,9 +6290,9 @@ Fußnote)
     *   NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
         Amateurfunkdienst
         Amateurfunkdienst über Satelliten
+        Radioastronomiefunkdienst
         Weltraumforschungsfunkdienst
         (Richtung Weltraum – Erde)
-        Radioastronomiefunkdienst
 
     *   ziv., mil.
 
@@ -6553,8 +6564,7 @@ Fußnote)
         D149
         5 31
 
-    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN
-        (aktiv) D562E
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (aktiv) D562E
         FESTER FUNKDIENST
         INTERSATELLITENFUNKDIENST
         MOBILFUNKDIENST D558
@@ -6609,7 +6619,7 @@ Fußnote)
         D340
         31
 
-    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (passiv)
         RADIOASTRONOMIEFUNKDIENST
         WELTRAUMFORSCHUNGSFUNKDIENST (passiv)
 
@@ -6636,11 +6646,8 @@ Fußnote)
         D149
         5 31
 
-    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN
-        (passiv)
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (passiv)
         FESTER FUNKDIENST
-        FESTER FUNKDIENST ÜBER SATELLITEN
-        (Richtung Weltraum – Erde)
         MOBILFUNKDIENST
         RADIOASTRONOMIEFUNKDIENST
         WELTRAUMFORSCHUNGSFUNKDIENST (passiv)
@@ -6899,9 +6906,11 @@ Fußnote)
         D563B
         5 31
 
-    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (passiv)
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (passiv) D563AA
+        FESTER FUNKDIENST
         FESTER FUNKDIENST ÜBER SATELLITEN
         (Richtung Weltraum – Erde)
+        MOBILFUNKDIENST
         WELTRAUMFORSCHUNGSFUNKDIENST (passiv)
 
     *   ziv., mil.
@@ -6909,7 +6918,7 @@ Fußnote)
 
 *    *   503
 
-    *   **238 – 240**
+    *   **238 – 239,2**
         5 31
 
     *   FESTER FUNKDIENST
@@ -6923,13 +6932,27 @@ Fußnote)
     *   ziv., mil.
 
 
+*    *   503A
+
+    *   **239,2 – 240**
+        5 31
+
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (passiv)
+        FESTER FUNKDIENST ÜBER SATELLITEN
+        (Richtung Weltraum – Erde)
+        NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
+        NAVIGATIONSFUNKDIENST
+        NAVIGATIONSFUNKDIENST ÜBER SATELLITEN
+
+    *   ziv., mil.
+
+
 *    *   504
 
     *   **240 – 241**
         5 31
 
-    *   FESTER FUNKDIENST
-        MOBILFUNKDIENST
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (passiv)
         NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
 
     *   ziv., mil.
@@ -6937,8 +6960,52 @@ Fußnote)
 
 *    *   505
 
-    *   **241 – 248**
+    *   **241 – 242,2**
+        D149
+        5 10 31
+
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (passiv)
+        NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
+        RADIOASTRONOMIEFUNKDIENST
+        Amateurfunkdienst
+        Amateurfunkdienst über Satelliten
+
+    *   ziv., mil.
+
+
+*    *   505A
+
+    *   **242,2 – 244,2**
         D138 D149
+        5 10 31
+
+    *   NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
+        RADIOASTRONOMIEFUNKDIENST
+        Amateurfunkdienst
+        Amateurfunkdienst über Satelliten
+
+    *   ziv., mil.
+
+
+*    *   505B
+
+    *   **244,2 – 247,2**
+        D138 D149
+        5 10 31
+
+    *   ERDERKUNDUNGSFUNKDIENST ÜBER SATELLITEN (passiv)
+        NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
+        RADIOASTRONOMIEFUNKDIENST
+        Amateurfunkdienst
+        Amateurfunkdienst über Satelliten
+
+    *   ziv., mil.
+
+
+*    *   505C
+
+    *   **247,2 – 248**
+        D149
         5 10 31
 
     *   NICHTNAVIGATORISCHER ORTUNGSFUNKDIENST
@@ -7031,2365 +7098,2129 @@ Fußnote)
     *
 
 
-   _\_\__\_\__\_\__\_\__
-
-
-## **Teil B**
+   ## **Teil B**
 
 ## **Erläuterung der Nutzungsbestimmungen**
 
-**1. Internationale Nutzungsbestimmungen**
 
-*    *   D54A
+**1. Internationale Nutzungsbestimmungen**
 
-    *   Die Nutzung des Frequenzbereichs 8,3 – 11,3 kHz durch den
-        Wetterhilfenfunkdienst ist auf passive Nutzungen begrenzt. Funkstellen
-        des Wetterhilfenfunkdienstes genießen keinen Schutz vor Störungen
-        durch Aussendungen von Funkstellen des Navigationsfunkdienstes, die
-        vor dem 1. Januar 2013 beim Funkbüro der Internationalen
-        Fernmeldeunion (International Telecommunication Union – ITU)
-        notifiziert werden.
+D54A Die Nutzung des Frequenzbereichs 8,3 – 11,3 kHz durch den
+    Wetterhilfenfunkdienst ist auf passive Nutzungen begrenzt. Funkstellen
+    des Wetterhilfenfunkdienstes genießen keinen Schutz vor Störungen
+    durch Aussendungen von Funkstellen des Navigationsfunkdienstes, die
+    vor dem 1. Januar 2013 beim Funkbüro der Internationalen
+    Fernmeldeunion (International Telecommunication Union – ITU)
+    notifiziert werden.
 
 
-*    *   D56
+D56 Funkstellen der Funkdienste, denen die Frequenzbereiche 14 – 19,95
+    kHz, 20,05 – 70 kHz, 72 – 84 kHz und 86 – 90 kHz zugewiesen sind,
+    können Normalfrequenzen und Zeitzeichen aussenden.
 
-    *   Funkstellen der Funkdienste, denen die Frequenzbereiche 14 – 19,95
-        kHz, 20,05 – 70 kHz, 72 – 84 kHz und 86 – 90 kHz zugewiesen sind,
-        können Normalfrequenzen und Zeitzeichen aussenden.
 
+D57 Die Benutzung der Frequenzbereiche 14 – 19,95 kHz, 20,05 – 70 kHz, 72
+    – 84 kHz und 86 – 90 kHz durch den mobilen Seefunkdienst ist auf
+    Küstenfunkstellen des Telegraphiefunkdienstes (nur A1A und F1B)
+    beschränkt. Ausnahmsweise ist die Benutzung der Sendeart J2B oder J7B
+    unter der Bedingung zugelassen, dass die erforderliche Bandbreite die
+    Breite nicht übersteigt, die normalerweise bei der Sendeart A1A oder
+    F1B in diesen Bereichen beansprucht wird.
 
-*    *   D57
 
-    *   Die Benutzung der Frequenzbereiche 14 – 19,95 kHz, 20,05 – 70 kHz, 72
-        – 84 kHz und 86 – 90 kHz durch den mobilen Seefunkdienst ist auf
-        Küstenfunkstellen des Telegraphiefunkdienstes (nur A1A und F1B)
-        beschränkt. Ausnahmsweise ist die Benutzung der Sendeart J2B oder J7B
-        unter der Bedingung zugelassen, dass die erforderliche Bandbreite die
-        Breite nicht übersteigt, die normalerweise bei der Sendeart A1A oder
-        F1B in diesen Bereichen beansprucht wird.
+D60 Im Frequenzbereich 117,6 – 129 kHz dürfen Funknavigationssysteme, die
+    Impulse aussenden, unter der Bedingung benutzt werden, dass sie bei
+    anderen Diensten, denen dieser Frequenzbereich zugewiesen ist, keine
+    Störungen verursachen.
 
 
-*    *   D60
+D64 Für Funkstellen des festen Funkdienstes und des mobilen
+    Seefunkdienstes in den Frequenzbereichen, die diesen Funkdiensten
+    zwischen 110 und 148,5 kHz zugewiesen sind, sind nur die Sendearten
+    A1A, F1B, A2C, A3C, F1C oder F3C zugelassen. Ausnahmsweise ist für
+    Funkstellen des mobilen Seefunkdienstes auch die Sendeart J2B oder J7B
+    zugelassen.
 
-    *   Im Frequenzbereich 117,6 – 129 kHz dürfen Funknavigationssysteme, die
-        Impulse aussenden, unter der Bedingung benutzt werden, dass sie bei
-        anderen Diensten, denen dieser Frequenzbereich zugewiesen ist, keine
-        Störungen verursachen.
 
+D67A Innerhalb des Frequenzbereichs 130 – 148,5 kHz ist dem
+    Amateurfunkdienst der Frequenzteilbereich 135,7 – 137,8 kHz
+    zugewiesen. Beim Betreiben von Amateurfunkstellen in diesem
+    Frequenzbereich darf eine maximale isotrope Strahlungsleistung (EIRP)
+    von 1 Watt nicht überschritten werden.
 
-*    *   D64
 
-    *   Für Funkstellen des festen Funkdienstes und des mobilen
-        Seefunkdienstes in den Frequenzbereichen, die diesen Funkdiensten
-        zwischen 110 und 148,5 kHz zugewiesen sind, sind nur die Sendearten
-        A1A, F1B, A2C, A3C, F1C oder F3C zugelassen. Ausnahmsweise ist für
-        Funkstellen des mobilen Seefunkdienstes auch die Sendeart J2B oder J7B
-        zugelassen.
+D73 Der Frequenzbereich 283,5 – 325 kHz darf im Seenavigationsfunkdienst
+    auch für die Übermittlung ergänzender navigatorischer Angaben mittels
+    schmalbandiger Techniken benutzt werden, wenn hierdurch keine
+    Störungen beim Empfang von Funkfeuern des Navigationsfunkdienstes
+    verursacht werden.
 
 
-*    *   D67A
+D79 Die Benutzung der Frequenzbereiche 415 – 495 kHz und 505 – 526,5 kHz
+    durch den mobilen Seefunkdienst ist auf Telegraphiefunk beschränkt.
 
-    *   Innerhalb des Frequenzbereichs 130 – 148,5 kHz ist dem
-        Amateurfunkdienst der Frequenzteilbereich 135,7 – 137,8 kHz
-        zugewiesen. Beim Betreiben von Amateurfunkstellen in diesem
-        Frequenzbereich darf eine maximale isotrope Strahlungsleistung (EIRP)
-        von 1 Watt nicht überschritten werden.
 
+D80A Funkstellen des Amateurfunkdienstes dürfen im Frequenzbereich 472 –
+    479 kHz eine maximale Strahlungsleistung (ERP) von 1 Watt nicht
+    überschreiten.
 
-*    *   D73
 
-    *   Der Frequenzbereich 283,5 – 325 kHz darf im Seenavigationsfunkdienst
-        auch für die Übermittlung ergänzender navigatorischer Angaben mittels
-        schmalbandiger Techniken benutzt werden, wenn hierdurch keine
-        Störungen beim Empfang von Funkfeuern des Navigationsfunkdienstes
-        verursacht werden.
+D82 Im mobilen Seefunkdienst darf die Frequenz 490 kHz nur von
+    Küstenfunkstellen für die Aussendung von Nachrichten für die
+    Sicherheit mit Hilfe von Schmalbandtelegraphie für
+    Fernschreibübertragung benutzt werden. Bei der Benutzung des
+    Frequenzbereichs 415 – 495 kHz durch den Flugnavigationsfunkdienst ist
+    sicherzustellen, dass keine Störungen auf der Frequenz 490 kHz
+    verursacht werden.
 
 
-*    *   D79
+D82C Der Frequenzbereich 495 – 505 kHz wird für das internationale
+    Navigationsdatensystem (NAVDAT-System) verwendet. NAVDAT-
+    Sendefunkstellen sind auf Küstenfunkstellen beschränkt.
 
-    *   Die Benutzung der Frequenzbereiche 415 – 495 kHz und 505 – 526,5 kHz
-        durch den mobilen Seefunkdienst ist auf Telegraphiefunk beschränkt.
 
+D82D Beim Aufbau von Küstenfunkstellen im Navigationsdatensystem (NAVDAT-
+    System) auf den Frequenzen 500 kHz und 4 226 kHz sind die
+    international festgelegten Nutzungsbedingungen einzuhalten. Die
+    Betriebsparameter der NAVDAT-Systeme sind gemäß der Verfahren der
+    Internationalen Seeschifffahrtsorganisation zu koordinieren.
 
-*    *   D80A
 
-    *   Funkstellen des Amateurfunkdienstes dürfen im Frequenzbereich 472 –
-        479 kHz eine maximale Strahlungsleistung (ERP) von 1 Watt nicht
-        überschreiten.
+D84 Im mobilen Seefunkdienst wird die Frequenz 518 kHz ausschließlich für
+    die Aussendung von Nachrichten für die Sicherheit der Seeschifffahrt
+    mittels Funkfernschreiben von Küstenfunkstellen an Schiffe benutzt.
 
 
-*    *   D82
+D92 In den Frequenzbereichen 1 606,5 – 1 625 kHz, 1 635 – 1 800 kHz, 1 850
+    – 2 160 kHz, 2 194 – 2 300 kHz und 2 502 – 2 850 kHz dürfen
+    Funkortungssysteme betrieben werden, sofern die mittlere
+    Strahlungsleistung dieser Funkstellen 50 Watt nicht überschreitet.
 
-    *   Im mobilen Seefunkdienst darf die Frequenz 490 kHz nur von
-        Küstenfunkstellen für die Aussendung von Nachrichten für die
-        Sicherheit mit Hilfe von Schmalbandtelegraphie für
-        Fernschreibübertragung benutzt werden. Bei der Benutzung des
-        Frequenzbereichs 415 – 495 kHz durch den Flugnavigationsfunkdienst ist
-        sicherzustellen, dass keine Störungen auf der Frequenz 490 kHz
-        verursacht werden.
 
+D96 Im Frequenzbereich 1 850 – 1 890 kHz darf die Spitzenleistung der
+    Amateurfunkstellen 75 Watt nicht überschreiten und im Frequenzbereich
+    1 890 – 2 000 kHz darf die Spitzenleistung der Amateurfunkstellen 10
+    Watt nicht überschreiten.
 
-*    *   D82C
 
-    *   Der Frequenzbereich 495 – 505 kHz wird für das internationale NAVDAT-
-        System verwendet. NAVDAT-Sendefunkstellen sind auf Küstenfunkstellen
-        beschränkt.
+D104 Die Benutzung des Frequenzbereichs 2 025 – 2 045 kHz durch den
+    Wetterhilfenfunkdienst ist auf ozeanographische Bojenfunkstellen
+    beschränkt.
 
 
-*    *   D84
+D108 Die Trägerfrequenz 2 182 kHz ist eine internationale Not- und
+    Anruffrequenz für Sprechfunk.
 
-    *   Im mobilen Seefunkdienst wird die Frequenz 518 kHz ausschließlich für
-        die Aussendung von Nachrichten für die Sicherheit der Seeschifffahrt
-        mittels Funkfernschreiben von Küstenfunkstellen an Schiffe benutzt.
 
+D109 Die Frequenzen 2 187,5 kHz, 4 207,5 kHz, 6 312 kHz, 8 414,5 kHz,
+    12 577 kHz und 16 804,5 kHz sind internationale Notfrequenzen für
+    digitalen Selektivruf.
 
-*    *   D92
 
-    *   In den Frequenzbereichen 1 606,5 – 1 625 kHz, 1 635 – 1 800 kHz, 1 850
-        – 2 160 kHz, 2 194 – 2 300 kHz und 2 502 – 2 850 kHz dürfen
-        Funkortungssysteme betrieben werden, sofern die mittlere
-        Strahlungsleistung dieser Funkstellen 50 Watt nicht überschreitet.
+D110 Die Frequenzen 2 174,5 kHz, 4 177,5 kHz, 6 268 kHz, 8 376,5 kHz,
+    12 520 kHz und 16 695 kHz werden für das automatische
+    Verbindungssystem (ACS) verwendet.
 
 
-*    *   D96
+D111 Die Trägerfrequenzen 2 182 kHz, 3 023 kHz, 5 680 kHz und 8 364 kHz
+    sowie die Frequenzen 121,5 MHz, 156,525 MHz, 156,8 MHz und 243 MHz
+    dürfen in Übereinstimmung mit den Verfahren, die für die
+    terrestrischen Funkdienste gelten, zusätzlich für Such- und
+    Rettungsarbeiten benutzt werden, wenn diese bemannte Weltraumfahrzeuge
+    betreffen. Dies gilt auch für die Frequenzen 10 003 kHz, 14 993 kHz
+    und 19 993 kHz, jedoch müssen die Aussendungen auf jeder dieser
+    Frequenzen innerhalb der Grenzen von ± 3 kHz der betreffenden Frequenz
+    gehalten werden.
 
-    *   Im Frequenzbereich 1 850 – 1 890 kHz darf die Spitzenleistung der
-        Amateurfunkstellen 75 Watt nicht überschreiten und im Frequenzbereich
-        1 890 – 2 000 kHz darf die Spitzenleistung der Amateurfunkstellen 10
-        Watt nicht überschreiten.
 
+D115 Die Trägerfrequenzen (Bezugsfrequenzen) 3 023 kHz und 5 680 kHz dürfen
+    zusätzlich von den Funkstellen des mobilen Seefunkdienstes, die an
+    koordinierten Such- und Rettungsarbeiten teilnehmen, benutzt werden.
 
-*    *   D104
 
-    *   Die Benutzung des Frequenzbereichs 2 025 – 2 045 kHz durch den
-        Wetterhilfenfunkdienst ist auf ozeanographische Bojenfunkstellen
-        beschränkt.
+D127 Die Benutzung des Frequenzbereichs 4 000 – 4 063 kHz durch den mobilen
+    Seefunkdienst ist auf Seefunkstellen beschränkt, die Sprechfunkverkehr
+    abwickeln.
 
 
-*    *   D108
+D128 Die Frequenzbereiche 4 063 – 4 123 kHz und 4 130 – 4 438 kHz sind
+    zusätzlich dem festen Funkdienst auf sekundärer Basis für Funkverkehr
+    innerhalb der deutschen Grenzen zugewiesen. Die mittlere Leistung der
+    Funkstellen darf höchstens 50 Watt betragen.
 
-    *   Die Trägerfrequenz 2 182 kHz ist eine internationale Not- und
-        Anruffrequenz für Sprechfunk.
 
+D130 Die Trägerfrequenzen 4 125 kHz und 6 215 kHz werden für Not- und
+    Sicherheitsverkehr im Sprechfunk benutzt.
 
-*    *   D109
 
-    *   Die Frequenzen 2 187,5 kHz, 4 207,5 kHz, 6 312 kHz, 8 414,5 kHz,
-        12 577 kHz und 16 804,5 kHz sind internationale Notfrequenzen für
-        digitalen Selektivruf.
+D131 Die Frequenz 4 209,5 kHz wird von Küstenfunkstellen nur für die
+    Aussendung von Nachrichten für die Sicherheit der Seeschifffahrt mit
+    Hilfe von Schmalbandtelegraphie für Fernschreibübertragung benutzt.
 
 
-*    *   D110
+D132 Die Frequenzen 4 210 kHz, 6 314 kHz, 8 416,5 kHz, 12 579 kHz, 16 806,5
+    kHz, 19 680,5 kHz, 22 376 kHz und 26 100,5 kHz sind die
+    internationalen Frequenzen für die Aussendung von Nachrichten für die
+    Sicherheit der Seeschifffahrt.
 
-    *   Die Frequenzen 2 174,5 kHz, 4 177,5 kHz, 6 268 kHz, 8 376,5 kHz,
-        12 520 kHz und 16 695 kHz sind internationale Notfrequenzen für
-        Schmalbandtelegraphie für Fernschreibübertragung.
 
+D132A Funkstellen des nichtnavigatorischen Ortungsfunkdienstes dürfen bei
+    Funkstellen des festen Funkdienstes weder schädliche Störungen
+    verursachen noch können sie verlangen, gegenüber diesen geschützt zu
+    werden. Die Nutzung der Frequenzbereiche 4 438 – 4 488 kHz, 5 250 –
+    5 275 kHz, 13 450 – 13 550 kHz, 24 450 – 24 600 kHz, 26 200 – 26 350
+    kHz und 39 – 39,5 MHz durch den nichtnavigatorischen Ortungsfunkdienst
+    ist auf ozeanographische Radare begrenzt.
 
-*    *   D111
 
-    *   Die Trägerfrequenzen 2 182 kHz, 3 023 kHz, 5 680 kHz und 8 364 kHz
-        sowie die Frequenzen 121,5 MHz, 156,525 MHz, 156,8 MHz und 243 MHz
-        dürfen in Übereinstimmung mit den Verfahren, die für die
-        terrestrischen Funkdienste gelten, zusätzlich für Such- und
-        Rettungsarbeiten benutzt werden, wenn diese bemannte Weltraumfahrzeuge
-        betreffen. Dies gilt auch für die Frequenzen 10 003 kHz, 14 993 kHz
-        und 19 993 kHz, jedoch müssen die Aussendungen auf jeder dieser
-        Frequenzen innerhalb der Grenzen von ± 3 kHz der betreffenden Frequenz
-        gehalten werden.
+D133B Im Frequenzbereich 5 351,5 – 5 366,5 kHz darf die Sendeleistung der
+    Amateurfunkstellen 15 Watt EIRP nicht überschreiten.
 
 
-*    *   D115
+D134 Die Nutzung der Frequenzbereiche 5 900 – 5 950 kHz, 7 300 – 7 350 kHz,
+    9 400 – 9 500 kHz, 11 600 – 11 650 kHz, 12 050 – 12 100 kHz, 13 570 –
+    13 600 kHz, 13 800 – 13 870 kHz, 15 600 – 15 800 kHz, 17 480 – 17 550
+    kHz und 18 900 – 19 020 kHz durch den Rundfunkdienst ist für
+    Einseitenbandaussendungen oder andere spektrumseffiziente
+    Modulationsverfahren vorgesehen.
 
-    *   Die Trägerfrequenzen (Bezugsfrequenzen) 3 023 kHz und 5 680 kHz dürfen
-        zusätzlich von den Funkstellen des mobilen Seefunkdienstes, die an
-        koordinierten Such- und Rettungsarbeiten teilnehmen, benutzt werden.
 
+D136 Der Frequenzbereich 5 900 – 5 950 kHz ist zusätzlich dem festen
+    Funkdienst und dem mobilen Landfunkdienst innerhalb der deutschen
+    Grenzen auf sekundärer Basis zugewiesen.
 
-*    *   D127
 
-    *   Die Benutzung des Frequenzbereichs 4 000 – 4 063 kHz durch den mobilen
-        Seefunkdienst ist auf Seefunkstellen beschränkt, die Sprechfunkverkehr
-        abwickeln.
+D137 Die Frequenzbereiche 6 200 – 6 213,5 kHz und 6 220,5 – 6 525 kHz sind
+    zusätzlich dem festen Funkdienst für Funkverkehr innerhalb der
+    deutschen Grenzen auf sekundärer Basis zugewiesen. Die mittlere
+    Leistung der Funkstellen darf höchstens 50 Watt betragen.
 
 
-*    *   D128
+D137A Die Frequenzen 6 337,5 kHz, 8 443 kHz, 12 663,5 kHz, 16 909,5 kHz und
+    22 450,5 kHz sind regionale Frequenzen für die Übermittlung der
+    Maritimen Sicherheitsinformationen (MSI) über das
+    Navigationsdatensystem (NAVDAT-System).
 
-    *   Die Frequenzbereiche 4 063 – 4 123 kHz und 4 130 – 4 438 kHz sind
-        zusätzlich dem festen Funkdienst auf sekundärer Basis für Funkverkehr
-        innerhalb der deutschen Grenzen zugewiesen. Die mittlere Leistung der
-        Funkstellen darf höchstens 50 Watt betragen.
 
+D138 Die Frequenzbereiche 6 765 – 6 795 kHz (Mittenfrequenz 6 780 kHz), 61
+    – 61,5 GHz (Mittenfrequenz 61,25 GHz), 122 – 123 GHz (Mittenfrequenz
+    122,5 GHz) und 244 – 246 GHz (Mittenfrequenz 245 GHz) sind für ISM-
+    Anwendungen bestimmt. ISM-Anwendungen in diesen Frequenzbereichen
+    dürfen bei Funkdiensten, die in diesen Frequenzbereichen betrieben
+    werden, keine Störungen verursachen.
 
-*    *   D130
 
-    *   Die Trägerfrequenzen 4 125 kHz und 6 215 kHz werden für Not- und
-        Sicherheitsverkehr im Sprechfunk benutzt.
+D143 Der Frequenzbereich 7 300 – 7 350 kHz ist zusätzlich dem festen
+    Funkdienst und dem mobilen Landfunkdienst auf sekundärer Basis für
+    Funkverkehr innerhalb der deutschen Grenzen zugewiesen.
 
 
-*    *   D131
+D143B Funkstellen des festen Funkdienstes und des mobilen Landfunkdienstes
+    dürfen keine schädlichen Störungen beim Rundfunkdienst verursachen.
+    Frequenzen aus dem Frequenzbereich 7 350 – 7 450 kHz dürfen durch
+    Funkstellen des festen Funkdienstes und des Mobilfunkdienstes nur noch
+    genutzt werden, wenn die abgestrahlte Leistung den Wert von 24 dBW
+    nicht überschreitet.
 
-    *   Die Frequenz 4 209,5 kHz wird von Küstenfunkstellen nur für die
-        Aussendung von Nachrichten für die Sicherheit der Seeschifffahrt mit
-        Hilfe von Schmalbandtelegraphie für Fernschreibübertragung benutzt.
 
+D145 Die Trägerfrequenzen 8 291 kHz, 12 290 kHz und 16 420 kHz werden für
+    Not- und Sicherheitsfunkverkehr im Sprechfunk benutzt.
 
-*    *   D132
 
-    *   Die Frequenzen 4 210 kHz, 6 314 kHz, 8 416,5 kHz, 12 579 kHz, 16 806,5
-        kHz, 19 680,5 kHz, 22 376 kHz und 26 100,5 kHz sind die
-        internationalen Frequenzen für die Aussendung von Nachrichten für die
-        Sicherheit der Seeschifffahrt.
+D145A Funkstellen des nichtnavigatorischen Ortungsfunkdienstes dürfen bei
+    Funkstellen des festen Funkdienstes weder schädliche Störungen
+    verursachen noch können sie verlangen, gegenüber diesen geschützt zu
+    werden. Die Nutzung der Frequenzbereiche 9 305 – 9 355 kHz und 16 100
+    – 16 200 kHz durch den nichtnavigatorischen Ortungsfunkdienst ist auf
+    ozeanographische Radare begrenzt.
 
 
-*    *   D132A
+D146 Die Frequenzbereiche 9 400 – 9 500 kHz, 11 600 – 11 650 kHz, 12 050 –
+    12 100 kHz, 15 600 – 15 800 kHz, 17 480 – 17 550 kHz und 18 900 –
+    19 020 kHz sind zusätzlich dem festen Funkdienst für Funkverkehr
+    innerhalb der deutschen Grenzen auf sekundärer Basis zugewiesen.
 
-    *   Funkstellen des nichtnavigatorischen Ortungsfunkdienstes dürfen bei
-        Funkstellen des festen Funkdienstes weder schädliche Störungen
-        verursachen noch können sie verlangen, gegenüber diesen geschützt zu
-        werden. Die Nutzung der Frequenzbereiche 4 438 – 4 488 kHz, 5 250 –
-        5 275 kHz, 13 450 – 13 550 kHz, 24 450 – 24 600 kHz, 26 200 – 26 350
-        kHz und 39 – 39,5 MHz durch den nichtnavigatorischen Ortungsfunkdienst
-        ist auf ozeanographische Radare begrenzt.
 
+D147 Unter der Bedingung, dass keine Störungen beim Rundfunkdienst
+    verursacht werden, dürfen Frequenzen in den Frequenzbereichen 9 775 –
+    9 900 kHz, 11 650 – 11 700 kHz und 11 975 – 12 050 kHz von Funkstellen
+    des festen Funkdienstes benutzt werden, deren Gesamtstrahlungsleistung
+    höchstens 24 dBW beträgt und die ihren Funkverkehr nur innerhalb der
+    deutschen Grenzen abwickeln.
 
-*    *   D133B
 
-    *   Im Frequenzbereich 5 351,5 – 5 366,5 kHz darf die Sendeleistung der
-        Amateurfunkstellen 15 Watt EIRP nicht überschreiten.
+D149 Bei der Nutzung der Frequenzbereiche
 
+    *        *   13 360 – 13 410 kHz,
 
-*    *   D134
+        *   4 990 – 5 000 MHz,
 
-    *   Die Nutzung der Frequenzbereiche 5 900 – 5 950 kHz, 7 300 – 7 350 kHz,
-        9 400 – 9 500 kHz, 11 600 – 11 650 kHz, 12 050 – 12 100 kHz, 13 570 –
-        13 600 kHz, 13 800 – 13 870 kHz, 15 600 – 15 800 kHz, 17 480 – 17 550
-        kHz und 18 900 – 19 020 kHz durch den Rundfunkdienst ist für
-        Einseitenbandaussendungen oder andere spektrumseffiziente
-        Modulationsverfahren vorgesehen.
+        *   102 – 109,5 GHz,
 
 
-*    *   D136
+    *        *   25 550 – 25 670 kHz,
 
-    *   Der Frequenzbereich 5 900 – 5 950 kHz ist zusätzlich dem festen
-        Funkdienst und dem mobilen Landfunkdienst innerhalb der deutschen
-        Grenzen auf sekundärer Basis zugewiesen.
+        *   6 650 – 6 675,2 MHz,
 
+        *   111,8 – 114,25 GHz,
 
-*    *   D137
 
-    *   Die Frequenzbereiche 6 200 – 6 213,5 kHz und 6 220,5 – 6 525 kHz sind
-        zusätzlich dem festen Funkdienst für Funkverkehr innerhalb der
-        deutschen Grenzen auf sekundärer Basis zugewiesen. Die mittlere
-        Leistung der Funkstellen darf höchstens 50 Watt betragen.
+    *        *   37,75 – 38,25 MHz,
 
+        *   10,6 – 10,68 GHz,
 
-*    *   D138
+        *   128,33 – 128,59 GHz,
 
-    *   Die Frequenzbereiche
-        6 765 – 6 795 kHz (Mittenfrequenz 6 780 kHz),
-        61 – 61,5 GHz (Mittenfrequenz 61,25 GHz),
-        122 – 123 GHz (Mittenfrequenz 122,5 GHz) und
-        244 – 246 GHz (Mittenfrequenz 245 GHz)
-        sind für ISM-Anwendungen bestimmt. ISM-Anwendungen in diesen
-        Frequenzbereichen dürfen bei Funkdiensten, die in diesen
-        Frequenzbereichen betrieben werden, keine Störungen verursachen.
 
+    *        *   150,05 – 153 MHz,
 
-*    *   D143
+        *   14,47 – 14,5 GHz,
 
-    *   Der Frequenzbereich 7 300 – 7 350 kHz ist zusätzlich dem festen
-        Funkdienst und dem mobilen Landfunkdienst auf sekundärer Basis für
-        Funkverkehr innerhalb der deutschen Grenzen zugewiesen.
+        *   129,23 – 129,49 GHz,
 
 
-*    *   D143B
+    *        *   322 – 328,6 MHz,
 
-    *   Funkstellen des festen Funkdienstes und des mobilen Landfunkdienstes
-        dürfen keine schädlichen Störungen beim Rundfunkdienst verursachen.
-        Frequenzen aus dem Frequenzbereich 7 350 – 7 450 kHz dürfen durch
-        Funkstellen des festen Funkdienstes und des Mobilfunkdienstes nur noch
-        genutzt werden, wenn die abgestrahlte Leistung den Wert von 24 dBW
-        nicht überschreitet.
+        *   22,01 – 22,5 GHz,
 
+        *   130 – 134 GHz,
 
-*    *   D145
 
-    *   Die Trägerfrequenzen 8 291 kHz, 12 290 kHz und 16 420 kHz werden für
-        Not- und Sicherheitsfunkverkehr im Sprechfunk benutzt.
+    *        *   406,1 – 410 MHz,
 
+        *   22,81 – 22,86 GHz,
 
-*    *   D145A
+        *   136 – 148,5 GHz,
 
-    *   Funkstellen des nichtnavigatorischen Ortungsfunkdienstes dürfen bei
-        Funkstellen des festen Funkdienstes weder schädliche Störungen
-        verursachen noch können sie verlangen, gegenüber diesen geschützt zu
-        werden. Die Nutzung der Frequenzbereiche 9 305 – 9 355 kHz und 16 100
-        – 16 200 kHz durch den nichtnavigatorischen Ortungsfunkdienst ist auf
-        ozeanographische Radare begrenzt.
 
+    *        *   608 – 614 MHz,
 
-*    *   D146
+        *   23,07 – 23,12 GHz,
 
-    *   Die Frequenzbereiche 9 400 – 9 500 kHz, 11 600 – 11 650 kHz, 12 050 –
-        12 100 kHz, 15 600 – 15 800 kHz, 17 480 – 17 550 kHz und 18 900 –
-        19 020 kHz sind zusätzlich dem festen Funkdienst für Funkverkehr
-        innerhalb der deutschen Grenzen auf sekundärer Basis zugewiesen.
+        *   151,5 – 158,5 GHz,
 
 
-*    *   D147
+    *        *   1 330 – 1 400 MHz,
 
-    *   Unter der Bedingung, dass keine Störungen beim Rundfunkdienst
-        verursacht werden, dürfen Frequenzen in den Frequenzbereichen 9 775 –
-        9 900 kHz, 11 650 – 11 700 kHz und 11 975 – 12 050 kHz von Funkstellen
-        des festen Funkdienstes benutzt werden, deren Gesamtstrahlungsleistung
-        höchstens 24 dBW beträgt und die ihren Funkverkehr nur innerhalb der
-        deutschen Grenzen abwickeln.
+        *   31,2 – 31,3 GHz,
 
+        *   168,59 – 168,93 GHz,
 
 
+    *        *   1 610,6 – 1 613,8 MHz,
 
-*    *   D149
+        *   31,5 – 31,8 GHz,
 
-    *   Bei der Nutzung der Frequenzbereiche
+        *   171,11 – 171,45 GHz,
 
 
-*    *
-    *   13 360 – 13 410 kHz,
-        25 550 – 25 670 kHz,
-        37,75 – 38,25 MHz,
-        150,05 – 153 MHz,
-        322 – 328,6 MHz,
-        406,1 – 410 MHz,
-        608 – 614 MHz,
-        1 330 – 1 400 MHz,
-        1 610,6 – 1 613,8 MHz,
-        1 660 – 1 670 MHz,
-        1 718,8 – 1 722,2 MHz,
-        2 655 – 2 690 MHz,
-        3 260 – 3 267 MHz,
-        3 332 – 3 339 MHz,
-        3 345,8 – 3 352,5 MHz,
-        4 825 – 4 835 MHz,
-        4 950 – 4 990 MHz,
+    *        *   1 660 – 1 670 MHz,
 
-    *   4 990 – 5 000 MHz,
-        6 650 – 6 675,2 MHz,
-        10,6 – 10,68 GHz,
-        14,47 – 14,5 GHz,
-        22,01 – 22,5 GHz,
-        22,81 – 22,86 GHz,
-        23,07 – 23,12 GHz,
-        31,2 – 31,3 GHz,
-        31,5 – 31,8 GHz,
-        36,43 – 36,5 GHz,
-        42,5 – 43,5 GHz,
-        48,94 – 49,04 GHz,
-        76 – 86 GHz,
-        92 – 94 GHz,
-        94,1 – 100 GHz,
+        *   36,43 – 36,5 GHz,
 
-    *   102 – 109,5 GHz,
-        111,8 – 114,25 GHz,
-        128,33 – 128,59 GHz,
-        129,23 – 129,49 GHz,
-        130 – 134 GHz,
-        136 – 148,5 GHz,
-        151,5 – 158,5 GHz,
-        168,59 – 168,93 GHz,
-        171,11 – 171,45 GHz,
-        172,31 – 172,65 GHz,
-        173,52 – 173,85 GHz,
-        195,75 – 196,15 GHz,
-        209 – 226 GHz,
-        241 – 250 GHz und
-        252 – 275 GHz
+        *   172,31 – 172,65 GHz,
 
 
-*    *
-    *   durch Funkstellen anderer Funkdienste, denen diese Frequenzbereiche
-        zugewiesen sind, werden alle nur möglichen Maßnahmen getroffen, um den
-        Radioastronomiefunkdienst vor Störungen zu schützen.
+    *        *   1 718,8 – 1 722,2 MHz,
 
+        *   42,5 – 43,5 GHz,
 
-*    *   D150
+        *   173,52 – 173,85 GHz,
 
-    *   Die Frequenzbereiche 9 – 10 kHz, 13 553 – 13 567 kHz, 26 957 – 27 283
-        kHz, 40,66 – 40,70 MHz, 433,05 – 434,79 MHz, 2 400 – 2 500 MHz, 5 725
-        – 5 875 MHz und 24 – 24,25 GHz sind für ISM-Anwendungen bestimmt.
-        Funkdienste, die innerhalb dieser Frequenzbereiche wahrgenommen
-        werden, müssen Störungen, die durch diese Anwendungen verursacht
-        werden, hinnehmen.
 
+    *        *   2 655 – 2 690 MHz,
 
-*    *   D151
+        *   48,94 – 49,04 GHz,
 
-    *   Die Frequenzbereiche 13 570 – 13 600 kHz und 13 800 – 13 870 kHz sind
-        zusätzlich dem festen Funkdienst und dem Mobilfunkdienst mit Ausnahme
-        des mobilen Flugfunkdienstes (R) für Funkverkehr innerhalb der
-        deutschen Grenzen auf sekundärer Basis zugewiesen.
+        *   195,75 – 196,15 GHz,
 
 
-*    *   D155B
+    *        *   3 260 – 3 267 MHz,
 
-    *   Der Frequenzbereich 21 870 – 21 924 kHz wird vom festen Funkdienst für
-        Aussendungen, die der Flugsicherheit dienen, benutzt.
+        *   76 – 86 GHz,
 
+        *   209 – 226 GHz,
 
-*    *   D156A
 
-    *   Die Benutzung des Frequenzbereichs 23 200 – 23 350 kHz durch den
-        festen Funkdienst ist auf Aussendungen, die der Flugsicherheit dienen,
-        beschränkt.
+    *        *   3 332 – 3 339 MHz,
 
+        *   92 – 94 GHz,
 
-*    *   D157
+        *   241 – 250 GHz und
 
-    *   Die Benutzung des Frequenzbereichs 23 350 – 24 000 kHz durch den
-        mobilen Seefunkdienst ist auf Telegraphiefunk zwischen Seefunkstellen
-        beschränkt.
 
+    *        *   3 345,8 – 3 352,5 MHz,
 
+        *   94,1 – 100 GHz,
 
+        *   252 – 275 GHz
 
-*    *   D162A
 
-    *   Der Frequenzbereich 46 – 68 MHz ist zusätzlich dem
-        nichtnavigatorischen Ortungsfunkdienst auf sekundärer Basis
-        zugewiesen. Diese Benutzung ist auf den Betrieb von Windprofil-
-        Messradaranlagen beschränkt.
+    *        *   4 825 – 4 835 MHz,
 
+        *
+        *
 
-*    *   D166B
+    *        *   4 950 – 4 990 MHz,
 
-    *   Funkstellen im Amateurfunkdienst dürfen weder schädliche Störungen
-        beim Rundfunkempfang verursachen noch Schutz vor Aussendungen des
-        Rundfunkdienstes beanspruchen. Die Feldstärke, die von einer
-        Funkstelle des Amateurfunkdienstes in der Region 1 im Frequenzband 50
-        – 52 MHz erzeugt wird, darf einen berechneten Wert von +6 dB (μV/m) in
-        einer Höhe von 10 m über Grund für nicht mehr als 10 % der Zeit
-        entlang der Grenze eines Landes mit in Betrieb befindlichen analogen
-        Funkstellen des Rundfunkdienstes in der Region 1 verursachen.
+        *
+        *
 
 
-*    *   D166C
 
-    *   Funkstellen im Amateurfunkdienst im Frequenzband 50 – 52 MHz dürfen
-        keine funktechnischen Störungen an Windprofilmessradaren verursachen.
-        Sie können keinen Schutz vor Aussendungen dieser Radargeräte
-        beanspruchen.
+   durch Funkstellen anderer Funkdienste, denen diese Frequenzbereiche
+    zugewiesen sind, werden alle nur möglichen Maßnahmen getroffen, um den
+    Radioastronomiefunkdienst vor Störungen zu schützen.
 
 
-*    *   D180
+D150 Die Frequenzbereiche 9 – 10 kHz, 13 553 – 13 567 kHz, 26 957 – 27 283
+    kHz, 40,66 – 40,70 MHz, 433,05 – 434,79 MHz, 2 400 – 2 500 MHz, 5 725
+    – 5 875 MHz und 24 – 24,25 GHz sind für ISM-Anwendungen bestimmt. ISM-
+    Anwendungen dürfen ausschließlich lokal genutzt werden. Emissionen
+    sind räumlich auf den zur Anwendung gehörenden Bereich zu beschränken
+    und dürfen insbesondere nicht über das zur Erfüllung des jeweiligen
+    Anwendungszwecks notwendige Maß hinaus ausgedehnt werden. Funkdienste,
+    die innerhalb dieser Frequenzbereiche wahrgenommen werden, müssen
+    Störungen, die durch diese Anwendungen verursacht werden, hinnehmen.
 
-    *   Die Frequenz 75 MHz ist ausschließlich für die Verwendung durch
-        Markierungsfunkfeuer vorgesehen.
 
+D151 Die Frequenzbereiche 13 570 – 13 600 kHz und 13 800 – 13 870 kHz sind
+    zusätzlich dem festen Funkdienst und dem Mobilfunkdienst mit Ausnahme
+    des mobilen Flugfunkdienstes (R) für Funkverkehr innerhalb der
+    deutschen Grenzen auf sekundärer Basis zugewiesen.
 
-*    *   D197A
 
-    *   Der Frequenzbereich 108 – 117,975 MHz ist zusätzlich dem mobilen
-        Flugfunkdienst (R) auf primärer Basis zugewiesen. Die Nutzung durch
-        den mobilen Flugfunkdienst (R) ist begrenzt auf Systeme, die in
-        Übereinstimmung mit internationalen Luftfahrtstandards betrieben
-        werden. Die Nutzung des Frequenzbereichs 108 – 112 MHz durch den
-        mobilen Flugfunkdienst (R) ist beschränkt auf Systeme, die aus
-        Bodenfunkstellen und dazugehörigen Empfängern bestehen, die
-        Informationen zur Unterstützung der Flugnavigation in Übereinstimmung
-        mit internationalen Luftfahrtstandards übertragen. Die Nutzung darf
-        keine Störungen bei Funkstellen des Flugnavigationsfunkdienstes, die
-        nach internationalen Flugfunkstandards betrieben werden, verursachen.
+D155B Der Frequenzbereich 21 870 – 21 924 kHz wird vom festen Funkdienst für
+    Aussendungen, die der Flugsicherheit dienen, benutzt.
 
 
-*    *   D200
+D156A Die Benutzung des Frequenzbereichs 23 200 – 23 350 kHz durch den
+    festen Funkdienst ist auf Aussendungen, die der Flugsicherheit dienen,
+    beschränkt.
 
-    *   Im Frequenzbereich 117,975 – 137 MHz ist die Frequenz 121,5 MHz die
-        Notfrequenz für den Flugfunkdienst und, falls erforderlich, die
-        Frequenz 123,1 MHz die Hilfsfrequenz zur Frequenz 121,5 MHz.
-        Mobilfunkstellen des mobilen Seefunkdienstes dürfen auf diesen
-        Frequenzen in Not- und Sicherheitsfällen mit Funkstellen des mobilen
-        Flugfunkdienstes verkehren.
 
+D157 Die Benutzung des Frequenzbereichs 23 350 – 24 000 kHz durch den
+    mobilen Seefunkdienst ist auf Telegraphiefunk zwischen Seefunkstellen
+    beschränkt.
 
-*    *   D203C
 
-    *   Die Nutzung des Frequenzbereichs 137,025 – 138 MHz durch den
-        Weltraumfernwirkfunkdienst (Richtung Weltraum – Erde) ist auch für die
-        Nutzung durch umlaufende Satelliten-Kurzzeit-Missionen möglich, wenn
-        bestimmte Nutzungsbedingungen eingehalten werden. Diese Systeme dürfen
-        andere Funkdienste, denen der Frequenzbereich primär zugewiesen ist,
-        nicht stören und müssen Störungen durch diese hinnehmen.
+D159A Die Benutzung des Frequenzbereichs 40 – 50 MHz, durch den
+    Erderkundungsfunkdienst über Satelliten (aktiv), hat in
+    Übereinstimmung mit den geographischen Gebietseinschränkungen und den
+    international festgelegten betrieblichen und technischen Bestimmungen
+    zu erfolgen.
 
 
-*    *   D208A
+D162A Der Frequenzbereich 46 – 68 MHz ist zusätzlich dem
+    nichtnavigatorischen Ortungsfunkdienst auf sekundärer Basis
+    zugewiesen. Diese Benutzung ist auf den Betrieb von Windprofil-
+    Messradaranlagen beschränkt.
 
-    *   Bei Zuteilungen an Weltraumfunkstellen des Mobilfunkdienstes über
-        Satelliten in den Frequenzbereichen 137 – 138 MHz, 387 – 390 MHz und
-        400,15 – 401 MHz und des maritimen Mobilfunkdienstes über Satelliten
-        in den Frequenzbereichen 157,1875 – 157,3375 MHz und 161,7875 –
-        161,9375 MHz werden alle nur möglichen Maßnahmen getroffen, um den
-        Radioastronomiefunkdienst in den Frequenzbereichen 150,05 – 153 MHz,
-        322 – 328,6 MHz, 406,1 – 410 MHz und 608 – 614 MHz vor Störungen
-        aufgrund unerwünschter Aussendungen zu schützen.
 
+D166B Funkstellen im Amateurfunkdienst dürfen weder schädliche Störungen
+    beim Rundfunkempfang verursachen noch Schutz vor Aussendungen des
+    Rundfunkdienstes beanspruchen. Die Feldstärke, die von einer
+    Funkstelle des Amateurfunkdienstes in der Region 1 im Frequenzband 50
+    – 52 MHz erzeugt wird, darf einen berechneten Wert von +6 dB (μV/m) in
+    einer Höhe von 10 m über Grund für nicht mehr als 10 % der Zeit
+    entlang der Grenze eines Landes mit in Betrieb befindlichen analogen
+    Funkstellen des Rundfunkdienstes in der Region 1 verursachen.
 
-*    *   D209
 
-    *   Die Benutzung der Frequenzbereiche 137 – 138 MHz, 148 – 149,9 MHz,
-        400,15 – 401 MHz, 454 – 456 MHz und 459 – 460 MHz durch den
-        Mobilfunkdienst über Satelliten sowie der Frequenzbereiche 149,9 –
-        150,05 MHz und 399,9 – 400,05 MHz durch den mobilen Landfunkdienst
-        über Satelliten ist auf umlaufende Satellitensysteme beschränkt.
+D166C Funkstellen im Amateurfunkdienst im Frequenzband 50 – 52 MHz dürfen
+    keine funktechnischen Störungen an Windprofilmessradaren verursachen.
+    Sie können keinen Schutz vor Aussendungen dieser Radargeräte
+    beanspruchen.
 
 
-*    *   D209A
+D180 Die Frequenz 75 MHz ist ausschließlich für die Verwendung durch
+    Markierungsfunkfeuer vorgesehen.
 
-    *   Die Nutzung des Frequenzbereichs 137,175 – 137,825 MHz durch den
-        Weltraumfernwirkfunkdienst ist auch für Kurzzeit-Missionen von
-        umlaufenden Satellitensystemen möglich.
 
+D197A Der Frequenzbereich 108 – 117,975 MHz ist zusätzlich dem mobilen
+    Flugfunkdienst (R) auf primärer Basis zugewiesen. Die Nutzung durch
+    den mobilen Flugfunkdienst (R) ist begrenzt auf Systeme, die in
+    Übereinstimmung mit internationalen Luftfahrtstandards betrieben
+    werden. Die Nutzung des Frequenzbereichs 108 – 112 MHz durch den
+    mobilen Flugfunkdienst (R) ist beschränkt auf Systeme, die aus
+    Bodenfunkstellen und dazugehörigen Empfängern bestehen, die
+    Informationen zur Unterstützung der Flugnavigation in Übereinstimmung
+    mit internationalen Luftfahrtstandards übertragen. Die Nutzung darf
+    keine Störungen bei Funkstellen des Flugnavigationsfunkdienstes, die
+    nach internationalen Flugfunkstandards betrieben werden, verursachen.
 
-*    *   D218
 
-    *   Im Frequenzbereich 148 – 149,9 MHz darf die Bandbreite einer einzelnen
-        Aussendung im Weltraumfernwirkfunkdienst (Richtung Erde – Weltraum) 50
-        kHz nicht übersteigen.
+D198A Die Nutzung des Frequenzbereiches 117,975 – 137 MHz durch den
+    Mobilfunkdienst über Satelliten (R) ist auf umlaufende
+    Satellitensysteme (NGSO-Systeme) beschränkt, die in Übereinstimmung
+    mit internationalen Flugfunkstandards betrieben werden müssen.
 
 
-*    *   D218A
+D198B Der mobile Flugfunkdienst (R) hat im Frequenzbereich 117,975 – 137 MHz
+    Vorrang vor dem mobilen Flugfunkdienst über Satelliten (R).
 
-    *   Der Frequenzbereich 148 – 149,9 MHz ist zusätzlich dem
-        Weltraumfernwirkfunkdienst (Richtung Erde – Weltraum) zugewiesen.
-        Diese Zuweisung darf auch durch umlaufende Satellitensysteme im Rahmen
-        von Kurzzeit-Missionen genutzt werden. Im Frequenzbereich 148 – 149,9
-        MHz dürfen umlaufende Satellitensysteme im Rahmen von Kurzzeit-
-        Missionen weder schädliche Störungen noch zusätzliche Einschränkungen
-        bei bestehenden Primärnutzern verursachen.
 
+D200 Im Frequenzbereich 117,975 – 137 MHz ist die Frequenz 121,5 MHz die
+    Notfrequenz für den Flugfunkdienst und, falls erforderlich, die
+    Frequenz 123,1 MHz die Hilfsfrequenz zur Frequenz 121,5 MHz.
+    Mobilfunkstellen des mobilen Seefunkdienstes dürfen auf diesen
+    Frequenzen in Not- und Sicherheitsfällen mit Funkstellen des mobilen
+    Flugfunkdienstes und des mobilen Flugfunkdienstes über Satelliten
+    verkehren.
 
-*    *   D220
 
-    *   (weggefallen)
+D203C Die Nutzung des Frequenzbereichs 137,025 – 138 MHz durch den
+    Weltraumfernwirkfunkdienst (Richtung Weltraum – Erde) ist auch für die
+    Nutzung durch umlaufende Satelliten-Kurzzeit-Missionen möglich, wenn
+    bestimmte Nutzungsbedingungen eingehalten werden. Diese Systeme dürfen
+    andere Funkdienste, denen der Frequenzbereich primär zugewiesen ist,
+    nicht stören und müssen Störungen durch diese hinnehmen.
 
 
-*    *   D226
+D208A Bei Zuteilungen an Weltraumfunkstellen des Mobilfunkdienstes über
+    Satelliten in den Frequenzbereichen 137 – 138 MHz, 387 – 390 MHz und
+    400,15 – 401 MHz und des maritimen Mobilfunkdienstes über Satelliten
+    in den Frequenzbereichen 157,1875 – 157,3375 MHz und 161,7875 –
+    161,9375 MHz werden alle nur möglichen Maßnahmen getroffen, um den
+    Radioastronomiefunkdienst in den Frequenzbereichen 150,05 – 153 MHz,
+    322 – 328,6 MHz, 406,1 – 410 MHz und 608 – 614 MHz vor Störungen
+    aufgrund unerwünschter Aussendungen zu schützen.
 
-    *   Die Frequenz 156,8 MHz ist die internationale Not-, Sicherheits- und
-        Anruffrequenz für den UKW-Sprechseefunkdienst. Die Frequenz 156,525
-        MHz ist die internationale Not-, Sicherheits- und Anruffrequenz für
-        die Nutzung des digitalen Selektivrufs (DSC) des UKW-Sprechseefunks.
-        In den Frequenzbereichen 156 – 156,4875 MHz, 156,5625 – 156,7625 MHz,
-        156,8375 – 157,45 MHz, 160,6 – 160,975 MHz und 161,475 – 162,05 MHz
-        wird dem mobilen Seefunkdienst auf den Frequenzen Priorität gewährt,
-        die den Funkstellen des mobilen Seefunkdienstes zugeteilt worden sind.
-        Die Benutzung von Frequenzen in einem der oben genannten
-        Frequenzbereiche durch Funkstellen anderer Funkdienste, denen der
-        Bereich zugewiesen ist, ist in allen Gebieten, in denen dadurch
-        Störungen beim UKW-Seefunkdienst verursacht werden könnten,
-        ausgeschlossen. Die Frequenzen 156,525 MHz und 156,8 MHz und die
-        Frequenzbereiche, in denen die Priorität dem mobilen Seefunkdienst
-        gewährt ist, dürfen jedoch für den Binnenschifffahrtsfunk sowie für
-        die Kommunikation auf Binnenseen, die keine Bundeswasserstraßen sind,
-        nach Maßgabe der von der jeweils zuständigen Landesbehörde hierfür
-        erlassenen Regelungen benutzt werden.
 
+D209 Die Benutzung der Frequenzbereiche 137 – 138 MHz, 148 – 149,9 MHz,
+    400,15 – 401 MHz,
+    454 – 456 MHz                    und 459 – 460 MHz durch den
+    Mobilfunkdienst über Satelliten sowie der Frequenzbereiche
+    149,9 – 150,05 MHz                    und 399,9 – 400,05 MHz durch den
+    mobilen Landfunkdienst über Satelliten ist auf umlaufende
+    Satellitensysteme beschränkt.
 
-*    *   D227
 
-    *   Die Frequenzbereiche 156,4875 – 156,5125 MHz und 156,5375 – 156,5625
-        MHz sind zusätzlich dem festen Funkdienst und dem mobilen
-        Landfunkdienst auf primärer Basis zugewiesen. Die Nutzungen des
-        Frequenzbereichs durch den festen Funkdienst sowie den mobilen
-        Landfunkdienst dürfen weder Störungen hervorrufen noch Schutz vor dem
-        mobilen UKW-Seefunkdienst beanspruchen.
+D209A Die Nutzung des Frequenzbereichs 137,175 – 137,825 MHz durch den
+    Weltraumfernwirkfunkdienst ist auch für Kurzzeit-Missionen von
+    umlaufenden Satellitensystemen möglich.
 
 
-*    *   D227A
+D218 Im Frequenzbereich 148 – 149,9 MHz darf die Bandbreite einer einzelnen
+    Aussendung im Weltraumfernwirkfunkdienst (Richtung Erde – Weltraum) 50
+    kHz nicht übersteigen.
 
-    *   (weggefallen)
 
+D218A Der Frequenzbereich 148 – 149,9 MHz ist zusätzlich dem
+    Weltraumfernwirkfunkdienst (Richtung Erde – Weltraum) zugewiesen.
+    Diese Zuweisung darf auch durch umlaufende Satellitensysteme im Rahmen
+    von Kurzzeit-Missionen genutzt werden. Im Frequenzbereich 148 – 149,9
+    MHz dürfen umlaufende Satellitensysteme im Rahmen von Kurzzeit-
+    Missionen weder schädliche Störungen noch zusätzliche Einschränkungen
+    bei bestehenden Primärnutzern verursachen.
 
-*    *   D228
 
-    *   Die Nutzung der Frequenzbereiche 156,7625 – 156,7875 MHz und 156,8125
-        – 156,8375 MHz durch den Mobilfunkdienst über Satelliten (Richtung
-        Erde – Weltraum) ist begrenzt auf den Empfang von Aussendungen des
-        Automatischen Identifizierungssystems (AIS) von weitreichenden AIS-
-        Rundsendenachrichten.
+D220 (weggefallen)
 
 
-*    *   D228A
+D226 Die Frequenz 156,8 MHz ist die internationale Not-, Sicherheits- und
+    Anruffrequenz für den UKW-Sprechseefunkdienst. Die Frequenz 156,525
+    MHz ist die internationale Not-, Sicherheits- und Anruffrequenz für
+    die Nutzung des digitalen Selektivrufs (DSC) des UKW-Sprechseefunks.
+    In den Frequenzbereichen 156 – 156,4875 MHz, 156,5625 – 156,7625 MHz,
+    156,8375 – 157,45 MHz, 160,6 – 160,975 MHz und 161,475 – 162,05 MHz
+    wird dem mobilen Seefunkdienst auf den Frequenzen Priorität gewährt,
+    die den Funkstellen des mobilen Seefunkdienstes zugeteilt worden sind.
+    Die Benutzung von Frequenzen in einem der oben genannten
+    Frequenzbereiche durch Funkstellen anderer Funkdienste, denen der
+    Bereich zugewiesen ist, ist in allen Gebieten, in denen dadurch
+    Störungen beim UKW-Seefunkdienst verursacht werden könnten,
+    ausgeschlossen. Die Frequenzen 156,525 MHz und 156,8 MHz und die
+    Frequenzbereiche, in denen die Priorität dem mobilen Seefunkdienst
+    gewährt ist, dürfen jedoch für den Binnenschifffahrtsfunk sowie für
+    die Kommunikation auf Binnenseen, die keine Bundeswasserstraßen sind,
+    nach Maßgabe der von der jeweils zuständigen Landesbehörde hierfür
+    erlassenen Regelungen benutzt werden.
 
-    *   Die Frequenzbereiche 161,9625 – 161,9875 MHz und 162,0125 – 162,0375
-        MHz dürfen für Such- und Rettungszwecke oder für andere
-        sicherheitsrelevante Kommunikation auch von Luftfunkstellen genutzt
-        werden.
 
+D227 Die Frequenzbereiche 156,4875 – 156,5125 MHz und 156,5375 – 156,5625
+    MHz sind zusätzlich dem festen Funkdienst und dem mobilen
+    Landfunkdienst auf primärer Basis zugewiesen. Die Nutzungen des
+    Frequenzbereichs durch den festen Funkdienst sowie den mobilen
+    Landfunkdienst dürfen weder Störungen hervorrufen noch Schutz vor dem
+    mobilen UKW-Seefunkdienst beanspruchen.
 
-*    *   D228AA
 
-    *   Die Nutzung der Frequenzbereiche 161,9375 – 161,9625 MHz und 161,9875
-        – 162,0125 MHz durch den mobilen Seefunkdienst über Satelliten
-        (Richtung Erde – Weltraum) ist auf Aussendungen des Automatischen
-        Identifizierungssystems (AIS) begrenzt.
+D227A (weggefallen)
 
 
-*    *   D228AB
+D228 Die Nutzung der Frequenzbereiche 156,7625 – 156,7875 MHz und 156,8125
+    – 156,8375 MHz durch den Mobilfunkdienst über Satelliten (Richtung
+    Erde – Weltraum) ist begrenzt auf den Empfang von Aussendungen des
+    Automatischen Identifizierungssystems (AIS) von weitreichenden AIS-
+    Rundsendenachrichten.
 
-    *   Die Nutzung der Frequenzbereiche 157,1875 – 157,3375 MHz und 161,7875
-        – 161,9375 MHz durch den mobilen Seefunkdienst über Satelliten
-        (Richtung Erde – Weltraum) ist begrenzt auf umlaufende
-        Satellitensysteme, die gemäß fester Bestimmungen der Internationalen
-        Fernmeldeunion betrieben werden.
 
+D228A Die Frequenzbereiche 161,9625 – 161,9875 MHz und 162,0125 – 162,0375
+    MHz dürfen für Such- und Rettungszwecke oder für andere
+    sicherheitsrelevante Kommunikation auch von Luftfunkstellen genutzt
+    werden.
 
-*    *   D228B
 
-    *   Die Nutzung der Frequenzbereiche 161,9625 – 161,9875 MHz und 162,0125
-        – 162,0375 MHz durch den mobilen Landfunkdienst darf weder schädliche
-        Störungen bei Funkstellen des mobilen Seefunkdienstes verursachen noch
-        Schutz beanspruchen.
+D228AA Die Nutzung der Frequenzbereiche 161,9375 – 161,9625 MHz und 161,9875
+    – 162,0125 MHz durch den mobilen Seefunkdienst über Satelliten
+    (Richtung Erde – Weltraum) ist auf Aussendungen des Automatischen
+    Identifizierungssystems (AIS) begrenzt.
 
 
-*    *   D228F
+D228AB Die Nutzung der Frequenzbereiche 157,1875 – 157,3375 MHz und 161,7875
+    – 161,9375 MHz durch den mobilen Seefunkdienst über Satelliten
+    (Richtung Erde – Weltraum) ist begrenzt auf umlaufende
+    Satellitensysteme, die gemäß fester Bestimmungen der Internationalen
+    Fernmeldeunion betrieben werden.
 
-    *   Die Nutzung der Frequenzbereiche 161,9625 – 161,9875 MHz und 162,0125
-        – 162,0375 MHz durch den Mobilfunkdienst über Satelliten (Richtung
-        Erde – Weltraum) ist auf den Empfang von AIS-Aussendungen von
-        Funkstellen des mobilen Seefunkdienstes begrenzt.
 
+D228B Die Nutzung der Frequenzbereiche 161,9625 – 161,9875 MHz und 162,0125
+    – 162,0375 MHz durch den mobilen Landfunkdienst darf weder schädliche
+    Störungen bei Funkstellen des mobilen Seefunkdienstes verursachen noch
+    Schutz beanspruchen.
 
-*    *   D254
 
-    *   Die Frequenzbereiche 235 – 322 MHz und 335,4 – 399,9 MHz dürfen vom
-        Mobilfunkdienst über Satelliten unter der Bedingung benutzt werden,
-        dass Funkstellen dieses Dienstes bei Funkstellen anderer Dienste, die
-        in Übereinstimmung mit der Frequenzzuweisungstabelle arbeiten oder
-        deren Betrieb in Übereinstimmung mit der Frequenzzuweisungstabelle
-        geplant ist, keine Störungen verursachen.
+D228F Die Nutzung der Frequenzbereiche 161,9625 – 161,9875 MHz und 162,0125
+    – 162,0375 MHz durch den Mobilfunkdienst über Satelliten (Richtung
+    Erde – Weltraum) ist auf den Empfang von AIS-Aussendungen von
+    Funkstellen des mobilen Seefunkdienstes begrenzt.
 
 
-*    *   D256
+D254 Die Frequenzbereiche 235 – 322 MHz und 335,4 – 399,9 MHz dürfen vom
+    Mobilfunkdienst über Satelliten unter der Bedingung benutzt werden,
+    dass Funkstellen dieses Dienstes bei Funkstellen anderer Dienste, die
+    in Übereinstimmung mit der Frequenzzuweisungstabelle arbeiten oder
+    deren Betrieb in Übereinstimmung mit der Frequenzzuweisungstabelle
+    geplant ist, keine Störungen verursachen.
 
-    *   Die Frequenz 243 MHz ist die im Frequenzbereich 235 – 272 MHz von
-        Rettungsfunkstellen und von Geräten für Rettungszwecke zu benutzende
-        Frequenz.
 
+D256 Die Frequenz 243 MHz ist die im Frequenzbereich 235 – 272 MHz von
+    Rettungsfunkstellen und von Geräten für Rettungszwecke zu benutzende
+    Frequenz.
 
-*    *   D258
 
-    *   Die Benutzung des Frequenzbereichs 328,6 – 335,4 MHz durch den
-        Flugnavigationsfunkdienst ist auf Instrumentenlandesysteme
-        (Gleitwegsender) beschränkt.
+D258 Die Benutzung des Frequenzbereichs 328,6 – 335,4 MHz durch den
+    Flugnavigationsfunkdienst ist auf Instrumentenlandesysteme
+    (Gleitwegsender) beschränkt.
 
 
-*    *   D261
+D261 Die Aussendungen müssen innerhalb der Grenzen von ± 25 kHz der
+    Normalfrequenz 400,1 MHz gehalten werden.
 
-    *   Die Aussendungen müssen innerhalb der Grenzen von ± 25 kHz der
-        Normalfrequenz 400,1 MHz gehalten werden.
 
+D263 Der Frequenzbereich 400,15 – 401 MHz ist zusätzlich dem
+    Weltraumforschungsfunkdienst in der Richtung Weltraum – Weltraum für
+    Verkehr mit bemannten Weltraumfahrzeugen zugewiesen.
 
-*    *   D263
 
-    *   Der Frequenzbereich 400,15 – 401 MHz ist zusätzlich dem
-        Weltraumforschungsfunkdienst in der Richtung Weltraum – Weltraum für
-        Verkehr mit bemannten Weltraumfahrzeugen zugewiesen.
+D265 Zum Schutz des Empfangs von Signalen von Satellitenfunkbaken zur
+    Kennzeichnung der Notposition (Sat-EPIRB) werden die Verwaltungen
+    aufgefordert, alle notwendigen Maßnahmen zu ergreifen, um Außerband-
+    und Nebenaussendungen aus den Frequenzbereichen 403 – 406 MHz und
+    406,1 – 410 MHz in den Frequenzbereich 406 – 406,1 MHz zu minimieren
+    sowie schädliche Störungen des Not- und Sicherheitssystems zu
+    eliminieren.
 
 
-*    *   D265
+D266 Die Nutzung des Frequenzbereichs 406 – 406,1 MHz durch den
+    Mobilfunkdienst über Satelliten ist auf Satellitenfunkbaken zur
+    Kennzeichnung der Notposition (Sat-EPIRB) beschränkt.
 
-    *   Zum Schutz des Empfangs von Signalen von Satellitenfunkbaken zur
-        Kennzeichnung der Notposition (Sat-EPIRB) werden die Verwaltungen
-        aufgefordert, alle notwendigen Maßnahmen zu ergreifen, um Außerband-
-        und Nebenaussendungen aus den Frequenzbereichen 403 – 406 MHz und
-        406,1 – 410 MHz in den Frequenzbereich 406 – 406,1 MHz zu minimieren
-        sowie schädliche Störungen des Not- und Sicherheitssystems zu
-        eliminieren.
 
+D282 Die Frequenzbereiche 435 – 438 MHz, 1 260 – 1 270 MHz, 2 400 – 2 450
+    MHz und 5 650 – 5 670 MHz sind zusätzlich dem Amateurfunkdienst über
+    Satelliten auf sekundärer Basis zugewiesen. Andere sekundäre
+    Funkdienste in diesen Frequenzbereichen sind gegenüber dem
+    Amateurfunkdienst über Satelliten bevorrechtigt. Weltraumfunkstellen
+    des Amateurfunkdienstes über Satelliten, die in diesen
+    Frequenzbereichen arbeiten, müssen über geeignete Vorrichtungen
+    verfügen, die es im Fall von Störungen erlauben, die Aussendungen
+    dieser Weltraumfunkstellen zu steuern, damit Störungen bei anderen
+    Funkdiensten in diesen Frequenzbereichen sofort beseitigt werden
+    können. Die Benutzung der Frequenzbereiche 1 260 – 1 270 MHz und 5 650
+    – 5 670 MHz durch den Amateurfunkdienst über Satelliten ist auf die
+    Richtung Erde – Weltraum beschränkt.
 
-*    *   D266
 
-    *   Die Nutzung des Frequenzbereichs 406 – 406,1 MHz durch den
-        Mobilfunkdienst über Satelliten ist auf Satellitenfunkbaken zur
-        Kennzeichnung der Notposition (Sat-EPIRB) beschränkt.
+D286 Der Frequenzbereich 449,75 – 450,25 MHz ist zusätzlich dem
+    Weltraumfernwirkfunkdienst (Richtung Erde – Weltraum) und dem
+    Weltraumforschungsfunkdienst (Richtung Erde – Weltraum) auf sekundärer
+    Basis zugewiesen.
 
 
-*    *   D282
+D286AA Der Frequenzbereich 450 – 470 MHz ist für die Nutzung durch
+    Internationale Mobile Telekommunikation (IMT) identifiziert. Diese
+    Identifizierung schließt eine Nutzung dieses Frequenzbereichs durch
+    andere Funkstellen von Funkdiensten, denen dieser Frequenzbereich
+    zugewiesen ist, nicht aus und begründet keinen Vorrang in der
+    Frequenzzuweisungstabelle.
 
-    *   Die Frequenzbereiche 435 – 438 MHz, 1 260 – 1 270 MHz, 2 400 – 2 450
-        MHz und 5 650 – 5 670 MHz sind zusätzlich dem Amateurfunkdienst über
-        Satelliten auf sekundärer Basis zugewiesen. Andere sekundäre
-        Funkdienste in diesen Frequenzbereichen sind gegenüber dem
-        Amateurfunkdienst über Satelliten bevorrechtigt. Weltraumfunkstellen
-        des Amateurfunkdienstes über Satelliten, die in diesen
-        Frequenzbereichen arbeiten, müssen über geeignete Vorrichtungen
-        verfügen, die es im Fall von Störungen erlauben, die Aussendungen
-        dieser Weltraumfunkstellen zu steuern, damit Störungen bei anderen
-        Funkdiensten in diesen Frequenzbereichen sofort beseitigt werden
-        können. Die Benutzung der Frequenzbereiche 1 260 – 1 270 MHz und 5 650
-        – 5 670 MHz durch den Amateurfunkdienst über Satelliten ist auf die
-        Richtung Erde – Weltraum beschränkt.
 
+D287 Die Nutzung der Frequenzbereiche 457,5125 – 457,5875 MHz und 467,5125
+    – 467,5875 MHz im mobilen Seefunkdienst ist auf den Funkverkehr an
+    Bord von Schiffen begrenzt.
 
-*    *   D286
 
-    *   Der Frequenzbereich 449,75 – 450,25 MHz ist zusätzlich dem
-        Weltraumfernwirkfunkdienst (Richtung Erde – Weltraum) und dem
-        Weltraumforschungsfunkdienst (Richtung Erde – Weltraum) auf sekundärer
-        Basis zugewiesen.
+D291A Der Frequenzbereich 470 – 494 MHz ist zusätzlich dem
+    nichtnavigatorischen Ortungsfunkdienst auf sekundärer Basis
+    zugewiesen. Diese Benutzung ist auf den Betrieb von Windprofil-
+    Messradaranlagen beschränkt.
 
 
-*    *   D286AA
+D296 Die Nutzung des Frequenzbereichs 470 – 694 MHz durch den
+    Mobilfunkdienst außer mobiler Flugfunkdienst schließt Anwendungen im
+    Zusammenhang mit Rundfunk sowie Anwendungen zur professionellen
+    drahtlosen Produktion ein.
 
-    *   Der Frequenzbereich 450 – 470 MHz ist für die Nutzung durch
-        Internationale Mobile Telekommunikation (IMT) identifiziert. Diese
-        Identifizierung schließt eine Nutzung dieses Frequenzbereichs durch
-        andere Funkstellen von Funkdiensten, denen dieser Frequenzbereich
-        zugewiesen ist, nicht aus und begründet keinen Vorrang in der
-        Frequenzzuweisungstabelle.
 
+D306 Der Frequenzbereich 608 – 614 MHz ist zusätzlich dem
+    Radioastronomiefunkdienst auf sekundärer Basis zugewiesen.
 
-*    *   D287
 
-    *   Die Nutzung der Frequenzbereiche 457,5125 – 457,5875 MHz und 467,5125
-        – 467,5875 MHz im mobilen Seefunkdienst ist auf den Funkverkehr an
-        Bord von Schiffen begrenzt.
+D312B Der Frequenzbereich 694 – 960 MHz kann durch Höhenplattformen (High-
+    Altitude Platform Stations – HAPS) als Basisstationen für die Nutzung
+    durch Internationale Mobile Telekommunikation (IMT (High-Altitude
+    Platform Stations as International Mobile Telecommunications (IMT)
+    Base Stations) HIBS) verwendet werden. Dies schließt eine Nutzung
+    dieser Frequenzbereiche durch Anwendungen anderer zugewiesener
+    Funkdienste nicht aus und stellt keine Priorität dar. HIBS dürfen
+    keinen Schutz vor bestehenden primären Funkdiensten beanspruchen. In
+    den Frequenzbereichen 694 – 728 MHz, 830 – 835 MHz und 805,3 – 806,9
+    MHz ist die Nutzung von HIBS auf den Empfang beschränkt.
 
 
-*    *   D291A
+D317A Teile des Frequenzbereichs 694 – 960 MHz sind für die Nutzung durch
+    Internationale Mobile Telekommunikation (IMT) identifiziert. Diese
+    Identifizierung schließt eine Nutzung dieses Frequenzbereichs durch
+    andere Funkstellen von Funkdiensten, denen dieser Frequenzbereich
+    zugewiesen ist, nicht aus und begründet keinen Vorrang in der
+    Frequenzzuweisungstabelle.
 
-    *   Der Frequenzbereich 470 – 494 MHz ist zusätzlich dem
-        nichtnavigatorischen Ortungsfunkdienst auf sekundärer Basis
-        zugewiesen. Diese Benutzung ist auf den Betrieb von Windprofil-
-        Messradaranlagen beschränkt.
 
+D327A Die Nutzung des Frequenzbereichs 960 – 1 164 MHz durch den mobilen
+    Flugfunkdienst (R) ist auf Systeme beschränkt, die in Übereinstimmung
+    mit anerkannten internationalen Luftfahrtstandards betrieben werden.
 
-*    *   D296
 
-    *   Die Nutzung des Frequenzbereichs 470 – 694 MHz durch den mobilen
-        Landfunkdienst ist auf Anwendungen im Zusammenhang mit Rundfunk sowie
-        auf Anwendungen zur professionellen drahtlosen Produktion beschränkt.
+D328 Die Nutzung des Frequenzbereichs 960 – 1 215 MHz durch den
+    Flugnavigationsfunkdienst ist auf weltweiter Basis dem Betrieb und der
+    Entwicklung elektronischer Flugnavigationshilfen an Bord von
+    Luftfahrzeugen sowie der zugehörigen Einrichtungen am Boden
+    vorbehalten.
 
 
-*    *   D306
+D328A Funkstellen des Navigationsfunkdienstes über Satelliten im
+    Frequenzbereich 1 164 – 1 215 MHz genießen keinen Schutz vor Störungen
+    durch Funkstellen des Flugnavigationsfunkdienstes im Frequenzbereich
+    960 – 1 215 MHz.
 
-    *   Der Frequenzbereich 608 – 614 MHz ist zusätzlich dem
-        Radioastronomiefunkdienst auf sekundärer Basis zugewiesen.
 
+D328AA Der Frequenzbereich 1 087,7 – 1 092,3 MHz ist zusätzlich dem mobilen
+    Flugfunkdienst (R) über Satelliten (Richtung Erde-Weltraum) auf
+    primärer Basis zugewiesen. Die Zuweisung ist begrenzt auf den
+    Satelliten-Empfang von Automatic-Dependent-Surveillance-Broadcast-
+    Aussendungen, die in Übereinstimmung mit dem anerkannten
+    Luftfahrtstandard betrieben werden. Empfangsfunkstellen des mobilen
+    Flugfunkdienstes (R) über Satelliten genießen keinen Schutz vor
+    Störungen durch Aussendungen des Flugnavigationsfunkdienstes.
 
-*    *   D317A
 
-    *   Teile des Frequenzbereichs 694 – 960 MHz sind für die Nutzung durch
-        IMT identifiziert. Diese Identifizierung schließt eine Nutzung dieses
-        Frequenzbereichs durch andere Funkstellen von Funkdiensten, denen
-        dieser Frequenzbereich zugewiesen ist, nicht aus und begründet keinen
-        Vorrang in der Frequenzzuweisungstabelle.
+D329 Im Frequenzbereich 1 215 – 1 300 MHz darf der Navigationsfunkdienst
+    über Satelliten keine Störungen beim Navigationsfunkdienst hervorrufen
+    und kann gegenüber diesem keinen Schutz vor Störungen beanspruchen.
+    Der Navigationsfunkdienst über Satelliten im Frequenzbereich 1 215 –
+    1 300 MHz darf keine Störungen beim Ortungsfunkdienst hervorrufen.
 
 
-*    *   D327A
+D329A Einrichtungen des Navigationsfunkdienstes über Satelliten (Richtung
+    Weltraum – Weltraum), die in den Frequenzbereichen 1 215 – 1 300 MHz
+    und 1 559 – 1 610 MHz betrieben werden, können gegenüber anderen
+    Funkdiensten, die in Übereinstimmung mit der Frequenzzuweisungstabelle
+    betrieben werden, keinen Schutz verlangen.
 
-    *   Die Nutzung des Frequenzbereichs 960 – 1 164 MHz durch den mobilen
-        Flugfunkdienst (R) ist auf Systeme beschränkt, die in Übereinstimmung
-        mit anerkannten internationalen Luftfahrtstandards betrieben werden.
 
+D332A Im Frequenzbereich 1 240 – 1 300 MHz darf der Amateurfunkdienst keine
+    Störungen beim Navigationsfunkdienst über Satelliten hervorrufen.
 
-*    *   D328
 
-    *   Die Nutzung des Frequenzbereichs 960 – 1 215 MHz durch den
-        Flugnavigationsfunkdienst ist auf weltweiter Basis dem Betrieb und der
-        Entwicklung elektronischer Flugnavigationshilfen an Bord von
-        Luftfahrzeugen sowie der zugehörigen Einrichtungen am Boden
-        vorbehalten.
+D337 Die Nutzung der Frequenzbereiche 1 340 – 1 350 MHz, 2 700 – 2 900 MHz
+    und 9 000 – 9 200 MHz durch den Flugnavigationsfunkdienst ist auf
+    Radaranlagen am Boden und auf diejenigen zugehörigen Transponder in
+    Luftfahrzeugen beschränkt, die nur auf den in diesen Frequenzbereichen
+    liegenden Frequenzen senden, und zwar nur dann, wenn sie durch
+    Radargeräte, die in demselben Frequenzbereich arbeiten, in Betrieb
+    gesetzt werden.
 
 
-*    *   D328A
+D337A Die Nutzung des Frequenzbereichs 1 340 – 1 350 MHz durch
+    Erdfunkstellen des Navigationsfunkdienstes über Satelliten darf weder
+    schädliche Störungen beim Flugnavigationsfunkdienst hervorrufen noch
+    den Betrieb und die Entwicklung des Flugnavigationsfunkdienstes
+    beeinträchtigen.
 
-    *   Funkstellen des Navigationsfunkdienstes über Satelliten im
-        Frequenzbereich 1 164 – 1 215 MHz genießen keinen Schutz vor Störungen
-        durch Funkstellen des Flugnavigationsfunkdienstes im Frequenzbereich
-        960 – 1 215 MHz.
 
+D338A Zum Schutz von Anwendungen des Erderkundungsfunkdienstes über
+    Satelliten (passiv) unterliegen die anderen Funkdienste in den
+    Frequenzbereichen 1 350 – 1 400 MHz, 1 427 – 1 452 MHz, 22,55 – 23,55
+    GHz, 24,25 – 27,5 GHz, 30 – 31,3 GHz, 49,7 – 50,2 GHz, 50,4 – 50,9
+    GHz, 51,4 – 52,6 GHz, 81 – 86 GHz und 92 – 94 GHz besonderen
+    internationalen Vorgaben.
 
-*    *   D328AA
 
-    *   Der Frequenzbereich 1 087,7 – 1 092,3 MHz ist zusätzlich dem mobilen
-        Flugfunkdienst (R) über Satelliten (Richtung Erde-Weltraum) auf
-        primärer Basis zugewiesen. Die Zuweisung ist begrenzt auf den
-        Satelliten-Empfang von Automatic-Dependent-Surveillance-Broadcast-
-        Aussendungen, die in Übereinstimmung mit dem anerkannten
-        Luftfahrtstandard betrieben werden. Empfangsfunkstellen des mobilen
-        Flugfunkdienstes (R) über Satelliten genießen keinen Schutz vor
-        Störungen durch Aussendungen des Flugnavigationsfunkdienstes.
+D339 Die Frequenzbereiche 1 370 – 1 400 MHz, 2 640 – 2 655 MHz, 4 950 –
+    4 990 MHz und 15,20 – 15,35 GHz sind zusätzlich dem
+    Weltraumforschungsfunkdienst (passiv) und dem Erderkundungsfunkdienst
+    über Satelliten (passiv) auf sekundärer Basis zugewiesen.
 
 
-*    *   D329
+D340 In den folgenden Frequenzbereichen sind Aussendungen nicht zugelassen:
+    1 400 – 1 427 MHz, 2 690 – 2 700 MHz, 10,68 – 10,7 GHz, 15,35 – 15,4
+    GHz, 23,6 – 24 GHz, 31,3 – 31,5 GHz, 48,94 – 49,04 GHz von in der Luft
+    befindlichen Funkstellen, 50,2 – 50,4 GHz, 52,6 – 54,25 GHz, 86 – 92
+    GHz, 100 – 102 GHz, 109,5 – 111,8 GHz, 114,25 – 116 GHz, 148,5 – 151,5
+    GHz 164 – 167 GHz, 182 – 185 GHz, 190 – 191,8 GHz, 200 – 209 GHz, 226
+    – 231,5 GHz und 250 – 252 GHz.
 
-    *   Im Frequenzbereich 1 215 – 1 300 MHz darf der Navigationsfunkdienst
-        über Satelliten keine Störungen beim Navigationsfunkdienst hervorrufen
-        und kann gegenüber diesem keinen Schutz vor Störungen beanspruchen.
-        Der Navigationsfunkdienst über Satelliten im Frequenzbereich 1 215 –
-        1 300 MHz darf keine Störungen beim Ortungsfunkdienst hervorrufen.
 
+D341A Die Frequenzbereiche 1 427 – 1 452 MHz und 1 492 – 1 518 MHz sind für
+    die Nutzung durch IMT identifiziert. Diese Identifizierung schließt
+    eine Nutzung dieses Frequenzbereichs durch andere Funkstellen von
+    Funkdiensten, denen dieser Frequenzbereich zugewiesen ist, nicht aus
+    und begründet keinen Vorrang in der Frequenzzuweisungstabelle.
 
-*    *   D329A
 
-    *   Einrichtungen des Navigationsfunkdienstes über Satelliten (Richtung
-        Weltraum – Weltraum), die in den Frequenzbereichen 1 215 – 1 300 MHz
-        und 1 559 – 1 610 MHz betrieben werden, können gegenüber anderen
-        Funkdiensten, die in Übereinstimmung mit der Frequenzzuweisungstabelle
-        betrieben werden, keinen Schutz verlangen.
+D345 Die Benutzung des Frequenzbereichs 1 452 – 1 479,5 MHz durch den
+    Rundfunkdienst muss in Übereinstimmung mit den Bestimmungen der
+    Besonderen Vereinbarung der Europäischen Konferenz der Post- und
+    Telekommunikationsverwaltungen zur Nutzung des Frequenzbereichs 1 452
+    – 1 479,5 MHz für terrestrischen digitalen Tonrundfunk (Besondere
+    Vereinbarung, Maastricht, 2002, in der geänderten Fassung von
+    Constanza, 2007) erfolgen. Die Benutzung des Frequenzbereichs 1 479,5
+    – 1 492 MHz durch den Rundfunkdienst ist auf digitale Übertragung
+    beschränkt. Die Benutzung des Frequenzbereichs 1 452 – 1 492 MHz durch
+    den Rundfunkdienst über Satelliten ist auf digitale Übertragung
+    beschränkt. Im Frequenzbereich 1 452 – 1 479,5 MHz darf der
+    Rundfunkdienst über Satelliten keine Störungen beim Rundfunkdienst
+    hervorrufen und kann gegenüber diesem keinen Schutz vor Störungen
+    beanspruchen.
 
 
-*    *   D337
+D348 Im Frequenzbereich 1 518 – 1 525 MHz genießen Funkstellen des
+    Mobilfunkdienstes über Satelliten keinen Schutz vor Störungen durch
+    Funkstellen des festen Funkdienstes.
 
-    *   Die Nutzung der Frequenzbereiche 1 340 – 1 350 MHz, 2 700 – 2 900 MHz
-        und 9 000 – 9 200 MHz durch den Flugnavigationsfunkdienst ist auf
-        Radaranlagen am Boden und auf diejenigen zugehörigen Transponder in
-        Luftfahrzeugen beschränkt, die nur auf den in diesen Frequenzbereichen
-        liegenden Frequenzen senden, und zwar nur dann, wenn sie durch
-        Radargeräte, die in demselben Frequenzbereich arbeiten, in Betrieb
-        gesetzt werden.
 
+D351 Die Frequenzbereiche 1 525 – 1 544 MHz, 1 545 – 1 559 MHz, 1 626,5 –
+    1 645,5 MHz und 1 646,5 – 1 660,5 MHz dürfen nicht für
+    Speiseverbindungen eines Funkdienstes benutzt werden.
 
-*    *   D337A
 
-    *   Die Nutzung des Frequenzbereichs 1 340 – 1 350 MHz durch
-        Erdfunkstellen des Navigationsfunkdienstes über Satelliten darf weder
-        schädliche Störungen beim Flugnavigationsfunkdienst hervorrufen noch
-        den Betrieb und die Entwicklung des Flugnavigationsfunkdienstes
-        beeinträchtigen.
+D351A Die Frequenzbereiche 1 518 – 1 544 MHz, 1 545 – 1 559 MHz, 1 610 –
+    1 645,5 MHz, 1 646,5 – 1 660,5 MHz, 1 670 – 1 675 MHz, 1 980 – 2 010
+    MHz, 2 170 – 2 200 MHz und 2 483,5 – 2 500 MHz sind für die Nutzung
+    durch IMT vorgesehen. Diese Identifizierung schließt die Nutzung
+    dieser Frequenzbereiche durch andere Funkstellen von Funkdiensten,
+    denen diese Frequenzbereiche zugewiesen sind, nicht aus und begründet
+    keinen Vorrang in der Frequenzzuweisungstabelle.
 
 
-*    *   D338A
+D353A In den Frequenzbereichen 1 530 – 1 544 MHz und 1 626,5 – 1 645,5 MHz
+    muss der Not-, Dringlichkeits- und Sicherheitsfunkverkehr des mobilen
+    Seefunkdienstes über Satelliten Vorrang vor allem anderen Verkehr des
+    Mobilfunkdienstes über Satelliten erhalten, der innerhalb eines Netzes
+    abgewickelt wird. Mobile Satellitensysteme dürfen beim Not-,
+    Dringlichkeits- und Sicherheitsfunkverkehr des Weltweiten Seenot- und
+    Sicherheitsfunksystems (GMDSS) weder unannehmbare Störungen
+    hervorrufen noch können sie verlangen, gegenüber diesen geschützt zu
+    werden.
 
-    *   Zum Schutz von Anwendungen des Erderkundungsfunkdienstes über
-        Satelliten (passiv) unterliegen die anderen Funkdienste in den
-        Frequenzbereichen 1 350 – 1 400 MHz, 1 427 – 1 452 MHz, 22,55 – 23,55
-        GHz, 24,25 – 27,5 GHz, 30 – 31,3 GHz, 49,7 – 50,2 GHz, 50,4 – 50,9
-        GHz, 51,4 – 52,6 GHz, 81 – 86 GHz und 92 – 94 GHz besonderen
-        internationalen Vorgaben.
 
+D356 Die Nutzung des Frequenzbereichs 1 544 – 1 545 MHz durch den
+    Mobilfunkdienst über Satelliten (Richtung Weltraum – Erde) ist auf
+    Not- und Sicherheitsverkehr beschränkt.
 
-*    *   D339
 
-    *   Die Frequenzbereiche 1 370 – 1 400 MHz, 2 640 – 2 655 MHz, 4 950 –
-        4 990 MHz und 15,20 – 15,35 GHz sind zusätzlich dem
-        Weltraumforschungsfunkdienst (passiv) und dem Erderkundungsfunkdienst
-        über Satelliten (passiv) auf sekundärer Basis zugewiesen.
+D357 Im Frequenzbereich 1 545 – 1 555 MHz sind direkte Aussendungen von
+    terrestrischen Bodenfunkstellen an Luftfunkstellen oder zwischen
+    Luftfunkstellen des mobilen Flugfunkdienstes (R) zusätzlich
+    zugelassen, wenn sie die Verbindungen von Weltraumfunkstellen
+    erweitern oder ergänzen sollen.
 
 
-*    *   D340
+D357A In den Frequenzbereichen 1 545 – 1 555 MHz und 1 646,5 – 1 656,5 MHz
+    muss der Not-, Dringlichkeits- und Sicherheitsfunkverkehr des mobilen
+    Flugfunkdienstes über Satelliten (R) sofortigen Zugriff,
+    erforderlichenfalls durch Übertragungskanalentzug, vor allem anderen
+    Verkehr des Mobilfunkdienstes über Satelliten erhalten, der innerhalb
+    eines Netzes abgewickelt wird. Mobile Satellitensysteme dürfen beim
+    Not-, Dringlichkeits- und Sicherheitsfunkverkehr des mobilen
+    Flugfunkdienstes über Satelliten (R) weder unannehmbare Störungen
+    hervorrufen noch können sie verlangen, gegenüber diesen geschützt zu
+    werden.
 
-    *   In den folgenden Frequenzbereichen sind Aussendungen nicht zugelassen:
-        1 400 – 1 427 MHz, 2 690 – 2 700 MHz, 10,68 – 10,7 GHz, 15,35 – 15,4
-        GHz, 23,6 – 24 GHz, 31,3 – 31,5 GHz, 48,94 – 49,04 GHz von in der Luft
-        befindlichen Funkstellen, 50,2 – 50,4 GHz, 52,6 – 54,25 GHz, 86 – 92
-        GHz, 100 – 102 GHz, 109,5 – 111,8 GHz, 114,25 – 116 GHz, 148,5 – 151,5
-        GHz 164 – 167 GHz, 182 – 185 GHz, 190 – 191,8 GHz, 200 – 209 GHz, 226
-        – 231,5 GHz und 250 – 252 GHz.
 
+D362B (weggefallen)
 
-*    *   D341A
 
-    *   Die Frequenzbereiche 1 427 – 1 452 MHz und 1 492 – 1 518 MHz sind für
-        die Nutzung durch IMT identifiziert. Diese Identifizierung schließt
-        eine Nutzung dieses Frequenzbereichs durch andere Funkstellen von
-        Funkdiensten, denen dieser Frequenzbereich zugewiesen ist, nicht aus
-        und begründet keinen Vorrang in der Frequenzzuweisungstabelle.
+D364 Im Frequenzbereich 1 610 – 1 626,5 MHz darf eine mobile Erdfunkstelle
+    im Mobilfunkdienst über Satelliten (Richtung Erde – Weltraum) und im
+    Ortungsfunkdienst über Satelliten (Richtung Erde – Weltraum) keine
+    äquivalente isotrope Strahlungsleistungsdichte erzeugen, deren
+    Spitzenwert –15 dB(W/4 kHz) in dem Teil des Frequenzbereichs
+    übersteigt, der von Systemen gemäß Nutzungsbestimmung D366 benutzt
+    wird. In dem Teil des Frequenzbereichs, in dem solche Systeme nicht
+    betrieben werden, darf die mittlere äquivalente isotrope
+    Strahlungsleistungsdichte einer mobilen Erdfunkstelle –3 dB(W/4 kHz)
+    nicht übersteigen. Funkstellen des Mobilfunkdienstes über Satelliten
+    dürfen bei Funkstellen des Flugnavigationsfunkdienstes und bei
+    Funkstellen von Systemen nach Nutzungsbestimmung D366 keinen Schutz
+    gegenüber diesen verlangen.
 
 
-*    *   D345
+D366 Der Frequenzbereich 1 610 – 1 626,5 MHz ist auf weltweiter Basis der
+    Benutzung und Entwicklung elektronischer Flugnavigationshilfen an Bord
+    von Luftfahrzeugen sowie der Benutzung und Entwicklung der zugehörigen
+    Einrichtungen an Bord von Satelliten oder am Boden vorbehalten.
 
-    *   Die Benutzung des Frequenzbereichs 1 452 – 1 479,5 MHz durch den
-        Rundfunkdienst muss in Übereinstimmung mit den Bestimmungen der
-        Besonderen Vereinbarung der Europäischen Konferenz der Post- und
-        Telekommunikationsverwaltungen zur Nutzung des Frequenzbereichs 1 452
-        – 1 479,5 MHz für terrestrischen digitalen Tonrundfunk (Besondere
-        Vereinbarung, Maastricht, 2002, in der geänderten Fassung von
-        Constanza, 2007) erfolgen. Die Benutzung des Frequenzbereichs 1 479,5
-        – 1 492 MHz durch den Rundfunkdienst ist auf digitale Übertragung
-        beschränkt. Die Benutzung des Frequenzbereichs 1 452 – 1 492 MHz durch
-        den Rundfunkdienst über Satelliten ist auf digitale Übertragung
-        beschränkt. Im Frequenzbereich 1 452 – 1 479,5 MHz darf der
-        Rundfunkdienst über Satelliten keine Störungen beim Rundfunkdienst
-        hervorrufen und kann gegenüber diesem keinen Schutz vor Störungen
-        beanspruchen.
 
+D372 Funkstellen des Ortungsfunkdienstes über Satelliten und des
+    Mobilfunkdienstes über Satelliten, die im Frequenzbereich 1 610 –
+    1 626,5 MHz betrieben werden, dürfen den Radioastronomiefunkdienst im
+    Frequenzbereich 1 610,6 – 1 613,8 MHz nicht stören. Im Frequenzbereich
+    1 610,6 – 1 613,8 MHz im Mobilfunkdienst über Satelliten (Richtung
+    Weltraum – Erde) darf die spezifische Leistungsflussdichte (SPFD), die
+    erzeugt wird durch alle Weltraumfunkstellen eines umlaufenden
+    Satellitensystems, das im Frequenzbereich 1 613,8 – 1 626,5 MHz
+    betrieben wird, nicht höher sein als –238 dB (W/m
+    2                   /Hz) in einem oder mehreren 20 kHz-Kanälen,
+    bezogen auf eine Integrationszeit von 2000 s, oder nicht zu einem
+    Datenverlust von mehr als 2 % führen.
 
-*    *   D348
 
-    *   Im Frequenzbereich 1 518 – 1 525 MHz genießen Funkstellen des
-        Mobilfunkdienstes über Satelliten keinen Schutz vor Störungen durch
-        Funkstellen des festen Funkdienstes.
+D373 Schiffs-Erdfunkstellen, die im Frequenzbereich 1 621,35 – 1 626,5 MHz
+    empfangen, dürfen nicht zu zusätzlichen Einschränkungen bei
+    Erdfunkstellen des mobilen Seefunkdienstes über Satelliten oder
+    Seefunkstellen des Ortungsfunkdienstes über Satelliten, die im
+    Frequenzbereich 1 610 – 1 621,35 MHz betrieben werden, oder bei
+    Erdfunkstellen des mobilen Seefunkdienstes über Satelliten, die im
+    Frequenzbereich 1 626,5 – 1 660,5 MHz betrieben werden, führen, es sei
+    denn, zwischen den anmeldenden Verwaltungen ist etwas anderes
+    vereinbart worden.
 
 
-*    *   D351
+D373A Schiffs-Erdfunkstellen, die im Frequenzbereich 1 621,35 – 1 626,5 MHz
+    empfangen, dürfen die Zuteilung an Erdfunkstellen des
+    Mobilfunkdienstes über Satelliten (Richtung Erde – Weltraum) und des
+    Ortungsfunkdienstes über Satelliten (Richtung Erde – Weltraum), deren
+    vollständige Koordinierungsinformationen beim Funkbüro der
+    Internationalen Fernmeldeunion (International Telecommunication Union
+    – ITU) vor dem 28. Oktober 2019 eingegangen sind, nicht einschränken.
 
-    *   Die Frequenzbereiche 1 525 – 1 544 MHz, 1 545 – 1 559 MHz, 1 626,5 –
-        1 645,5 MHz und 1 646,5 – 1 660,5 MHz dürfen nicht für
-        Speiseverbindungen eines Funkdienstes benutzt werden.
 
+D374 Im Frequenzbereich 1 631,5 – 1 634,5 MHz dürfen Land- und
+    Schiffserdfunkstellen des Mobilfunkdienstes über Satelliten bei den
+    Funkstellen des festen Funkdienstes keine Störungen verursachen.
 
-*    *   D351A
 
-    *   Die Frequenzbereiche 1 518 – 1 544 MHz, 1 545 – 1 559 MHz, 1 610 –
-        1 645,5 MHz, 1 646,5 – 1 660,5 MHz, 1 670 – 1 675 MHz, 1 980 – 2 010
-        MHz, 2 170 – 2 200 MHz und 2 483,5 – 2 500 MHz sind für die Nutzung
-        durch IMT vorgesehen. Diese Identifizierung schließt die Nutzung
-        dieser Frequenzbereiche durch andere Funkstellen von Funkdiensten,
-        denen diese Frequenzbereiche zugewiesen sind, nicht aus und begründet
-        keinen Vorrang in der Frequenzzuweisungstabelle.
+D375 Die Nutzung des Frequenzbereichs 1 645,5 – 1 646,5 MHz durch den
+    Mobilfunkdienst über Satelliten (Richtung Erde – Weltraum) und für
+    Intersatellitenfunkverbindungen ist auf Not-, Dringlichkeits- und
+    Sicherheitsfunkverkehr beschränkt.
 
 
-*    *   D353A
+D376 Im Frequenzbereich 1 646,5 – 1 656,5 MHz sind direkte Aussendungen von
+    Luftfunkstellen des mobilen Flugfunkdienstes (R) an terrestrische
+    Bodenfunkstellen oder zwischen Luftfunkstellen zusätzlich zugelassen,
+    wenn sie die Verbindungen von Luftfunkstellen zu Weltraumfunkstellen
+    erweitern oder ergänzen.
 
-    *   In den Frequenzbereichen 1 530 – 1 544 MHz und 1 626,5 – 1 645,5 MHz
-        muss der Not-, Dringlichkeits- und Sicherheitsfunkverkehr des mobilen
-        Seefunkdienstes über Satelliten Vorrang vor allem anderen Verkehr des
-        Mobilfunkdienstes über Satelliten erhalten, der innerhalb eines Netzes
-        abgewickelt wird. Mobile Satellitensysteme dürfen beim Not-,
-        Dringlichkeits- und Sicherheitsfunkverkehr des Weltweiten Seenot- und
-        Sicherheitsfunksystems (GMDSS) weder unannehmbare Störungen
-        hervorrufen noch können sie verlangen, gegenüber diesen geschützt zu
-        werden.
 
+D376A Mobile Erdfunkstellen, die im Frequenzbereich 1 660 – 1 660,5 MHz
+    betrieben werden, dürfen keine schädlichen Störungen bei Funkstellen
+    des Radioastronomiefunkdienstes hervorrufen.
 
-*    *   D356
 
-    *   Die Nutzung des Frequenzbereichs 1 544 – 1 545 MHz durch den
-        Mobilfunkdienst über Satelliten (Richtung Weltraum – Erde) ist auf
-        Not- und Sicherheitsverkehr beschränkt.
+D384A Die Frequenzbereiche 1 710 – 1 885 MHz und 2 500 – 2 690 MHz sind für
+    die Nutzung durch IMT identifiziert. Diese Identifizierung schließt
+    eine Nutzung dieser Frequenzbereiche durch andere Funkstellen von
+    Funkdiensten, denen diese Frequenzbereiche zugewiesen sind, nicht aus
+    und begründet keinen Vorrang in der Frequenzzuweisungstabelle.
 
 
-*    *   D357
+D385 Der Frequenzbereich 1 718,8 – 1 722,2 MHz ist zusätzlich dem
+    Radioastronomiefunkdienst für Spektrallinienbeobachtungen auf
+    sekundärer Basis zugewiesen.
 
-    *   Im Frequenzbereich 1 545 – 1 555 MHz sind direkte Aussendungen von
-        terrestrischen Bodenfunkstellen an Luftfunkstellen oder zwischen
-        Luftfunkstellen des mobilen Flugfunkdienstes (R) zusätzlich
-        zugelassen, wenn sie die Verbindungen von Weltraumfunkstellen
-        erweitern oder ergänzen sollen.
 
+D388 Die Frequenzbereiche 1 885 – 2 025 MHz und 2 110 – 2 200 MHz sind für
+    die Nutzung durch IMT identifiziert. Diese Identifizierung schließt
+    eine Nutzung dieser Frequenzbereiche durch andere Funkstellen von
+    Funkdiensten, denen diese Frequenzbereiche zugewiesen sind, nicht aus
+    und begründet keinen Vorrang in der Frequenzzuweisungstabelle.
 
-*    *   D357A
 
-    *   In den Frequenzbereichen 1 545 – 1 555 MHz und 1 646,5 – 1 656,5 MHz
-        muss der Not-, Dringlichkeits- und Sicherheitsfunkverkehr des mobilen
-        Flugfunkdienstes über Satelliten (R) sofortigen Zugriff,
-        erforderlichenfalls durch Übertragungskanalentzug, vor allem anderen
-        Verkehr des Mobilfunkdienstes über Satelliten erhalten, der innerhalb
-        eines Netzes abgewickelt wird. Mobile Satellitensysteme dürfen beim
-        Not-, Dringlichkeits- und Sicherheitsfunkverkehr des mobilen
-        Flugfunkdienstes über Satelliten (R) weder unannehmbare Störungen
-        hervorrufen noch können sie verlangen, gegenüber diesen geschützt zu
-        werden.
+D388A Die Frequenzbereiche 1 710 – 1 980 MHz, 2 010 – 2 025 MHz und 2 110 –
+    2 170 MHz können durch Höhenplattformen (HAPS) als Basisstationen für
+    die Nutzung durch Internationale Mobile Telekommunikation (IMT (HIBS))
+    verwendet werden. Dies schließt eine Nutzung dieser Frequenzbereiche
+    durch andere Funkstellen von Funkdiensten, denen diese
+    Frequenzbereiche zugewiesen sind, nicht aus und begründet keinen
+    Vorrang in der Frequenzzuweisungstabelle. HIBS können keinen Schutz
+    vor bestehenden Primärnutzern beanspruchen. Im Frequenzbereich 1 710 –
+    1 785 MHz ist die Nutzung auf den Empfang und im Frequenzbereich 2 110
+    – 2 170 MHz auf die Aussendung von Daten durch HIBS beschränkt.
 
 
-*    *   D362B
+D402 Bei der Nutzung des Frequenzbereichs 2 483,5 – 2 500 MHz durch
+    Funkstellen der Funkdienste, denen dieser Frequenzbereich zugewiesen
+    ist, werden alle nur möglichen Maßnahmen getroffen, um den
+    Radioastronomiefunkdienst vor Störungen zu schützen, insbesondere vor
+    Aussendungen deren zweite Harmonische in den Frequenzbereich 4 990 –
+    5 000 MHz fallen.
 
-    *   (weggefallen)
 
+D409A Der Frequenzbereich 2 500 – 2 690 MHz kann durch HIBS verwendet
+    werden. Dies schließt eine Nutzung dieser Frequenzbereiche durch
+    andere Funkstellen, denen diese Frequenzbereiche zugewiesen sind,
+    nicht aus und begründet keinen Vorrang in der
+    Frequenzzuweisungstabelle. HIBS können keinen Schutz von bestehenden
+    Primärnutzern beanspruchen. Im Frequenzbereich 2 500 – 2 510 MHz ist
+    die Nutzung auf den Empfang durch HIBS beschränkt.
 
-*    *   D364
 
-    *   Im Frequenzbereich 1 610 – 1 626,5 MHz darf eine mobile Erdfunkstelle
-        im Mobilfunkdienst über Satelliten (Richtung Erde – Weltraum) und im
-        Ortungsfunkdienst über Satelliten (Richtung Erde – Weltraum) keine
-        äquivalente isotrope Strahlungsleistungsdichte erzeugen, deren
-        Spitzenwert –15 dB(W/4 kHz) in dem Teil des Frequenzbereichs
-        übersteigt, der von Systemen gemäß Nutzungsbestimmung D366 benutzt
-        wird. In dem Teil des Frequenzbereichs, in dem solche Systeme nicht
-        betrieben werden, darf die mittlere äquivalente isotrope
-        Strahlungsleistungsdichte einer mobilen Erdfunkstelle –3 dB(W/4 kHz)
-        nicht übersteigen. Funkstellen des Mobilfunkdienstes über Satelliten
-        dürfen bei Funkstellen des Flugnavigationsfunkdienstes und bei
-        Funkstellen von Systemen nach Nutzungsbestimmung D366 keinen Schutz
-        gegenüber diesen verlangen.
+D425 Im Frequenzbereich 2 900 – 3 100 MHz ist die Nutzung von
+    Abfragetranspondersystemen an Bord von Schiffen auf den
+    Frequenzteilbereich 2 930 – 2 950 MHz beschränkt.
 
 
-*    *   D366
+D426 Die Nutzung des Frequenzbereichs 2 900 – 3 100 MHz durch den
+    Flugnavigationsfunkdienst ist auf Radaranlagen am Boden beschränkt.
 
-    *   Der Frequenzbereich 1 610 – 1 626,5 MHz ist auf weltweiter Basis der
-        Benutzung und Entwicklung elektronischer Flugnavigationshilfen an Bord
-        von Luftfahrzeugen sowie der Benutzung und Entwicklung der zugehörigen
-        Einrichtungen an Bord von Satelliten oder am Boden vorbehalten.
 
+D430A Der Frequenzbereich 3 400 – 3 600 MHz ist zusätzlich für den
+    Mobilfunkdienst, außer dem mobilen Flugfunkdienst, für die Nutzung
+    durch IMT vorgesehen. Diese Identifizierung schließt eine Nutzung
+    dieses Frequenzbereichs durch andere Funkstellen von Funkdiensten,
+    denen dieser Frequenzbereich zugewiesen ist, nicht aus und begründet
+    keinen Vorrang in der Frequenzzuweisungstabelle.
 
-*    *   D372
 
-    *   Funkstellen des Ortungsfunkdienstes über Satelliten und des
-        Mobilfunkdienstes über Satelliten, die im Frequenzbereich 1 610 –
-        1 626,5 MHz betrieben werden, dürfen den Radioastronomiefunkdienst im
-        Frequenzbereich 1 610,6 – 1 613,8 MHz nicht stören. Im Frequenzbereich
-        1 610,6 – 1 613,8 MHz im Mobilfunkdienst über Satelliten (Richtung
-        Weltraum – Erde) darf die spezifische Leistungsflussdichte (SPFD), die
-        erzeugt wird durch alle Weltraumfunkstellen eines umlaufenden
-        Satellitensystems, das im Frequenzbereich 1 613,8 – 1 626,5 MHz
-        betrieben wird,
+D436 Passive Sensoren des Erderkundungsfunkdienstes über Satelliten und des
+    Weltraumforschungsfunkdienstes dürfen den Frequenzbereich 4 200 –
+    4 400 MHz auf sekundärer Basis mitnutzen.
 
-        1.  nicht höher sein als –238 dB (W/m²/Hz) in einem oder mehreren 20 kHz-
-            Kanälen, bezogen auf eine Integrationszeit von 2000 s, oder
 
+D437 Die Nutzung des Frequenzbereichs 4 200 – 4 400 MHz durch Funkstellen
+    des mobilen Flugfunkdienstes (R) ist begrenzt auf drahtlose
+    flugzeuginterne Avioniksysteme, die in Übereinstimmung mit
+    international anerkannten Luftfahrtstandards arbeiten.
 
-        2.  nicht zu einem Datenverlust von mehr als 2 % führen.
 
+D438 Die Benutzung des Frequenzbereichs 4 200 – 4 400 MHz durch den
+    Flugnavigationsfunkdienst ist ausschließlich den Funkhöhenmessern an
+    Bord von Luftfahrzeugen sowie den zugehörigen automatischen
+    Antwortgeräten am Boden vorbehalten.
 
 
+D443AA Die Nutzung des Frequenzbereichs 5 000 – 5 030 MHz durch den mobilen
+    Flugfunkdienst über Satelliten (R) ist auf international
+    standardisierte Funksysteme für die Luftfahrt beschränkt.
 
 
-*    *   D373
+D443C Die Nutzung des Frequenzbereichs 5 030 – 5 091 MHz durch den mobilen
+    Flugfunkdienst (R) ist auf international standardisierte Funksysteme
+    für die Luftfahrt beschränkt. Zum Schutz des Navigationsfunkdienstes
+    über Satelliten im Frequenzbereich 5 010 – 5 030 MHz sind Aussendungen
+    von Funkstellen des mobilen Flugfunkdienstes (R) nur zulässig, wenn
+    diese eine äquivalente isotrope Strahlungsleistungsdichte von –75
+    dbW/MHz im Frequenzbereich 5 010 – 5 030 MHz nicht übersteigen.
+    Abweichungen sind zulässig, soweit diese in einer einschlägigen
+    anerkannten ITU-Empfehlung festgelegt sind.
 
-    *   Schiffs-Erdfunkstellen, die im Frequenzbereich 1 621,35 – 1 626,5 MHz
-        empfangen, dürfen nicht zu zusätzlichen Einschränkungen bei
-        Erdfunkstellen des mobilen Seefunkdienstes über Satelliten oder
-        Seefunkstellen des Ortungsfunkdienstes über Satelliten, die im
-        Frequenzbereich 1 610 – 1 621,35 MHz betrieben werden, oder bei
-        Erdfunkstellen des mobilen Seefunkdienstes über Satelliten, die im
-        Frequenzbereich 1 626,5 – 1 660,5 MHz betrieben werden, führen, es sei
-        denn, zwischen den anmeldenden Verwaltungen ist etwas anderes
-        vereinbart worden.
 
+D443D Die Nutzung des Frequenzbereichs 5 030 – 5 091 MHz durch den mobilen
+    Flugfunkdienst über Satelliten (R) ist auf international
+    standardisierte Funksysteme für die Luftfahrt beschränkt.
 
-*    *   D373A
 
-    *   Schiffs-Erdfunkstellen, die im Frequenzbereich 1 621,35 – 1 626,5 MHz
-        empfangen, dürfen die Zuteilung an Erdfunkstellen des
-        Mobilfunkdienstes über Satelliten (Richtung Erde – Weltraum) und des
-        Ortungsfunkdienstes über Satelliten (Richtung Erde – Weltraum), deren
-        vollständige Koordinierungsinformationen beim Funkbüro der
-        Internationalen Fernmeldeunion (International Telecommunication Union
-        – ITU) vor dem 28. Oktober 2019 eingegangen sind, nicht einschränken.
+D444 Der Frequenzbereich 5 030 – 5 150 MHz ist für das international
+    standardisierte System für Präzisionsanflug und -landung
+    (Mikrowellenlandesystem) vorgesehen. Im Frequenzbereich 5 030 – 5 091
+    MHz ist dieses System gegenüber anderen Nutzungen dieses
+    Frequenzbereichs bevorrechtigt.
 
 
-*    *   D374
+D444A Die Zuweisung für den festen Funkdienst über Satelliten (Richtung Erde
+    – Weltraum) im Frequenzbereich 5 091 – 5 150 MHz ist auf
+    Speiseverbindungen für umlaufende Satellitensysteme des
+    Mobilfunkdienstes über Satelliten beschränkt. Ferner ist, um den
+    Flugnavigationsdienst vor schädlichen Störungen zu schützen, eine
+    Koordinierung in den Fällen erforderlich, in denen Erdfunkstellen mit
+    Speiseverbindungen für nichtgeostationäre Satellitensysteme des
+    Mobilfunkdienstes über Satelliten mit einem Abstand von weniger als
+    450 km zur Grenze eines Landes betrieben werden, das Bodenstationen
+    des Flugnavigationsfunkdienstes betreibt.
 
-    *   Im Frequenzbereich 1 631,5 – 1 634,5 MHz dürfen Land- und
-        Schiffserdfunkstellen des Mobilfunkdienstes über Satelliten bei den
-        Funkstellen des festen Funkdienstes keine Störungen verursachen.
 
+D444B Die Nutzung des Frequenzbereichs 5 091 – 5 150 MHz durch den mobilen
+    Flugfunkdienst ist beschränkt
 
-*    *   D375
-
-    *   Die Nutzung des Frequenzbereichs 1 645,5 – 1 646,5 MHz durch den
-        Mobilfunkdienst über Satelliten (Richtung Erde – Weltraum) und für
-        Intersatellitenfunkverbindungen ist auf Not- und Sicherheitsverkehr
-        beschränkt.
-
-
-*    *   D376
-
-    *   Im Frequenzbereich 1 646,5 – 1 656,5 MHz sind direkte Aussendungen von
-        Luftfunkstellen des mobilen Flugfunkdienstes (R) an terrestrische
-        Bodenfunkstellen oder zwischen Luftfunkstellen zusätzlich zugelassen,
-        wenn sie die Verbindungen von Luftfunkstellen zu Weltraumfunkstellen
-        erweitern oder ergänzen.
-
-
-*    *   D376A
-
-    *   Mobile Erdfunkstellen, die im Frequenzbereich 1 660 – 1 660,5 MHz
-        betrieben werden, dürfen keine schädlichen Störungen bei Funkstellen
-        des Radioastronomiefunkdienstes hervorrufen.
-
-
-*    *   D384A
-
-    *   Die Frequenzbereiche 1 710 – 1 885 MHz und 2 500 – 2 690 MHz sind für
-        die Nutzung durch IMT identifiziert. Diese Identifizierung schließt
-        eine Nutzung dieser Frequenzbereiche durch andere Funkstellen von
-        Funkdiensten, denen diese Frequenzbereiche zugewiesen sind, nicht aus
-        und begründet keinen Vorrang in der Frequenzzuweisungstabelle.
-
-
-*    *   D385
-
-    *   Der Frequenzbereich 1 718,8 – 1 722,2 MHz ist zusätzlich dem
-        Radioastronomiefunkdienst für Spektrallinienbeobachtungen auf
-        sekundärer Basis zugewiesen.
-
-
-*    *   D388
-
-    *   Die Frequenzbereiche 1 885 – 2 025 MHz und 2 110 – 2 200 MHz sind für
-        die Nutzung durch IMT identifiziert. Diese Identifizierung schließt
-        eine Nutzung dieser Frequenzbereiche durch andere Funkstellen von
-        Funkdiensten, denen diese Frequenzbereiche zugewiesen sind, nicht aus
-        und begründet keinen Vorrang in der Frequenzzuweisungstabelle.
-
-
-*    *   D388A
-
-    *   Die Frequenzbereiche 1 900 – 1 980 MHz, 2 010 – 2 025 MHz und 2 110 –
-        2 170 MHz können durch Höhenplattformen (HAPS) als Basisstationen für
-        die Nutzung durch IMT benutzt werden. Diese Identifizierung schließt
-        eine Nutzung dieser Frequenzbereiche durch andere Funkstellen von
-        Funkdiensten, denen diese Frequenzbereiche zugewiesen sind, nicht aus
-        und begründet keinen Vorrang in der Frequenzzuweisungstabelle.
-
-
-*    *   D425
-
-    *   Im Frequenzbereich 2 900 – 3 100 MHz ist die Nutzung von
-        Abfragetranspondersystemen an Bord von Schiffen auf den
-        Frequenzteilbereich 2 930 – 2 950 MHz beschränkt.
-
-
-*    *   D426
-
-    *   Die Nutzung des Frequenzbereichs 2 900 – 3 100 MHz durch den
-        Flugnavigationsfunkdienst ist auf Radaranlagen am Boden beschränkt.
-
-
-*    *   D430A
-
-    *   Der Frequenzbereich 3 400 – 3 600 MHz ist zusätzlich für den
-        Mobilfunkdienst, außer dem mobilen Flugfunkdienst, für die Nutzung
-        durch IMT vorgesehen. Diese Identifizierung schließt eine Nutzung
-        dieses Frequenzbereichs durch andere Funkstellen von Funkdiensten,
-        denen dieser Frequenzbereich zugewiesen ist, nicht aus und begründet
-        keinen Vorrang in der Frequenzzuweisungstabelle.
-
-
-*    *   D436
-
-    *   Passive Sensoren des Erderkundungsfunkdienstes über Satelliten und des
-        Weltraumforschungsfunkdienstes dürfen den Frequenzbereich 4 200 –
-        4 400 MHz auf sekundärer Basis mitnutzen.
-
-
-*    *   D437
-
-    *   Die Nutzung des Frequenzbereichs 4 200 – 4 400 MHz durch Funkstellen
-        des mobilen Flugfunkdienstes (R) ist begrenzt auf drahtlose
-        flugzeuginterne Avioniksysteme, die in Übereinstimmung mit
-        international anerkannten Luftfahrtstandards arbeiten.
-
-
-*    *   D438
-
-    *   Die Benutzung des Frequenzbereichs 4 200 – 4 400 MHz durch den
-        Flugnavigationsfunkdienst ist ausschließlich den Funkhöhenmessern an
-        Bord von Luftfahrzeugen sowie den zugehörigen automatischen
-        Antwortgeräten am Boden vorbehalten.
-
-
-*    *   D443AA
-
-    *   Die Nutzung des Frequenzbereichs 5 000 – 5 030 MHz durch den mobilen
-        Flugfunkdienst über Satelliten (R) ist auf international
-        standardisierte Funksysteme für die Luftfahrt beschränkt.
-
-
-*    *   D443C
-
-    *   Die Nutzung des Frequenzbereichs 5 030 – 5 091 MHz durch den mobilen
-        Flugfunkdienst (R) ist auf international standardisierte Funksysteme
-        für die Luftfahrt beschränkt. Zum Schutz des Navigationsfunkdienstes
-        über Satelliten im Frequenzbereich 5 010 – 5 030 MHz sind Aussendungen
-        von Funkstellen des mobilen Flugfunkdienstes (R) nur zulässig, wenn
-        diese eine äquivalente isotrope Strahlungsleistungsdichte von –75
-        dbW/MHz im Frequenzbereich 5 010 – 5 030 MHz nicht übersteigen.
-        Abweichungen sind zulässig, soweit diese in einer einschlägigen
-        anerkannten ITU-Empfehlung festgelegt sind.
-
-
-*    *   D443D
-
-    *   Die Nutzung des Frequenzbereichs 5 030 – 5 091 MHz durch den mobilen
-        Flugfunkdienst über Satelliten (R) ist auf international
-        standardisierte Funksysteme für die Luftfahrt beschränkt.
-
-
-*    *   D444
-
-    *   Der Frequenzbereich 5 030 – 5 150 MHz ist für das international
-        standardisierte System für Präzisionsanflug und -landung
-        (Mikrowellenlandesystem) vorgesehen. Im Frequenzbereich 5 030 – 5 091
-        MHz ist dieses System gegenüber anderen Nutzungen dieses
-        Frequenzbereichs bevorrechtigt.
-
-
-*    *   D444A
-
-    *   Die Zuweisung für den festen Funkdienst über Satelliten (Richtung Erde
-        – Weltraum) im Frequenzbereich 5 091 – 5 150 MHz ist auf
-        Speiseverbindungen für umlaufende Satellitensysteme des
-        Mobilfunkdienstes über Satelliten beschränkt. Ferner ist, um den
-        Flugnavigationsdienst vor schädlichen Störungen zu schützen, eine
-        Koordinierung in den Fällen erforderlich, in denen Erdfunkstellen mit
-        Speiseverbindungen für nichtgeostationäre Satellitensysteme des
-        Mobilfunkdienstes über Satelliten mit einem Abstand von weniger als
-        450 km zur Grenze eines Landes betrieben werden, das Bodenstationen
-        des Flugnavigationsfunkdienstes betreibt.
-
-
-*    *   D444B
-
-    *   Die Nutzung des Frequenzbereichs 5 091 – 5 150 MHz durch den mobilen
-        Flugfunkdienst ist beschränkt
-        – auf Systeme des mobilen Flugfunkdienstes (R), die in Übereinstimmung
+    –   auf Systeme des mobilen Flugfunkdienstes (R), die in Übereinstimmung
         mit internationalen Luftfahrtstandards zur Kommunikation im Bereich
         von Flughäfen betrieben werden,
-        – auf die aeronautische Telemetrieübertragung von Luftfunkstellen und
-        – auf die Informationsübertragung in sicherheitskritischen
-        Sonderfällen.
 
 
-*    *   D446A
+    –   auf die aeronautische Telemetrieübertragung von Luftfunkstellen und
 
-    *   Die Nutzung der Frequenzbereiche 5 150 – 5 350 MHz und 5 470 – 5 725
-        MHz durch den Mobilfunkdienst, außer durch den mobilen Flugfunkdienst,
-        ist begrenzt auf die Nutzung durch Funkanlagen zur breitbandigen
-        Datenübertragung (WAS/WLAN).
 
+    –   auf die Informationsübertragung in sicherheitskritischen Sonderfällen.
 
-*    *   D446B
 
-    *   Im Frequenzbereich 5 150 – 5 250 MHz genießen Funkstellen des
-        Mobilfunkdienstes keinen Schutz vor Störungen durch Aussendungen von
-        Erdfunkstellen des festen Funkdienstes über Satelliten.
 
 
-*    *   D446C
 
-    *   Der Frequenzbereich 5 150 – 5 250 MHz ist zusätzlich dem mobilen
-        Flugfunkdienst auf primärer Basis zugewiesen. Die Nutzung der
-        Frequenzen ist begrenzt auf aeronautische Telemetrieübertragungen von
-        Luftfunkstellen. Diese Funkstellen genießen keinen Schutz vor
-        Störungen durch Aussendungen anderer Funkstellen in diesem
-        Frequenzbereich.
+D446A Die Nutzung der Frequenzbereiche 5 150 – 5 350 MHz und 5 470 – 5 725
+    MHz durch den Mobilfunkdienst, außer durch den mobilen Flugfunkdienst,
+    ist begrenzt auf die Nutzung durch Funkanlagen zur breitbandigen
+    Datenübertragung (WAS/WLAN).
 
 
-*    *   D447A
+D446B Im Frequenzbereich 5 150 – 5 250 MHz genießen Funkstellen des
+    Mobilfunkdienstes keinen Schutz vor Störungen durch Aussendungen von
+    Erdfunkstellen des festen Funkdienstes über Satelliten.
 
-    *   Die Zuweisung an den festen Funkdienst über Satelliten (Richtung Erde
-        – Weltraum) im Frequenzbereich 5 150 – 5 250 MHz ist auf
-        Speiseverbindungen von umlaufenden Satellitensystemen im
-        Mobilfunkdienst über Satelliten beschränkt.
 
+D446C Der Frequenzbereich 5 150 – 5 250 MHz ist zusätzlich dem mobilen
+    Flugfunkdienst auf primärer Basis zugewiesen. Die Nutzung der
+    Frequenzen ist begrenzt auf aeronautische Telemetrieübertragungen von
+    Luftfunkstellen. Diese Funkstellen genießen keinen Schutz vor
+    Störungen durch Aussendungen anderer Funkstellen in diesem
+    Frequenzbereich.
 
-*    *   D447B
 
-    *   Der Frequenzbereich 5 150 – 5 216 MHz ist zusätzlich dem festen
-        Funkdienst über Satelliten (Richtung Weltraum – Erde) auf primärer
-        Basis zugewiesen. Diese Zuweisung ist auf Speiseverbindungen von
-        umlaufenden Satellitensystemen im Mobilfunkdienst über Satelliten
-        beschränkt. Die Leistungsflussdichte an der Erdoberfläche, die durch
-        Weltraumfunkstellen des festen Funkdienstes über Satelliten im
-        Frequenzbereich 5 150 – 5 216 MHz erzeugt wird, darf –164 dB(W/m²) in
-        einem beliebigen 4 kHz breiten Frequenzband für beliebige
-        Einfallswinkel nicht überschreiten.
+D447A Die Zuweisung an den festen Funkdienst über Satelliten (Richtung Erde
+    – Weltraum) im Frequenzbereich 5 150 – 5 250 MHz ist auf
+    Speiseverbindungen von umlaufenden Satellitensystemen im
+    Mobilfunkdienst über Satelliten beschränkt.
 
 
-*    *   D447F
+D447B Der Frequenzbereich 5 150 – 5 216 MHz ist zusätzlich dem festen
+    Funkdienst über Satelliten (Richtung Weltraum – Erde) auf primärer
+    Basis zugewiesen. Diese Zuweisung ist auf Speiseverbindungen von
+    umlaufenden Satellitensystemen im Mobilfunkdienst über Satelliten
+    beschränkt. Die Leistungsflussdichte an der Erdoberfläche, die durch
+    Weltraumfunkstellen des festen Funkdienstes über Satelliten im
+    Frequenzbereich 5 150 – 5 216 MHz erzeugt wird, darf –164 dB(W/m
+    2                   ) in einem beliebigen 4 kHz breiten Frequenzband
+    für beliebige Einfallswinkel nicht überschreiten.
 
-    *   Im Frequenzbereich 5 250 – 5 350 MHz genießen Funkstellen des
-        Mobilfunkdienstes keinen Schutz vor Störungen durch Aussendungen des
-        nichtnavigatorischen Ortungsfunkdienstes, des
-        Erderkundungsfunkdienstes über Satelliten (aktiv) und des
-        Weltraumforschungsfunkdienstes (aktiv) und dürfen Aussendungen dieser
-        Funkdienste nicht stören.
 
+D447F Im Frequenzbereich 5 250 – 5 350 MHz genießen Funkstellen des
+    Mobilfunkdienstes keinen Schutz vor Störungen durch Aussendungen des
+    nichtnavigatorischen Ortungsfunkdienstes, des
+    Erderkundungsfunkdienstes über Satelliten (aktiv) und des
+    Weltraumforschungsfunkdienstes (aktiv) und dürfen Aussendungen dieser
+    Funkdienste nicht stören.
 
-*    *   D448B
 
-    *   Der Erderkundungsfunkdienst über Satelliten (aktiv), der im
-        Frequenzbereich 5 350 – 5 570 MHz arbeitet, und der
-        Weltraumforschungsfunkdienst (aktiv), der im Frequenzbereich 5 460 –
-        5 570 MHz arbeitet, dürfen keine Störungen beim
-        Flugnavigationsfunkdienst im Frequenzbereich 5 350 – 5 460 MHz, beim
-        Navigationsfunkdienst im Frequenzbereich 5 460 – 5 470 MHz und beim
-        Seenavigationsfunkdienst im Frequenzbereich 5 470 – 5 570 MHz
-        verursachen.
+D448B Der Erderkundungsfunkdienst über Satelliten (aktiv), der im
+    Frequenzbereich 5 350 – 5 570 MHz arbeitet, und der
+    Weltraumforschungsfunkdienst (aktiv), der im Frequenzbereich 5 460 –
+    5 570 MHz arbeitet, dürfen keine Störungen beim
+    Flugnavigationsfunkdienst im Frequenzbereich 5 350 – 5 460 MHz, beim
+    Navigationsfunkdienst im Frequenzbereich 5 460 – 5 470 MHz und beim
+    Seenavigationsfunkdienst im Frequenzbereich 5 470 – 5 570 MHz
+    verursachen.
 
 
-*    *   D448C
+D448C Der Weltraumforschungsfunkdienst (aktiv), der im Frequenzbereich 5 350
+    – 5 460 MHz arbeitet, darf keine Störungen bei anderen Funkdiensten
+    verursachen, denen dieser Frequenzbereich ebenfalls zugewiesen ist,
+    und muss Störungen durch diese Funkdienste hinnehmen.
 
-    *   Der Weltraumforschungsfunkdienst (aktiv), der im Frequenzbereich 5 350
-        – 5 460 MHz arbeitet, darf keine Störungen bei anderen Funkdiensten
-        verursachen, denen dieser Frequenzbereich ebenfalls zugewiesen ist,
-        und muss Störungen durch diese Funkdienste hinnehmen.
 
+D448D Im Frequenzbereich 5 350 – 5 470 MHz dürfen Funkstellen des
+    nichtnavigatorischen Ortungsfunkdienstes keine Störungen bei
+    Funkstellen des Flugnavigationsfunkdienstes, die auf Grundlage der
+    Nutzungsbestimmung D449 betrieben werden, verursachen und müssen
+    Störungen durch diese hinnehmen.
 
-*    *   D448D
 
-    *   Im Frequenzbereich 5 350 – 5 470 MHz dürfen Funkstellen des
-        nichtnavigatorischen Ortungsfunkdienstes keine Störungen bei
-        Funkstellen des Flugnavigationsfunkdienstes, die auf Grundlage der
-        Nutzungsbestimmung D449 betrieben werden, verursachen und müssen
-        Störungen durch diese hinnehmen.
+D449 Die Nutzung des Frequenzbereichs 5 350 – 5 470 MHz durch den
+    Flugnavigationsfunkdienst ist auf Radaranlagen in Luftfahrzeugen und
+    auf zugehörige Antwortbaken in Luftfahrzeugen beschränkt.
 
 
-*    *   D449
+D450A Im Frequenzbereich 5 470 – 5 725 MHz genießen Funkstellen des
+    Mobilfunkdienstes keinen Schutz vor Störungen durch Aussendungen des
+    nichtnavigatorischen Ortungsfunkdienstes und des
+    Seenavigationsfunkdienstes und dürfen diese nicht stören.
 
-    *   Die Nutzung des Frequenzbereichs 5 350 – 5 470 MHz durch den
-        Flugnavigationsfunkdienst ist auf Radaranlagen in Luftfahrzeugen und
-        auf zugehörige Antwortbaken in Luftfahrzeugen beschränkt.
 
+D450B Im Frequenzbereich 5 470 – 5 650 MHz dürfen Funkstellen des
+    nichtnavigatorischen Ortungsfunkdienstes, ausgenommen ortsfeste
+    Funkstellen für meteorologische Zwecke im Frequenzbereich
+    5 600 – 5 650 MHz,                    keine Störungen bei Radaranlagen
+    des Seenavigationsfunkdienstes verursachen und müssen Störungen durch
+    diese Radaranlagen hinnehmen.
 
-*    *   D450A
 
-    *   Im Frequenzbereich 5 470 – 5 725 MHz genießen Funkstellen des
-        Mobilfunkdienstes keinen Schutz vor Störungen durch Aussendungen des
-        nichtnavigatorischen Ortungsfunkdienstes und des
-        Seenavigationsfunkdienstes und dürfen diese nicht stören.
+D452 Im Frequenzbereich 5 600 – 5 650 MHz haben Radaranlagen des
+    nichtnavigatorischen Ortungsfunkdienstes, die sich am Boden befinden
+    und für meteorologische Zwecke verwendet werden, den gleichen Status
+    wie die Funkstellen des Seenavigationsfunkdienstes.
 
 
-*    *   D450B
+D457E Der Frequenzbereich 6 425 – 7 250 MHz ist für die Nutzung durch
+    breitbandige Datenübertragung (Internationale Mobile Telekommunikation
+    (IMT) und drahtlose Zugangssysteme (Wireless Access System –
+    WAS)/Drahtlose Lokale Netzwerke (Wireless Local Area Network – WLAN))
+    vorgesehen. Diese Identifizierung schließt eine Nutzung dieser
+    Frequenzbereiche durch andere Funkstellen von Funkdiensten, denen
+    diese Frequenzbereiche zugewiesen sind, nicht aus und begründet keinen
+    Vorrang in der Frequenzzuweisungstabelle.
 
-    *   Im Frequenzbereich 5 470 – 5 650 MHz dürfen Funkstellen des
-        nichtnavigatorischen Ortungsfunkdienstes, ausgenommen ortsfeste
-        Funkstellen für meteorologische Zwecke im Frequenzbereich 5 600 –
-        5 650 MHz, keine Störungen bei Radaranlagen des
-        Seenavigationsfunkdienstes verursachen und müssen Störungen durch
-        diese Radaranlagen hinnehmen.
 
+D458B Die Zuweisung Richtung Weltraum – Erde an den festen Funkdienst über
+    Satelliten im Frequenzbereich
+    6 700 – 7 075 MHz                    ist auf Speiseverbindungen für
+    umlaufende Satellitensysteme des Mobilfunkdienstes über Satelliten
+    beschränkt.
 
-*    *   D452
 
-    *   Im Frequenzbereich 5 600 – 5 650 MHz haben Radaranlagen des
-        nichtnavigatorischen Ortungsfunkdienstes, die sich am Boden befinden
-        und für meteorologische Zwecke verwendet werden, den gleichen Status
-        wie die Funkstellen des Seenavigationsfunkdienstes.
+D460A Die Nutzung des Frequenzbereichs 7 190 – 7 250 MHz im
+    Erderkundungsfunkdienst über Satelliten (Richtung Erde – Weltraum) ist
+    auf Bahnverfolgung, Fernmessen und Fernsteuern von Weltraumfahrzeugen
+    begrenzt. Raumstationen, die im Erderkundungsfunkdienst über
+    Satelliten (Richtung Erde – Weltraum) betrieben werden, können keinen
+    Schutz von bestehenden oder zukünftigen Funkstellen des festen
+    Funkdienstes und des mobilen Funkdienstes verlangen.
 
 
-*    *   D458B
+D460B Weltraumstationen im geostationären Orbit, die im
+    Erderkundungsfunkdienst über Satelliten (Richtung Erde – Weltraum) im
+    Frequenzbereich 7 190 – 7 235 MHz arbeiten, können keinen Schutz von
+    bestehenden oder zukünftigen Systemen des
+    Weltraumforschungsfunkdienstes verlangen.
 
-    *   Die Zuweisung Richtung Weltraum – Erde an den festen Funkdienst über
-        Satelliten im Frequenzbereich 6 700 – 7 075 MHz ist auf
-        Speiseverbindungen für umlaufende Satellitensysteme des
-        Mobilfunkdienstes über Satelliten beschränkt.
 
+D460 (weggefallen)
 
-*    *   D460
 
-    *   (weggefallen)
+D461 Der Frequenzbereich 7 300 – 7 375 MHz (Richtung Weltraum – Erde) ist
+    zusätzlich dem Mobilfunkdienst über Satelliten auf primärer Basis
+    zugewiesen. Alle umlaufenden Satellitensysteme, die eine
+    abgeschlossene Koordinierung haben, dürfen weder schädliche Störungen
+    bei geostationären Satellitennetzwerken des mobilen Seefunkdienstes
+    über Satelliten verursachen, noch Schutz vor diesen beanspruchen.
 
 
-*    *   D460A
+D461A Die Nutzung des Frequenzbereichs 7 450 – 7 550 MHz durch den
+    Wetterfunkdienst über Satelliten (Richtung Weltraum – Erde) ist auf
+    geostationäre Satellitensysteme beschränkt. Umlaufende
+    Satellitenwetterfunksysteme in diesem Frequenzbereich, die vor dem 30.
+    November 1997 notifiziert wurden, dürfen bis zu ihrem Lebensende auf
+    primärer Basis betrieben werden.
 
-    *   Die Nutzung des Frequenzbereichs 7 190 – 7 250 MHz im
-        Erderkundungsfunkdienst über Satelliten (Richtung Erde – Weltraum) ist
-        auf Bahnverfolgung, Fernmessen und Fernsteuern von Weltraumfahrzeugen
-        begrenzt. Raumstationen, die im Erderkundungsfunkdienst über
-        Satelliten (Richtung Erde – Weltraum) betrieben werden, können keinen
-        Schutz von bestehenden oder zukünftigen Funkstellen des festen
-        Funkdienstes und des mobilen Funkdienstes verlangen.
 
+D461AA Die Nutzung des Frequenzbereichs 7 375 – 7 750 MHz durch den mobilen
+    Seefunkdienst über Satelliten ist auf geostationäre Satellitensysteme
+    begrenzt.
 
-*    *   D460B
 
-    *   Weltraumstationen im geostationären Orbit, die im
-        Erderkundungsfunkdienst über Satelliten (Richtung Erde – Weltraum) im
-        Frequenzbereich 7 190 – 7 235 MHz arbeiten, können keinen Schutz von
-        bestehenden oder zukünftigen Systemen des
-        Weltraumforschungsfunkdienstes verlangen.
+D461AB Erdfunkstellen des mobilen Seefunkdienstes über Satelliten können
+    weder Schutz verlangen noch die Nutzung und Weiterentwicklung des
+    festen Funkdienstes und des mobilen Funkdienstes einschränken.
 
 
-*    *   D461
+D461AC Im Frequenzbereich 7 375 – 7 750 MHz dürfen umlaufende
+    Satellitensysteme des festen Satellitenfunkdienstes, die eine
+    abgeschlossene Koordinierung haben, weder schädliche Störungen bei
+    geostationären Satellitennetzwerken des mobilen Seefunkdienstes über
+    Satelliten verursachen noch Schutz vor diesen beanspruchen.
 
-    *   Der Frequenzbereich 7 300 – 7 375 MHz (Richtung Weltraum – Erde) ist
-        zusätzlich dem Mobilfunkdienst über Satelliten auf primärer Basis
-        zugewiesen.
 
+D461B Die Nutzung des Frequenzbereichs 7 750 – 7 900 MHz durch den
+    Wetterfunkdienst über Satelliten (Richtung Weltraum – Erde) ist auf
+    umlaufende Satellitensysteme beschränkt.
 
-*    *   D461A
 
-    *   Die Nutzung des Frequenzbereichs 7 450 – 7 550 MHz durch den
-        Wetterfunkdienst über Satelliten (Richtung Weltraum – Erde) ist auf
-        geostationäre Satellitensysteme beschränkt. Umlaufende
-        Satellitenwetterfunksysteme in diesem Frequenzbereich, die vor dem 30.
-        November 1997 notifiziert wurden, dürfen bis zu ihrem Lebensende auf
-        primärer Basis betrieben werden.
+D462A Der Erderkundungsfunkdienst über geostationäre Satelliten im
+    Frequenzbereich 8 025 – 8 400 MHz darf die folgenden vorläufigen
+    Leistungsflussdichtewerte für den Einfallswinkel θ ohne Zustimmung der
+    betroffenen Verwaltung nicht überschreiten:
 
+    –   135 dB (W/m
+        2                         ) in einem 1 MHz breiten Frequenzband für 0°
+        ≤ θ < 5°
 
-*    *   D461AA
 
-    *   Die Nutzung des Frequenzbereichs 7 375 – 7 750 MHz durch den mobilen
-        Seefunk über Satelliten ist auf geostationäre Satellitensysteme
-        begrenzt.
+    –   135 dB (W/m
+        2                         ) + 0,5 (θ – 5°) dB (W/m
+        2                         ) in einem 1 MHz breiten Frequenzband für 5°
+        ≤ θ < 25°
 
 
-*    *   D461AB
+    –   125 dB (W/m
+        2                         ) in einem 1 MHz breiten Frequenzband für
+        25° ≤ θ ≤ 90°.
 
-    *   Erdfunkstellen des mobilen Seefunkdienstes über Satelliten können
-        weder Schutz verlangen noch die Nutzung und Weiterentwicklung des
-        festen Funkdienstes und des mobilen Funkdienstes einschränken.
 
 
-*    *   D461B
 
-    *   Die Nutzung des Frequenzbereichs 7 750 – 7 900 MHz durch den
-        Wetterfunkdienst über Satelliten (Richtung Weltraum – Erde) ist auf
-        umlaufende Satellitensysteme beschränkt.
 
+D465 Im Weltraumforschungsfunkdienst ist die Benutzung des Frequenzbereichs
+    8 400 – 8 450 MHz auf den fernen Weltraum beschränkt.
 
-*    *   D462A
 
-    *   Der Erderkundungsfunkdienst über geostationäre Satelliten im
-        Frequenzbereich 8 025 – 8 400 MHz darf die folgenden vorläufigen
-        Leistungsflussdichtewerte für den Einfallswinkel θ ohne Zustimmung der
-        betroffenen Verwaltung nicht überschreiten:
-        – 135 dB (W/m
-        2                       ) in einem 1 MHz breiten Frequenzband für 0°*
-        5°
-        – 135 dB (W/m
-        2                       )*                        dB (W/m
-        2                       )
-        in einem 1 MHz breiten Frequenzband für*                        25°
-        – 125 dB (W/m
-        2                       ) in einem 1 MHz breiten Frequenzband für 25°*
-        90°.
+D472 Im Frequenzbereich 8 825 – 9 225 MHz ist der Seenavigationsfunkdienst
+    auf Radaranlagen an Land beschränkt.
 
 
-*    *   D465
+D473A Im Frequenzbereich 9 000 – 9 200 MHz dürfen Funkstellen des
+    nichtnavigatorischen Ortungsfunkdienstes gegenüber Systemen des
+    Flugnavigationsfunkdienstes gemäß Nutzungsbestimmung D337 und des
+    Seenavigationsfunkdienstes weder schädliche Störungen verursachen noch
+    Schutz beanspruchen.
 
-    *   Im Weltraumforschungsfunkdienst ist die Benutzung des Frequenzbereichs
-        8 400 – 8 450 MHz auf den fernen Weltraum beschränkt.
 
+D474 Im Frequenzbereich 9 200 – 9 500 MHz dürfen Such- und
+    Rettungstransponder (SART) benutzt werden.
 
-*    *   D472
 
-    *   Im Frequenzbereich 8 825 – 9 225 MHz ist der Seenavigationsfunkdienst
-        auf Radaranlagen an Land beschränkt.
+D474A Die Nutzung der Frequenzbänder 9 200 – 9 300 MHz und 9 900 – 10 400
+    MHz durch den Erderkundungsfunkdienst über Satelliten (aktiv) ist auf
+    Systeme begrenzt, die eine Bandbreite von mehr als 600 MHz benötigen
+    und nicht vollständig im Frequenzbereich 9 300 – 9 900 MHz
+    untergebracht werden können.
 
 
-*    *   D473A
+D474D Funkstellen des Erderkundungsfunkdienstes über Satelliten (aktiv)
+    dürfen weder schädliche Störungen hervorrufen noch Schutz von
+    Funkstellen des Seenavigationsfunkdienstes im Frequenzbereich 9 200 –
+    9 300 MHz und des nichtnavigatorischen Ortungsfunkdienstes in den
+    Frequenzbereichen 9 200 – 9 300 MHz und 9 900 – 10 000 MHz verlangen.
 
-    *   Im Frequenzbereich 9 000 – 9 200 MHz dürfen Funkstellen des
-        nichtnavigatorischen Ortungsfunkdienstes gegenüber Systemen des
-        Flugnavigationsfunkdienstes gemäß Nutzungsbestimmung D337 und des
-        Seenavigationsfunkdienstes weder schädliche Störungen verursachen noch
-        Schutz beanspruchen.
 
+D475 Die Nutzung des Frequenzbereichs 9 300 – 9 500 MHz durch den
+    Flugnavigationsfunkdienst ist auf Wetterradaranlagen in Luftfahrzeugen
+    und auf Radaranlagen am Boden beschränkt. Darüber hinaus sind
+    Radarantwortbaken am Boden im Flugnavigationsfunkdienst im
+    Frequenzbereich 9 300 – 9 320 MHz zulässig, vorausgesetzt, dass beim
+    Seenavigationsfunkdienst keine Störungen verursacht werden.
 
-*    *   D474
 
-    *   Im Frequenzbereich 9 200 – 9 500 MHz dürfen Such- und
-        Rettungstransponder (SART) benutzt werden.
+D475A Die Nutzung des Frequenzbereichs 9 300 – 9 500 MHz durch den
+    Erderkundungsfunkdienst über Satelliten (aktiv) und den
+    Weltraumforschungsfunkdienst (aktiv) ist auf Systeme beschränkt, deren
+    notwendige Bandbreite größer als 300 MHz ist und nicht vollständig im
+    Frequenzbereich 9 500 – 9 800 MHz untergebracht werden kann.
 
 
-*    *   D474A
+D475B Im Frequenzbereich 9 300 – 9 500 MHz dürfen Funkstellen des
+    nichtnavigatorischen Ortungsfunkdienstes gegenüber Radaren, die im
+    Navigationsfunkdienst betrieben werden, weder schädliche Störungen
+    verursachen noch Schutz beanspruchen. Bodenradare für meteorologische
+    Zwecke haben Vorrang gegenüber anderen Anwendungen des
+    nichtnavigatorischen Ortungsfunkdienstes.
 
-    *   Die Nutzung der Frequenzbänder 9 200 – 9 300 MHz und 9 900 – 10 400
-        MHz durch den Erderkundungsfunkdienst über Satelliten (aktiv) ist auf
-        Systeme begrenzt, die eine Bandbreite von mehr als 600 MHz benötigen
-        und nicht vollständig im Frequenzbereich 9 300 – 9 900 MHz
-        untergebracht werden können.
 
+D476A Im Frequenzbereich 9 300 – 9 800 MHz dürfen Funkstellen des
+    Erderkundungsfunkdienstes über Satelliten (aktiv) und des
+    Weltraumforschungsfunkdienstes (aktiv) weder schädliche Störungen beim
+    Navigationsfunkdienst und beim nichtnavigatorischen Ortungsfunkdienst
+    verursachen noch Schutz durch diese Funkdienste beanspruchen.
 
-*    *   D474D
 
-    *   Funkstellen des Erderkundungsfunkdienstes über Satelliten (aktiv)
-        dürfen weder schädliche Störungen hervorrufen noch Schutz von
-        Funkstellen des Seenavigationsfunkdienstes im Frequenzbereich 9 200 –
-        9 300 MHz und des nichtnavigatorischen Ortungsfunkdienstes in den
-        Frequenzbereichen 9 200 – 9 300 MHz und 9 900 – 10 000 MHz verlangen.
+D478A Die Nutzung des Frequenzbereichs 9 800 – 9 900 MHz durch den
+    Erderkundungsfunkdienst über Satelliten (aktiv) und den
+    Weltraumforschungsfunkdienst (aktiv) ist auf Systeme beschränkt, deren
+    notwendige Bandbreite größer als 500 MHz ist und nicht vollständig im
+    Frequenzbereich
+    9 300 – 9 800 MHz                    untergebracht werden kann.
 
 
-*    *   D475
+D478B Im Frequenzbereich 9 800 – 9 900 MHz dürfen Funkanlagen des
+    Erderkundungsfunkdienstes über Satelliten (aktiv) und des
+    Weltraumforschungsfunkdienstes (aktiv) bei Funkstellen des festen
+    Funkdienstes, dem dieser Frequenzbereich auf sekundärer Basis
+    zugewiesen ist, weder schädliche Störungen verursachen noch gegenüber
+    diesem Schutz beanspruchen.
 
-    *   Die Nutzung des Frequenzbereichs 9 300 – 9 500 MHz durch den
-        Flugnavigationsfunkdienst ist auf Wetterradaranlagen in Luftfahrzeugen
-        und auf Radaranlagen am Boden beschränkt. Darüber hinaus sind
-        Radarantwortbaken am Boden im Flugnavigationsfunkdienst im
-        Frequenzbereich 9 300 – 9 320 MHz zulässig, vorausgesetzt, dass beim
-        Seenavigationsfunkdienst keine Störungen verursacht werden.
 
+D482 Im Frequenzbereich 10,6 – 10,68 GHz darf für Funkstellen des festen
+    Funkdienstes die der Antenne zugeführte Leistung den Wert von –3 dBW
+    nicht überschreiten.
 
-*    *   D475A
 
-    *   Die Nutzung des Frequenzbereichs 9 300 – 9 500 MHz durch den
-        Erderkundungsfunkdienst über Satelliten (aktiv) und den
-        Weltraumforschungsfunkdienst (aktiv) ist auf Systeme beschränkt, deren
-        notwendige Bandbreite größer als 300 MHz ist und nicht vollständig im
-        Frequenzbereich 9 500 – 9 800 MHz untergebracht werden kann.
+D482A Zum Schutz von Anwendungen des Erderkundungsfunkdienstes über
+    Satelliten (passiv) unterliegen die Funkdienste im Frequenzbereich
+    10,6 – 10,68 GHz besonderen internationalen Vorgaben.
 
 
-*    *   D475B
+D487 Im Frequenzbereich 11,7 – 12,5 GHz darf der feste Funkdienst keine
+    schädlichen Störungen bei Funkstellen des Rundfunkdienstes über
+    Satelliten verursachen. Der feste Funkdienst kann gegenüber diesen
+    Funkstellen keinen Schutz beanspruchen.
 
-    *   Im Frequenzbereich 9 300 – 9 500 MHz dürfen Funkstellen des
-        nichtnavigatorischen Ortungsfunkdienstes gegenüber Radaren, die im
-        Navigationsfunkdienst betrieben werden, weder schädliche Störungen
-        verursachen noch Schutz beanspruchen. Bodenradare für meteorologische
-        Zwecke haben Vorrang gegenüber anderen Anwendungen des
-        nichtnavigatorischen Ortungsfunkdienstes.
 
+D487A Der Frequenzbereich 11,7 – 12,5 GHz wird zusätzlich dem festen
+    Funkdienst über Satelliten (Richtung Weltraum – Erde) für umlaufende
+    Systeme auf primärer Basis zugewiesen. Der feste Funkdienst über
+    Satelliten (Richtung Weltraum – Erde) für umlaufende Systeme kann
+    keinen Schutz gegenüber geostationären Satellitennetzen des
+    Rundfunkdienstes über Satelliten beanspruchen.
 
-*    *   D476A
 
-    *   Im Frequenzbereich 9 300 – 9 800 MHz dürfen Funkstellen des
-        Erderkundungsfunkdienstes über Satelliten (aktiv) und des
-        Weltraumforschungsfunkdienstes (aktiv) weder schädliche Störungen beim
-        Navigationsfunkdienst und beim nichtnavigatorischen Ortungsfunkdienst
-        verursachen noch Schutz durch diese Funkdienste beanspruchen.
+D496A Die Nutzung des Frequenzbereiches 12,75 – 13,25 GHz (Richtung Erde –
+    Weltraum) ist für Erdfunkstellen in Bewegung von geostationären
+    Satellitensystemen im festen Funkdienst über Satelliten an Bord von
+    Flugzeugen oder Schiffen beschränkt.
 
 
-*    *   D478A
+D497 Die Nutzung des Frequenzbereichs 13,25 – 13,4 GHz durch den
+    Flugnavigationsfunkdienst ist auf Dopplernavigationshilfen beschränkt.
 
-    *   Die Nutzung des Frequenzbereichs 9 800 – 9 900 MHz durch den
-        Erderkundungsfunkdienst über Satelliten (aktiv) und den
-        Weltraumforschungsfunkdienst (aktiv) ist auf Systeme beschränkt, deren
-        notwendige Bandbreite größer als 500 MHz ist und nicht vollständig im
-        Frequenzbereich 9 300 – 9 800 MHz untergebracht werden kann.
 
+D502 Im Frequenzbereich 13,75 – 14 GHz müssen die Antennen von
+    Erdfunkstellen in Funknetzen des festen Funkdienstes über
+    geostationäre Satelliten einen Mindestdurchmesser von 1,2 m und
+    Erdfunkstellen des festen Funkdienstes über umlaufende Satelliten
+    einen Durchmesser von 4,5 m haben. Darüber hinaus darf die äquivalente
+    isotrope Strahlungsleistung – über eine Sekunde gemittelt –, die eine
+    Funkstelle im nichtnavigatorischen Ortungsfunkdienst oder im
+    Navigationsfunkdienst in die Richtung der Umlaufbahn geostationärer
+    Satelliten abstrahlt, bei einem Elevationswinkel über 2° nicht über 59
+    dBW und bei einem Elevationswinkel unter 2° nicht über 65 dBW liegen.
 
-*    *   D478B
 
-    *   Im Frequenzbereich 9 800 – 9 900 MHz dürfen Funkanlagen des
-        Erderkundungsfunkdienstes über Satelliten (aktiv) und des
-        Weltraumforschungsfunkdienstes (aktiv) bei Funkstellen des festen
-        Funkdienstes, dem dieser Frequenzbereich auf sekundärer Basis
-        zugewiesen ist, weder schädliche Störungen verursachen noch gegenüber
-        diesem Schutz beanspruchen.
+D504A Im Frequenzbereich 14 – 14,5 GHz dürfen Funkstellen an Bord von
+    Flugzeugen des sekundär zugewiesenen Mobilfunkdienstes über Satelliten
+    auch Kommunikationsverbindungen zu Weltraumfunkstellen des festen
+    Funkdienstes über Satelliten betreiben.
 
 
-*    *   D482
+D511E Funkstellen des nichtnavigatorischen Ortungsfunkdienstes, die im
+    Frequenzbereich 15,4 – 15,7 GHz betrieben werden, dürfen bei
+    Funkstellen des Flugnavigationsfunkdienstes weder schädliche Störungen
+    verursachen noch können sie verlangen, gegenüber diesen geschützt zu
+    werden.
 
-    *   Im Frequenzbereich 10,6 – 10,68 GHz darf für Funkstellen des festen
-        Funkdienstes die der Antenne zugeführte Leistung den Wert von –3 dBW
-        nicht überschreiten.
 
+D511F Zum Schutz des Radioastronomiefunkdienstes im Frequenzbereich 15,35 –
+    15,4 GHz darf die Leistungsflussdichte, verursacht durch Funkstellen
+    des nichtnavigatorischen Ortungsfunkdienstes, die im Frequenzbereich
+    15,4 – 15,7 GHz betrieben werden, den Wert von –156 dB (W/m
+    2                   ) in einer Bandbreite von 50 MHz in 2 % der Zeit
+    an einer einzelnen Radioastronomiefunkstelle im Frequenzbereich
+    15,35 – 15,4 GHz                    nicht überschreiten.
 
-*    *   D482A
 
-    *   Zum Schutz von Anwendungen des Erderkundungsfunkdienstes über
-        Satelliten (passiv) unterliegen die Funkdienste im Frequenzbereich
-        10,6 – 10,68 GHz besonderen internationalen Vorgaben.
+D511G Der Frequenzbereich 15,41 – 15,7 GHz wird zusätzlich dem mobilen
+    Flugfunkdienst (OR) auf sekundärer Basis zugewiesen. Die Funkstellen
+    des mobilen Flugfunkdienstes (OR) dürfen keine schädlichen Störungen
+    beim Radioastronomiefunkdienst im Frequenzbereich 15,35 – 15,4 GHz
+    verursachen.
 
 
-*    *   D487
+D516 Die Benutzung des Frequenzbereichs 17,3 – 18,1 GHz durch den festen
+    Funkdienst über Satelliten (Richtung Erde – Weltraum) ist auf
+    Speiseverbindungen für den Rundfunkdienst über Satelliten beschränkt.
 
-    *   Im Frequenzbereich 11,7 – 12,5 GHz darf der feste Funkdienst keine
-        schädlichen Störungen bei Funkstellen des Rundfunkdienstes über
-        Satelliten verursachen. Der feste Funkdienst kann gegenüber diesen
-        Funkstellen keinen Schutz beanspruchen.
 
+D516A Im Frequenzbereich 17,3 – 17,7 GHz genießen Erdfunkstellen des festen
+    Funkdienstes über Satelliten keinen Schutz vor Störungen, die von
+    Funkstellen für Speiseverbindungen für den Rundfunkdienst über
+    Satelliten ausgehen.
 
-*    *   D487A
 
-    *   Der Frequenzbereich 11,7 – 12,5 GHz wird zusätzlich dem festen
-        Funkdienst über Satelliten (Richtung Weltraum – Erde) für umlaufende
-        Systeme auf primärer Basis zugewiesen. Der feste Funkdienst über
-        Satelliten (Richtung Weltraum – Erde) für umlaufende Systeme kann
-        keinen Schutz gegenüber geostationären Satellitennetzen des
-        Rundfunkdienstes über Satelliten beanspruchen.
+D516B Die folgenden Frequenzbereiche wurden für Anwendungen im festen
+    Funkdienst über Satelliten mit einer hohen Funkstellendichte
+    identifiziert:
 
+    17,3 – 17,7 GHz (Richtung Weltraum – Erde),
+    19,7 – 20,2 GHz (Richtung Weltraum – Erde),
+    39,5 – 40,5 GHz (Richtung Weltraum – Erde),
+    47,5 – 47,9 GHz (Richtung Weltraum – Erde),
+    48,2 – 48,54 GHz (Richtung Weltraum – Erde),
+    49,44 – 50,2 GHz (Richtung Weltraum – Erde),
+    27,5 – 27,82 GHz (Richtung Erde – Weltraum),
+    28,45 – 28,94 GHz (Richtung Erde – Weltraum) und
+    29,46 – 30 GHz (Richtung Erde – Weltraum).
 
-*    *   D497
+    Diese Identifikation schließt nicht die Nutzung der Frequenzbereiche
+    durch andere Anwendungen im festen Funkdienst über Satelliten oder
+    durch andere Funkdienste, denen diese Frequenzbereiche ebenfalls
+    primär zugewiesen sind, aus.
 
-    *   Die Nutzung des Frequenzbereichs 13,25 – 13,4 GHz durch den
-        Flugnavigationsfunkdienst ist auf Dopplernavigationshilfen beschränkt.
 
+D517B Die Nutzung der Frequenzbereiche 17,7 – 18,6 GHz und 19,7 – 20,2 GHz
+    (Richtung Weltraum – Erde) und 27,5 – 29,1 GHz und 29,5 – 30 GHz
+    (Richtung Erde – Weltraum) ist für Erdfunkstellen in Bewegung von
+    umlaufenden Satellitensystemen im festen Funkdienst über Satelliten an
+    Bord von Luftfahrzeugen oder Seefahrzeugen beschränkt.
 
-*    *   D502
 
-    *   Im Frequenzbereich 13,75 – 14 GHz müssen die Antennen von
-        Erdfunkstellen in Funknetzen des festen Funkdienstes über
-        geostationäre Satelliten einen Mindestdurchmesser von 1,2 m und
-        Erdfunkstellen des festen Funkdienstes über umlaufende Satelliten
-        einen Durchmesser von 4,5 m haben. Darüber hinaus darf die äquivalente
-        isotrope Strahlungsleistung – über eine Sekunde gemittelt –, die eine
-        Funkstelle im nichtnavigatorischen Ortungsfunkdienst oder im
-        Navigationsfunkdienst in die Richtung der Umlaufbahn geostationärer
-        Satelliten abstrahlt, bei einem Elevationswinkel über 2° nicht über 59
-        dBW und bei einem Elevationswinkel unter 2° nicht über 65 dBW liegen.
+D519 Der Frequenzbereich 18,1 – 18,4 GHz ist zusätzlich dem
+    Wetterfunkdienst über Satelliten (Richtung Weltraum – Erde) auf
+    primärer Basis zugewiesen. Seine Benutzung ist auf geostationäre
+    Satelliten beschränkt.
 
 
-*    *   D504A
+D520 Die Nutzung des Frequenzbereiches 18,1 – 18,4 GHz durch den Festen
+    Funkdienst über Satelliten (Richtung Erde – Weltraum) ist auf
+    Speiseverbindungen für geostationäre Satelliten des Rundfunkdienstes
+    über Satelliten beschränkt.
 
-    *   Im Frequenzbereich 14 – 14,5 GHz dürfen Funkstellen an Bord von
-        Flugzeugen des sekundär zugewiesenen Mobilfunkdienstes über Satelliten
-        auch Kommunikationsverbindungen zu Weltraumfunkstellen des festen
-        Funkdienstes über Satelliten betreiben.
 
+D521A Die Nutzung der Frequenzbereiche 18,1 – 18,6 GHz, 18,8 – 20,2 GHz und
+    27,5 – 30 GHz oder von Teilen davon durch Raumstationen des
+    Intersatellitenfunkdienstes ist beschränkt auf Anwendungen des
+    Weltraumforschungsfunkdienstes, des Weltraumfernwirkfunkdienstes
+    und/oder des Erderkundungsfunkdienstes über Satelliten sowie 27,5 –
+    29,1 GHzauf die Übertragung von Daten aus industriellen und
+    medizinischen Aktivitäten im Weltraum. Bei der Nutzung der
+    Frequenzbereiche 18,1 – 18,6 GHz, 18,8 – 20,2 GHz, und 29,5 – 30 GHz
+    durch Raumstationen ist die Zuweisung auf Inter-Satelliten-
+    Verbindungen zwischen umlaufenden Satellitensystemen oder zwischen
+    umlaufenden und geostationären Satelliten beschränkt. Bei der Nutzung
+    des Frequenzbereiches 29,1 – 29,5 GHz durch Raumstationen ist die
+    Zuweisung auf Inter-Satelliten-Verbindungen zwischen umlaufenden und
+    geostationären Satelliten beschränkt.
 
-*    *   D511E
 
-    *   Funkstellen des nichtnavigatorischen Ortungsfunkdienstes, die im
-        Frequenzbereich 15,4 – 15,7 GHz betrieben werden, dürfen bei
-        Funkstellen des Flugnavigationsfunkdienstes weder schädliche Störungen
-        verursachen noch können sie verlangen, gegenüber diesen geschützt zu
-        werden.
+D523B Die Nutzung des Frequenzbereichs 19,3 – 19,6 GHz (Richtung Erde –
+    Weltraum) durch den festen Funkdienst über Satelliten ist auf
+    Speiseverbindungen für umlaufende Satelliten im Mobilfunkdienst über
+    Satelliten beschränkt.
 
 
-*    *   D511F
+D523DA Zum Schutz der Speiseverbindungen von umlaufenden Satellitennetzwerken
+    des mobilen Satellitenfunkdienstes im Frequenzbereich 19,3 – 19,7 GHz
+    darf die auf der Erdoberfläche erzeugte Leistungsflussdichte,
+    verursacht durch Funkstellen des Intersatellitenfunkdienstes in
+    beliebigen Einfallswinkeln, den Wert von –140 dB (W/m²) in einer
+    Bandbreite von 1 MHz in einem Umkreis von 150 km um eine der oben
+    genannten registrierten Speiseverbindungen nicht überschreiten.
 
-    *   Zum Schutz des Radioastronomiefunkdienstes im Frequenzbereich 15,35 –
-        15,4 GHz darf die Leistungsflussdichte, verursacht durch Funkstellen
-        des nichtnavigatorischen Ortungsfunkdienstes, die im Frequenzbereich
-        15,4 – 15,7 GHz betrieben werden, den Wert von –156 dB (W/m
-        2                       ) in einer Bandbreite von 50 MHz in 2 % der
-        Zeit an einer einzelnen Radioastronomiefunkstelle im Frequenzbereich
-        15,35 – 15,4 GHz nicht überschreiten.
 
+D526 Im Frequenzbereich 20,1 – 20,2 GHz dürfen Netze, die sowohl dem festen
+    Funkdienst über Satelliten als auch dem Mobilfunkdienst über
+    Satelliten zugerechnet werden, Verbindungen zwischen Erdfunkstellen an
+    bestimmten oder unbestimmten Punkten oder sich bewegenden
+    Erdfunkstellen über einen oder mehrere Satelliten für Punkt-zu-Punkt-
+    und Punkt-zu-Mehrpunkt-Verkehr enthalten.
 
-*    *   D516
 
-    *   Die Benutzung des Frequenzbereichs 17,3 – 18,1 GHz durch den festen
-        Funkdienst über Satelliten (Richtung Erde – Weltraum) ist auf
-        Speiseverbindungen für den Rundfunkdienst über Satelliten beschränkt.
+D529A In den Frequenzbereichen 20,2 – 21,2 GHz und 30 – 31 GHz dürfen
+    umlaufende Satellitensysteme, die vor dem 1.1.2025 zugeteilt wurden,
+    weder schädliche Störungen verursachen noch können sie Schutz vor
+    geostationären Satellitennetzwerken des mobilen Satellitenfunkdienstes
+    verlangen.
 
 
-*    *   D516A
+D530A Sofern nicht anders vereinbart, dürfen Funkstellen des festen
+    Funkdienstes und des Mobilfunkdienstes an jedem Punkt des Territoriums
+    einer ausländischen Verwaltung eine Leistungsflussdichte von nicht
+    mehr als –120,4 dB (W/[m
+    2                    • MHz]) in 3 m über Grund in mehr als 20 % der
+    Zeit erzeugen.
 
-    *   Im Frequenzbereich 17,3 – 17,7 GHz genießen Erdfunkstellen des festen
-        Funkdienstes über Satelliten keinen Schutz vor Störungen, die von
-        Funkstellen für Speiseverbindungen für den Rundfunkdienst über
-        Satelliten ausgehen.
 
+D530B Die Nutzung des Frequenzbereichs 21,4 – 22 GHz durch Funkstellen des
+    festen Funkdienstes ist beschränkt auf Punkt-zu-Punkt-Verbindungen.
 
-*    *   D516B
 
-    *   Die folgenden Frequenzbereiche wurden für Anwendungen im festen
-        Funkdienst über Satelliten mit einer hohen Funkstellendichte
-        identifiziert:
-        17,3 – 17,7 GHz (Richtung Weltraum – Erde),
-        19,7 – 20,2 GHz (Richtung Weltraum – Erde),
-        39,5 – 40,5 GHz (Richtung Weltraum – Erde),
-        47,5 – 47,9 GHz (Richtung Weltraum – Erde),
-        48,2 – 48,54 GHz (Richtung Weltraum – Erde),
-        49,44 – 50,2 GHz (Richtung Weltraum – Erde),
-        27,5 – 27,82 GHz (Richtung Erde – Weltraum),
-        28,45 – 28,94 GHz (Richtung Erde – Weltraum) und
-        29,46 – 30 GHz (Richtung Erde – Weltraum).
-        Diese Identifikation schließt nicht die Nutzung der Frequenzbereiche
-        durch andere Anwendungen im festen Funkdienst über Satelliten oder
-        durch andere Funkdienste, denen diese Frequenzbereiche ebenfalls
-        primär zugewiesen sind, aus.
+D530C (weggefallen)
 
 
-*    *   D519
+D531A Die Nutzung des mobilen Flugfunkdienstes (OR) ist auf den
+    Frequenzbereich 22 – 22,2 GHz und auf nicht sicherheitsrelevante
+    Anwendungen des mobilen Flugfunkdienstes (OR) beschränkt.
 
-    *   Der Frequenzbereich 18,1 – 18,4 GHz ist zusätzlich dem
-        Wetterfunkdienst über Satelliten (Richtung Weltraum – Erde) auf
-        primärer Basis zugewiesen. Seine Benutzung ist auf geostationäre
-        Satelliten beschränkt.
 
+D531B Im Frequenzbereich 22 – 22,2 GHz dürfen die Luftfunkstellen des
+    mobilen Flugfunkdienstes (OR) keine schädlichen Störungen beim festen
+    Funkdienst hervorrufen und können gegenüber diesem keinen Schutz
+    beanspruchen. Die von Funkstellen des mobilen Flugfunkdienstes (OR)
+    erzeugte Leistungsflussdichte, muss sich bei der Koordinierung von
+    ausländischen Luftfunkstellen an internationale Vorgaben halten.
 
-*    *   D523B
 
-    *   Die Nutzung des Frequenzbereichs 19,3 – 19,6 GHz (Richtung Erde –
-        Weltraum) durch den festen Funkdienst über Satelliten ist auf
-        Speiseverbindungen für umlaufende Satelliten im Mobilfunkdienst über
-        Satelliten beschränkt.
+D531C Funkstellen des mobilen Flugfunkdienstes (OR), die im Frequenzbereich
+    22 – 22,2 GHz betrieben werden, dürfen keine schädlichen Störungen
+    beim Radioastronomiefunkdienst im Frequenzbereich 22,21 – 22,5 GHz
+    verursachen. Die von Funkstellen des mobilen Flugfunkdienstes (OR)
+    erzeugte Leistungsflussdichte, muss sich an internationale Vorgaben
+    halten.
 
 
-*    *   D526
+D531D Die Nutzung des mobilen Flugfunkdienstes (OR) im Frequenzbereich 22 –
+    22,2 GHz darf außerhalb der nationalen Grenzen weder schädlichen
+    Störungen verursachen, noch kann er Schutz vor anderen Funkdiensten
+    aus dem Ausland verlangen.
 
-    *   Im Frequenzbereich 20,1 – 20,2 GHz dürfen Netze, die sowohl dem festen
-        Funkdienst über Satelliten als auch dem Mobilfunkdienst über
-        Satelliten zugerechnet werden, Verbindungen zwischen Erdfunkstellen an
-        bestimmten oder unbestimmten Punkten oder sich bewegenden
-        Erdfunkstellen über einen oder mehrere Satelliten für Punkt-zu-Punkt-
-        und Punkt-zu-Mehrpunkt-Verkehr enthalten.
 
+D531F Zum Schutz von Funkstellen des Erderkundungsfunkdienstes über
+    Satelliten (passiv) im Frequenzbereich 22,21 – 22,5 GHz darf die von
+    Funkstellen des mobilen Flugfunkdienstes (OR) erzeugte unerwünschte
+    äquivalente isotrope Strahlungsleistung –23 dBW in 100 MHz im
+    Frequenzbereich 22,21 – 22,5 GHz nicht überschreiten.
 
-*    *   D530A
 
-    *   Sofern nicht anders vereinbart, dürfen Funkstellen des festen
-        Funkdienstes und des Mobilfunkdienstes an jedem Punkt des Territoriums
-        einer ausländischen Verwaltung eine Leistungsflussdichte von nicht
-        mehr als –120,4 dB (W/[m
-        2                        • \* MHz]) in 3 m über Grund in mehr als 20 %
-        der Zeit erzeugen.
+D532AB Der Frequenzbereich 24,25 – 27,5 GHz ist für die Nutzung durch IMT
+    vorgesehen. Diese Identifizierung schließt eine Nutzung dieses
+    Frequenzbereichs durch andere Funkstellen von Funkdiensten, denen
+    dieser Frequenzbereich zugewiesen ist, nicht aus und begründet keinen
+    Vorrang in der Frequenzzuweisungstabelle.
 
 
-*    *   D530B
+D532B Bei Nutzung des Frequenzbereichs 24,65 – 25,25 GHz durch den festen
+    Funkdienst über Satelliten (Richtung Erde – Weltraum) ist für die
+    Antennen der Erdfunkstellen ein Mindestdurchmesser von 4,5 m
+    erforderlich.
 
-    *   Die Nutzung des Frequenzbereichs 21,4 – 22 GHz durch Funkstellen des
-        festen Funkdienstes ist beschränkt auf Punkt-zu-Punkt-Verbindungen.
 
+D535A Die Nutzung des Frequenzbereichs 29,1 – 29,4 GHz (Richtung Erde –
+    Weltraum) durch den festen Funkdienst über Satelliten ist auf
+    geostationäre Satellitensysteme und auf Speiseverbindungen zu
+    umlaufenden Satellitensystemen im Mobilfunkdienst über Satelliten
+    beschränkt.
 
-*    *   D530C
 
-    *   (weggefallen)
+D536 Die Nutzung des Frequenzbereichs 25,25 – 27,5 GHz durch den
+    Intersatellitenfunkdienst ist auf den Weltraumforschungsfunk- und
+    Erderkundungsfunkdienst über Satelliten sowie auf Aussendungen von
+    Daten, die aus industriellen und medizinischen Aktivitäten im Weltraum
+    stammen, beschränkt.
 
 
-*    *   D532AB
+D538 Die Frequenzbereiche 27,500 – 27,501 GHz und 29,999 – 30,000 GHz sind
+    zusätzlich dem festen Funkdienst über Satelliten (Richtung Weltraum –
+    Erde) auf primärer Basis für Bakenaussendungen zum Zwecke der
+    Leistungsregelung der Aufwärtsverbindung zugewiesen. Die äquivalente
+    isotrope Strahlungsleistung der Aussendungen in Richtung Weltraum –
+    Erde darf den Wert von 10 dBW in Richtung benachbarter Satelliten auf
+    der Umlaufbahn für geostationäre Satelliten nicht überschreiten.
 
-    *   Der Frequenzbereich 24,25 – 27,5 GHz ist für die Nutzung durch IMT
-        vorgesehen. Diese Identifizierung schließt eine Nutzung dieses
-        Frequenzbereichs durch andere Funkstellen von Funkdiensten, denen
-        dieser Frequenzbereich zugewiesen ist, nicht aus und begründet keinen
-        Vorrang in der Frequenzzuweisungstabelle.
 
+D540 Der Frequenzbereich 27,501 – 29,999 GHz ist zusätzlich dem festen
+    Funkdienst über Satelliten (Richtung Weltraum – Erde) auf sekundärer
+    Basis für Bakenaussendungen für die Leistungsregelung der
+    Aufwärtsverbindung zugewiesen.
 
-*    *   D532B
 
-    *   Bei Nutzung des Frequenzbereichs 24,65 – 25,25 GHz durch den festen
-        Funkdienst über Satelliten (Richtung Erde – Weltraum) ist für die
-        Antennen der Erdfunkstellen ein Mindestdurchmesser von 4,5 m
-        erforderlich.
+D541A Die Speiseverbindungen von umlaufenden Netzen im Mobilfunkdienst über
+    Satelliten und geostationären Netzen im festen Funkdienst über
+    Satelliten, die im Frequenzbereich 29,1 – 29,5 GHz (Richtung Erde –
+    Weltraum) betrieben werden, müssen adaptive Leistungsregelung der
+    Aufwärtsverbindung oder andere Verfahren für den Schwundausgleich
+    anwenden, sodass die Aussendungen der Erdfunkstellen mit dem Pegel
+    erfolgen, der für die gewünschte Verbindungsqualität erforderlich ist
+    und bei dem die gegenseitigen Störungen zwischen den beiden Netzen
+    verringert werden. Diese Bestimmung gilt für diejenigen Netze, bei
+    denen das Büro für Funkangelegenheiten der ITU die
+    Koordinierungsangaben nach dem 17. Mai 1996 erhalten hat.
 
 
-*    *   D535A
+D547 Die Frequenzbereiche 31,8 – 33,4 GHz, 37 – 39,5 GHz, 40,5 – 43,5 GHz,
+    51,4 – 52,6 GHz, 55,78 – 59 GHz und 64 – 66 GHz stehen für Anwendungen
+    im festen Funkdienst mit einer hohen Funkstellendichte (HDFS) zur
+    Verfügung.
 
-    *   Die Nutzung des Frequenzbereichs 29,1 – 29,4 GHz (Richtung Erde –
-        Weltraum) durch den festen Funkdienst über Satelliten ist auf
-        geostationäre Satellitensysteme und auf Speiseverbindungen zu
-        umlaufenden Satellitensystemen im Mobilfunkdienst über Satelliten
-        beschränkt.
 
+D550A Zum Schutz von Anwendungen des Erderkundungsfunkdienstes über
+    Satelliten (passiv) unterliegen die Funkdienste im Frequenzbereich 36
+    – 37 GHz besonderen internationalen Vorgaben.
 
-*    *   D536
 
-    *   Die Nutzung des Frequenzbereichs 25,25 – 27,5 GHz durch den
-        Intersatellitenfunkdienst ist auf den Weltraumforschungsfunk- und
-        Erderkundungsfunkdienst über Satelliten sowie auf Aussendungen von
-        Daten, die aus industriellen und medizinischen Aktivitäten im Weltraum
-        stammen, beschränkt.
+D550B Der Frequenzbereich 37 – 43,5 GHz oder Teilbereiche dieses
+    Frequenzbereiches sind für die Nutzung durch IMT vorgesehen. Dies
+    schließt eine Nutzung dieses Frequenzbereichs durch andere Funkstellen
+    von Funkdiensten, denen dieser Frequenzbereich zugewiesen ist, nicht
+    aus und begründet keinen Vorrang in der Frequenzzuweisungstabelle.
 
 
-*    *   D538
+D550C Die Nutzung der Frequenzbereiche 37,5 – 39,5 GHz (Richtung Weltraum –
+    Erde), 39,5 – 42,5 GHz (Richtung Weltraum – Erde), 47,2 – 50,2 GHz
+    (Richtung Erde – Weltraum) und 50,4 – 51,4 GHz (Richtung Erde –
+    Weltraum) durch ein umlaufendes Satellitensystem im Festen Funkdienst
+    über Satelliten unterliegt festen Bestimmungen für die Koordinierung
+    mit anderen umlaufenden Satellitensystemen im Festen Funkdienst über
+    Satelliten. Sie unterliegt jedoch nicht der Koordinierung mit
+    umlaufenden Systemen anderer Funkdienste.
 
-    *   Die Frequenzbereiche 27,500 – 27,501 GHz und 29,999 – 30,000 GHz sind
-        zusätzlich dem festen Funkdienst über Satelliten (Richtung Weltraum –
-        Erde) auf primärer Basis für Bakenaussendungen zum Zwecke der
-        Leistungsregelung der Aufwärtsverbindung zugewiesen. Die äquivalente
-        isotrope Strahlungsleistung der Aussendungen in Richtung Weltraum –
-        Erde darf den Wert von 10 dBW in Richtung benachbarter Satelliten auf
-        der Umlaufbahn für geostationäre Satelliten nicht überschreiten.
 
+D550CA Umlaufende Satellitensysteme des festen Funkdienstes über Satelliten
+    mit einer Apogäumshöhe von mehr als 407 und weniger als 2 000 km
+    dürfen im Frequenzbereich 37,5 – 38 GHz eine unerwünschte
+    Emissionsdichte von –21 dB(W/100 MHz) pro Raumstation und für Winkel
+    größer als 65,0° vom Nadir bezogen auf die Raumstation im
+    Frequenzbereich 36 – 37 GHz im festen Funkdienst über Satelliten nicht
+    überschreiten, um den Erderkundungsfunkdienst über Satelliten (passiv)
+    im Frequenzbereich 36 – 37 GHz zu schützen.
 
-*    *   D540
 
-    *   Der Frequenzbereich 27,501 – 29,999 GHz ist zusätzlich dem festen
-        Funkdienst über Satelliten (Richtung Weltraum – Erde) auf sekundärer
-        Basis für Bakenaussendungen für die Leistungsregelung der
-        Aufwärtsverbindung zugewiesen.
+D550D Die Zuweisung an den Festen Funkdienst im Frequenzbereich 38 – 39,5
+    GHz ist auch für die Nutzung durch Höhenplattformen (HAPS) bestimmt.
+    Diese Bestimmung schließt die Verwendung dieses Frequenzbereichs durch
+    andere Anwendungen im Festen Funkdienst oder durch andere Funkdienste,
+    denen dieser Frequenzbereich auf ko-primärer Basis zugewiesen ist,
+    nicht aus. Die HAPS-Empfangsfunkstellen am Boden genießen keinen
+    Schutz vor Störungen durch Funkstellen im Festen Funkdienst,
+    Mobilfunkdienst und Festen Funkdienst über Satelliten. Darüber hinaus
+    darf die Entwicklung des Festen Funkdienstes und Mobilfunkdienstes
+    durch HAPS nicht übermäßig eingeschränkt werden.
 
 
-*    *   D541A
+D550E Die Verwendung der Frequenzbänder 39,5 – 40 GHz und 40 – 40,5 GHz
+    durch umlaufende Satellitensysteme im Mobilfunkdienst über Satelliten
+    (Richtung Weltraum – Erde) und durch umlaufende Satellitensysteme im
+    Festen Funkdienst über Satelliten (Richtung Weltraum – Erde)
+    unterliegt festen Bestimmungen für die Koordinierung mit anderen
+    umlaufenden Satellitensystemen im Festen Funkdienst und
+    Mobilfunkdienst über Satelliten. Sie unterliegt jedoch nicht der
+    Koordinierung mit umlaufenden Satellitensystemen anderer Funkdienste.
 
-    *   Die Speiseverbindungen von umlaufenden Netzen im Mobilfunkdienst über
-        Satelliten und geostationären Netzen im festen Funkdienst über
-        Satelliten, die im Frequenzbereich 29,1 – 29,5 GHz (Richtung Erde –
-        Weltraum) betrieben werden, müssen adaptive Leistungsregelung der
-        Aufwärtsverbindung oder andere Verfahren für den Schwundausgleich
-        anwenden, sodass die Aussendungen der Erdfunkstellen mit dem Pegel
-        erfolgen, der für die gewünschte Verbindungsqualität erforderlich ist
-        und bei dem die gegenseitigen Störungen zwischen den beiden Netzen
-        verringert werden. Diese Bestimmung gilt für diejenigen Netze, bei
-        denen das Büro für Funkangelegenheiten der ITU die
-        Koordinierungsangaben nach dem 17. Mai 1996 erhalten hat.
 
+D552A Die Zuweisung in den Frequenzbereichen 47,2 – 47,5 GHz und 47,9 – 48,2
+    GHz an den festen Funkdienst ist für die Nutzung durch stationäre
+    Höhenplattformen (HAPS) bestimmt.
 
-*    *   D547
 
-    *   Die Frequenzbereiche 31,8 – 33,4 GHz, 37 – 39,5 GHz, 40,5 – 43,5 GHz,
-        51,4 – 52,6 GHz, 55,78 – 59 GHz und 64 – 66 GHz stehen für Anwendungen
-        im festen Funkdienst mit einer hohen Funkstellendichte (HDFS) zur
-        Verfügung.
+D553 In den Frequenzbereichen 43,5 – 47 GHz und 66 – 71 GHz hat der mobile
+    Landfunkdienst gegenüber den Weltraumfunkdiensten, denen diese
+    Frequenzbereiche zugewiesen sind, sekundären Status.
 
 
-*    *   D550A
+D554 In den Frequenzbereichen 43,5 – 47 GHz, 66 – 71 GHz, 95 – 100 GHz, 123
+    – 130 GHz, 191,8 – 200 GHz und 252 – 265 GHz sind
+    Satellitenfunkverbindungen zwischen ortsfesten Funkstellen an
+    bestimmten festen Punkten zusätzlich zugelassen, wenn diese
+    Verbindungen im Zusammenhang mit dem Mobilfunkdienst über Satelliten
+    oder dem Navigationsfunkdienst über Satelliten benutzt werden.
 
-    *   Zum Schutz von Anwendungen des Erderkundungsfunkdienstes über
-        Satelliten (passiv) unterliegen die Funkdienste im Frequenzbereich 36
-        – 37 GHz besonderen internationalen Vorgaben.
 
+D554A Die Nutzung der Frequenzbereiche 47,5 – 47,9 GHz, 48,2 – 48,54 GHz und
+    49,44 – 50,2 GHz durch den festen Funkdienst über Satelliten (Richtung
+    Weltraum – Erde) ist begrenzt auf geostationäre Satelliten.
 
-*    *   D550B
 
-    *   Der Frequenzbereich 37 – 43,5 GHz oder Teilbereiche dieses
-        Frequenzbereiches sind für die Nutzung durch IMT vorgesehen. Dies
-        schließt eine Nutzung dieses Frequenzbereichs durch andere Funkstellen
-        von Funkdiensten, denen dieser Frequenzbereich zugewiesen ist, nicht
-        aus und begründet keinen Vorrang in der Frequenzzuweisungstabelle.
+D555 Der Frequenzbereich 48,94 – 49,04 GHz ist zusätzlich dem
+    Radioastronomiefunkdienst auf primärer Basis zugewiesen.
 
 
-*    *   D550C
+D555C Die Nutzung des Frequenzbereichs 51,4 – 52,4 GHz durch den Festen
+    Funkdienst über Satelliten (Richtung Erde – Weltraum) ist auch der
+    Nutzung durch geostationäre Satellitensysteme zugewiesen. Die Nutzung
+    darf ausschließlich durch koordinierte Erdfunkstellen mit einem
+    Mindestantennendurchmesser von 2,4 Metern erfolgen.
 
-    *   Die Nutzung der Frequenzbereiche 37,5 – 39,5 GHz (Richtung Weltraum –
-        Erde), 39,5 – 42,5 GHz (Richtung Weltraum – Erde), 47,2 – 50,2 GHz
-        (Richtung Erde – Weltraum) und 50,4 – 51,4 GHz (Richtung Erde –
-        Weltraum) durch ein umlaufendes Satellitensystem im Festen Funkdienst
-        über Satelliten unterliegt festen Bestimmungen für die Koordinierung
-        mit anderen umlaufenden Satellitensystemen im Festen Funkdienst über
-        Satelliten. Sie unterliegt jedoch nicht der Koordinierung mit
-        umlaufenden Systemen anderer Funkdienste.
 
+D556A Die Nutzung der Frequenzbereiche 54,25 – 56,9 GHz, 57 – 58,2 GHz und
+    59 – 59,3 GHz durch den Intersatellitenfunkdienst ist auf Satelliten
+    in geostationärer Umlaufbahn beschränkt. Die von einer Funkstelle des
+    Intersatellitenfunkdienstes unter allen Bedingungen und bei allen
+    Modulationsverfahren in einer beliebigen Höhe von 0 km bis 1 000 km
+    über der Erdoberfläche erzeugte Leistungsflussdichte darf –147 dB
+    (W/[m
+    2                    • 100 MHz]) für beliebige Einfallswinkel nicht
+    überschreiten.
 
-*    *   D550D
 
-    *   Die Zuweisung an den Festen Funkdienst im Frequenzbereich 38 – 39,5
-        GHz ist auch für die Nutzung durch Höhenplattformen (HAPS) bestimmt.
-        Diese Bestimmung schließt die Verwendung dieses Frequenzbereichs durch
-        andere Anwendungen im Festen Funkdienst oder durch andere Funkdienste,
-        denen dieser Frequenzbereich auf ko-primärer Basis zugewiesen ist,
-        nicht aus. Die HAPS-Empfangsfunkstellen am Boden genießen keinen
-        Schutz vor Störungen durch Funkstellen im Festen Funkdienst,
-        Mobilfunkdienst und Festen Funkdienst über Satelliten. Darüber hinaus
-        darf die Entwicklung des Festen Funkdienstes und Mobilfunkdienstes
-        durch HAPS nicht übermäßig eingeschränkt werden.
+D557A Im Frequenzbereich 55,78 – 56,26 GHz ist die maximale
+    Leistungsflussdichte, die von einem Sender an eine Antenne einer
+    Funkstelle des festen Funkdienstes abgegeben wird, auf –26 dB(W/MHz)
+    begrenzt.
 
 
-*    *   D550E
+D558 In den Frequenzbereichen 55,78 – 58,2 GHz, 59 – 64 GHz, 66 – 71 GHz,
+    122,25 – 123 GHz, 130 – 134 GHz, 167 – 174,8 GHz und 191,8 – 200 GHz
+    hat der mobile Flugfunkdienst gegenüber dem Intersatellitenfunkdienst
+    sekundären Status.
 
-    *   Die Verwendung der Frequenzbänder 39,5 – 40 GHz und 40 – 40,5 GHz
-        durch umlaufende Satellitensysteme im Mobilfunkdienst über Satelliten
-        (Richtung Weltraum – Erde) und durch umlaufende Satellitensysteme im
-        Festen Funkdienst über Satelliten (Richtung Weltraum – Erde)
-        unterliegt festen Bestimmungen für die Koordinierung mit anderen
-        umlaufenden Satellitensystemen im Festen Funkdienst und
-        Mobilfunkdienst über Satelliten. Sie unterliegt jedoch nicht der
-        Koordinierung mit umlaufenden Satellitensystemen anderer Funkdienste.
 
+D558A Die Nutzung des Frequenzbereichs 56,9 – 57 GHz durch den
+    Intersatellitenfunkdienst ist auf Verbindungen zwischen Satelliten im
+    geostationären Orbit und auf Übertragungen von umlaufenden Satelliten
+    in hohen Erdumlaufbahnen zu solchen in niedrigen Erdumlaufbahnen
+    beschränkt. Bei Verbindungen zwischen Satelliten im geostationären
+    Orbit darf die unter allen Bedingungen und bei allen
+    Modulationsverfahren in einer beliebigen Höhe von 0 km bis 1 000 km
+    über der Erdoberfläche erzeugte Leistungsflussdichte den Wert von –147
+    dB (W/[m
+    2                    • 100 MHz]) für beliebige Einfallswinkel nicht
+    überschreiten.
 
-*    *   D552A
 
-    *   Die Zuweisung in den Frequenzbereichen 47,2 – 47,5 GHz und 47,9 – 48,2
-        GHz an den festen Funkdienst ist für die Nutzung durch stationäre
-        Höhenplattformen (HAPS) bestimmt.
+D559 Im Frequenzbereich 59 – 64 GHz dürfen in Luftfahrzeugen betriebene
+    Radaranlagen des nichtnavigatorischen Ortungsfunkdienstes keine
+    Störungen beim Intersatellitenfunkdienst verursachen.
 
 
-*    *   D553
+D559AA Der Frequenzbereich 66 – 71 GHz ist für die Nutzung durch IMT
+    vorgesehen. Dies schließt eine Nutzung dieses Frequenzbereichs durch
+    andere Funkstellen von Funkdiensten, denen dieser Frequenzbereich
+    zugewiesen ist, nicht aus und begründet keinen Vorrang in der
+    Frequenzzuweisungstabelle.
 
-    *   In den Frequenzbereichen 43,5 – 47 GHz und 66 – 71 GHz hat der mobile
-        Landfunkdienst gegenüber den Weltraumfunkdiensten, denen diese
-        Frequenzbereiche zugewiesen sind, sekundären Status.
 
+D559B Die Nutzung des Frequenzbereichs 77,5 – 78 GHz durch Funkanlagen des
+    nichtnavigatorischen Ortungsfunkdienstes ist auf Kurzstreckenradare,
+    inklusive Fahrzeugradaranwendungen am Boden, begrenzt.
 
-*    *   D554
 
-    *   In den Frequenzbereichen 43,5 – 47 GHz, 66 – 71 GHz, 95 – 100 GHz, 123
-        – 130 GHz, 191,8 – 200 GHz und 252 – 265 GHz sind
-        Satellitenfunkverbindungen zwischen ortsfesten Funkstellen an
-        bestimmten festen Punkten zusätzlich zugelassen, wenn diese
-        Verbindungen im Zusammenhang mit dem Mobilfunkdienst über Satelliten
-        oder dem Navigationsfunkdienst über Satelliten benutzt werden.
+D560 Im Frequenzbereich 78 – 79 GHz dürfen Radaranlagen in
+    Weltraumfunkstellen im Erderkundungsfunkdienst über Satelliten und im
+    Weltraumforschungsfunkdienst auf primärer Basis betrieben werden.
 
 
-*    *   D554A
+D561 Im Frequenzbereich 74 – 76 GHz dürfen Funkstellen des festen
+    Funkdienstes, des Mobilfunkdienstes und des Rundfunkdienstes keine
+    schädlichen Störungen bei Funkstellen des festen Funkdienstes über
+    Satelliten und des Rundfunkdienstes über Satelliten hervorrufen.
 
-    *   Die Nutzung der Frequenzbereiche 47,5 – 47,9 GHz, 48,2 – 48,54 GHz und
-        49,44 – 50,2 GHz durch den festen Funkdienst über Satelliten (Richtung
-        Weltraum – Erde) ist begrenzt auf geostationäre Satelliten.
 
+D561A Der Frequenzbereich 81 – 81,5 GHz ist zusätzlich dem Amateurfunkdienst
+    und dem Amateurfunkdienst über Satelliten auf sekundärer Basis
+    zugewiesen.
 
-*    *   D555
 
-    *   Der Frequenzbereich 48,94 – 49,04 GHz ist zusätzlich dem
-        Radioastronomiefunkdienst auf primärer Basis zugewiesen.
+D562E Die Zuweisung an den Erderkundungsfunkdienst ist auf den
+    Frequenzbereich 133,5 – 134 GHz beschränkt.
 
 
-*    *   D555C
+D562F (weggefallen)
 
-    *   Die Nutzung des Frequenzbereichs 51,4 – 52,4 GHz durch den Festen
-        Funkdienst über Satelliten (Richtung Erde – Weltraum) ist auch der
-        Nutzung durch geostationäre Satellitensysteme zugewiesen. Die Nutzung
-        darf ausschließlich durch koordinierte Erdfunkstellen mit einem
-        Mindestantennendurchmesser von 2,4 Metern erfolgen.
 
+D562G (weggefallen)
 
-*    *   D556A
 
-    *   Die Nutzung der Frequenzbereiche 54,25 – 56,9 GHz, 57 – 58,2 GHz und
-        59 – 59,3 GHz durch den Intersatellitenfunkdienst ist auf Satelliten
-        in geostationärer Umlaufbahn beschränkt. Die von einer Funkstelle des
-        Intersatellitenfunkdienstes unter allen Bedingungen und bei allen
-        Modulationsverfahren in einer beliebigen Höhe von 0 km bis 1 000 km
-        über der Erdoberfläche erzeugte Leistungsflussdichte darf –147 dB
-        (W/[m
-        2                       ·• 100 MHz]) für beliebige Einfallswinkel
-        nicht überschreiten.
+D563AA Im Frequenzbereich 235 – 238 GHz dürfen Funkstellen des
+    Erderkundungsfunkdienstes über Satelliten (passiv) keinen Schutz vor
+    Funkstellen des festen Funkdienstes und des Mobilfunkdienstes
+    beanspruchen.
 
 
-*    *   D557A
+D563B Der Frequenzbereich 237,9 – 238 GHz ist auch dem
+    Erderkundungsfunkdienst über Satelliten (aktiv) und dem
+    Weltraumforschungsfunkdienst (aktiv) für den Betrieb von Radargeräten
+    zur Wolkenbeobachtung in Weltraumfunkstellen zugewiesen.
 
-    *   Im Frequenzbereich 55,78 – 56,26 GHz ist die maximale
-        Leistungsflussdichte, die von einem Sender an eine Antenne einer
-        Funkstelle des festen Funkdienstes abgegeben wird, auf –26 dB(W/MHz)
-        begrenzt.
 
+D564A Für die Nutzung von Funkanwendungen des Festen Funkdienstes und des
+    Mobilen Landfunkdienstes im Bereich von 275 bis 450 GHz ist Folgendes
+    vorgesehen:
 
-*    *   D558
+    (1) Die Frequenzbereiche 275 – 296 GHz, 306 – 313 GHz, 318 – 333 GHz
+    und 356 – 450 GHz werden für die Implementierung des Mobilen
+    Landfunkdienstes und des Festen Funkdienstes, in denen keine
+    besonderen Bedingungen zum Schutz der Erderkundungsfunkdienstes über
+    Satelliten (passiv) erforderlich sind, festgelegt.
 
-    *   In den Frequenzbereichen 55,78 – 58,2 GHz, 59 – 64 GHz, 66 – 71 GHz,
-        122,25 – 123 GHz, 130 – 134 GHz, 167 – 174,8 GHz und 191,8 – 200 GHz
-        hat der mobile Flugfunkdienst gegenüber dem Intersatellitenfunkdienst
-        sekundären Status.
+    (2) Die Frequenzbereiche 296 – 306 GHz, 313 – 318 GHz und 333 – 356
+    GHz dürfen nur durch den Festen Funkdienst und den Mobilen
+    Landfunkdienst genutzt werden, wenn bestimmte Bedingungen zum Schutz
+    von (passiven) Anwendungen des Erderkundungsfunkdienstes über
+    Satelliten eingehalten werden.
 
+    (3) In den Teilen des Frequenzbereichs 275 – 450 GHz, die durch den
+    Radioastronomiefunkdienst genutzt werden, können bestimmte Bedingungen
+    (z. B. Mindestabstände, Minderungstechniken oder beides) erforderlich
+    sein, um Empfangsfunkstellen des Radioastronomiefunkdienstes vor
+    Aussendungen des Festen Funkdienstes und des Mobilen Landfunkdienstes
+    zu schützen.
 
-*    *   D558A
+    (4) Die Nutzung der oben genannten Frequenzbereiche durch den Mobilen
+    Landfunkdienst und den Festen Funkdienst schließt die Nutzung durch
+    andere Funkanwendungen im Bereich von 275 bis 450 GHz nicht aus und
+    legt keine Priorität fest.
 
-    *   Die Nutzung des Frequenzbereichs 56,9 – 57 GHz durch den
-        Intersatellitenfunkdienst ist auf Verbindungen zwischen Satelliten im
-        geostationären Orbit und auf Übertragungen von umlaufenden Satelliten
-        in hohen Erdumlaufbahnen zu solchen in niedrigen Erdumlaufbahnen
-        beschränkt. Bei Verbindungen zwischen Satelliten im geostationären
-        Orbit darf die unter allen Bedingungen und bei allen
-        Modulationsverfahren in einer beliebigen Höhe von 0 km bis 1 000 km
-        über der Erdoberfläche erzeugte Leistungsflussdichte den Wert von –147
-        dB (W/[m
-        2                       ·100 • MHz]) für beliebige Einfallswinkel
-        nicht überschreiten.
 
+D565 (1) Der Frequenzbereich 275 – 3 000 GHz kann für Infrarotfunkanlagen
+    und optische Funkanlagen sowie für Versuche zur Entwicklung von
+    Funksystemen genutzt werden. Es dürfen keine Störungen beim
+    Radioastronomiefunkdienst, Erderkundungsfunkdienst über Satelliten
+    (passiv) und Weltraumforschungsfunkdienst (passiv) hervorgerufen
+    werden, wenn diese Funkdienste Frequenzbereiche nach Absatz 3 nutzen.
+    Schutz vor Störungen durch Frequenznutzungen nach Absatz 2 kann nicht
+    beansprucht werden.
 
-*    *   D559
+    (2) Die Frequenzbereiche 444 – 453 GHz, 510 – 546 GHz, 711 – 730 GHz,
+    909 – 926 GHz, 945 – 951 GHz und Frequenzen oberhalb von 956 GHz
+    können auch von Amateurfunkstellen genutzt werden. Amateurfunkstellen
+    können keinen Schutz vor Störungen durch Frequenznutzungen nach Absatz
+    1 beanspruchen.
 
-    *   Im Frequenzbereich 59 – 64 GHz dürfen in Luftfahrzeugen betriebene
-        Radaranlagen des nichtnavigatorischen Ortungsfunkdienstes keine
-        Störungen beim Intersatellitenfunkdienst verursachen.
+    (3) Die folgenden Frequenzbereiche sind für
+    Spektrallinienbeobachtungen für passive Funkdienste von Interesse:
+    Radioastronomiefunkdienst: 275 – 323 GHz, 327 – 371 GHz, 388 – 424
+    GHz, 426 – 442 GHz, 453 – 510 GHz, 623 – 711 GHz, 795 – 909 GHz und
+    926 – 945 GHz; Erderkundungsfunkdienst über Satelliten (passiv) und
+    Weltraumforschungsfunkdienst (passiv): 275 – 286 GHz, 296 – 306 GHz,
+    313 – 356 GHz, 361 – 365 GHz, 369 – 392 GHz, 397 – 399 GHz, 409 – 411
+    GHz, 416 – 434 GHz, 439 – 464 GHz, 477 – 502 GHz, 523 – 527 GHz, 538 –
+    581 GHz, 611 – 630 GHz, 634 – 654 GHz, 657 – 692 GHz, 713 – 854 GHz,
+    857 – 862 GHz, 866 – 882 GHz, 905 – 928 GHz, 951 – 956 GHz, 968 – 973
+    GHz und 985 – 990 GHz.
 
 
-*    *   D559AA
 
-    *   Der Frequenzbereich 66 – 71 GHz ist für die Nutzung durch IMT
-        vorgesehen. Dies schließt eine Nutzung dieses Frequenzbereichs durch
-        andere Funkstellen von Funkdiensten, denen dieser Frequenzbereich
-        zugewiesen ist, nicht aus und begründet keinen Vorrang in der
-        Frequenzzuweisungstabelle.
 
+**2. Nationale Nutzungsbestimmungen**
 
-*    *   D559B
+1   Für Geräte zur Notfallortung von Verschütteten und für Geräte zur
+    Ortung von Wertgegenständen kann der Frequenzbereich 456,9 – 457,1 kHz
+    genutzt werden.
 
-    *   Die Nutzung des Frequenzbereichs 77,5 – 78 GHz durch Funkanlagen des
-        nichtnavigatorischen Ortungsfunkdienstes ist auf Kurzstreckenradare,
-        inklusive Fahrzeugradaranwendungen am Boden, begrenzt.
 
+2   Für Induktionsfunkanlagen können Frequenzen bis 30 000 kHz genutzt
+    werden. Die Grenzwerte der störrelevanten Parameter von
+    Induktionsfunkanlagen werden im Frequenzplan oder der erforderlichen
+    Frequenzzuteilung festgelegt. Induktionsfunkanlagen dürfen keine
+    Störungen bei anderen gegenwärtig und zukünftig betriebenen
+    Funkanlagen und Funkdiensten, denen die entsprechenden
+    Frequenzbereiche auf primärer oder sekundärer Basis zugewiesen sind,
+    verursachen. Störungen durch diese anderen Funkanlagen und Funkdienste
+    müssen von Induktionsfunkanlagen hingenommen werden.
 
-*    *   D560
 
-    *   Im Frequenzbereich 78 – 79 GHz dürfen Radaranlagen in
-        Weltraumfunkstellen im Erderkundungsfunkdienst über Satelliten und im
-        Weltraumforschungsfunkdienst auf primärer Basis betrieben werden.
+3   In den Frequenzbereichen 9 – 14 kHz, 72 – 112 kHz, 115 – 126 kHz,
+    526,5 – 1 606,5 kHz, 2 170 – 2 173,5 kHz, 2 190,5 – 2 194 kHz, 3 500 –
+    3 800 kHz, 4 063 – 4 438 kHz, 5 900 – 6 525 kHz, 7 300 – 7 350 kHz,
+    8 195 – 8 815 kHz, 9 400 – 9 900 kHz, 11 600 – 12 100 kHz, 12 330 –
+    13 200 kHz, 13 570 – 13 600 kHz, 13 800 – 13 870 kHz, 15 100 – 15 800
+    kHz, 16 460 – 17 360 kHz, 17 480 – 17 900 kHz, 18 900 – 19 020 kHz,
+    21 450 – 21 850 kHz, 22 000 – 22 720 kHz, 25 070 – 25 110 kHz, 25 550
+    – 26 175 kHz, 28 000 – 29 700 kHz, 34,35 – 36,55 MHz, 38,45 – 39,85
+    MHz, 68 – 70 MHz, 74,2 – 74,8 MHz, 75,2 – 78,7 MHz, 137 – 138 MHz, 144
+    – 223 MHz, 410 – 430 MHz, 440 – 862 MHz, 1 452 – 1 492 MHz, 1 525 –
+    1 535 MHz, 1 660,5 – 1690 MHz, 2 290 – 2 300 MHz, 3 400 – 3 600 MHz,
+    5 150 – 5 255 MHz, 5 850 – 6 525 MHz, 14 – 14,62 GHz, 15,23 – 15,35
+    GHz, 17,3 – 17,7 GHz, 23 – 23,6 GHz, 31 – 31,3 GHz, 37,5 – 39,5 GHz,
+    40,5 – 43,5 GHz, 47,2 – 50,2 GHz und 66 – 71 GHz werden
+    Einzelfrequenzen für militärische Zwecke genutzt.
 
 
-*    *   D561
+4   Der Frequenzbereich 420 – 430 MHz ist zusätzlich dem
+    nichtnavigatorischen Ortungsfunkdienst auf sekundärer Basis
+    zugewiesen.
 
-    *   Im Frequenzbereich 74 – 76 GHz dürfen Funkstellen des festen
-        Funkdienstes, des Mobilfunkdienstes und des Rundfunkdienstes keine
-        schädlichen Störungen bei Funkstellen des festen Funkdienstes über
-        Satelliten und des Rundfunkdienstes über Satelliten hervorrufen.
 
+5   ISM-Anwendungen können Frequenzbereiche mitbenutzen, die Funkdiensten
+    im Frequenzbereich 9 kHz – 300 GHz zugewiesen sind, wenn die für diese
+    Nutzung erforderlichen Frequenzen aufgrund des gewünschten
+    physikalischen Effekts vorgegeben und nicht frei wählbar sind. Die
+    Grenzwerte der zulässigen Abstrahlung und sonstigen störrelevanten
+    Parameter für diese ISM-Anwendungen werden aus der Sicht der
+    Funkverträglichkeit in der erforderlichen Frequenzzuteilung
+    festgelegt. Die ISM-Nutzungen nach dieser Nutzungsbestimmung dürfen
+    keine Störungen bei anderen gegenwärtig und zukünftig betriebenen
+    Funkanlagen und Funkdiensten verursachen. Die Mitnutzung von
+    Frequenzen durch ISM-Anwendungen in Frequenzbereichen, die
+    sicherheitsrelevanten Funkanwendungen gewidmet sind, ist
+    ausgeschlossen.
 
-*    *   D561A
 
-    *   Der Frequenzbereich 81 – 81,5 GHz ist zusätzlich dem Amateurfunkdienst
-        und dem Amateurfunkdienst über Satelliten auf sekundärer Basis
-        zugewiesen.
+6   Der Betrieb einzelner Rundfunksendeanlagen der Truppen der
+    Entsendestaaten in den Frequenzbereichen 526,5 – 1 606,5 kHz, 87,5 –
+    108 MHz und 470 – 694 MHz richtet sich nach Artikel 60 Absatz (5) (a)
+    des Zusatzabkommens zum NATO-Truppenstatut, zuletzt geändert durch das
+    Gesetz zu dem Abkommen vom 18. März 1993 zur Änderung des
+    Zusatzabkommens zum NATO-Truppenstatut und zu weiteren Übereinkünften
+    (BGBl. 1994 II S. 2594).
 
 
-*    *   D562E
+7   Für Induktionsfunkanlagen als Hörhilfen können Frequenzen aus dem
+    Frequenzbereich 3 155 – 3 400 kHz genutzt werden.
 
-    *   Die Zuweisung an den Erderkundungsfunkdienst ist auf den
-        Frequenzbereich 133,5 – 134 GHz beschränkt.
 
+8   Für militärische Funkdienste können Frequenzen aus den
+    Frequenzbereichen 21 000 – 21 850 kHz, 22 000 – 22 720 kHz, 25 070 –
+    25 110 kHz, 25 550 – 26 175 kHz und 28 000 – 29 700 kHz im 25-kHz-
+    Raster unter Beachtung bevorrechtigter ziviler Funkstellen bzw.
+    Frequenzteilbereiche sowie der UKW-Grenzabkommen benutzt werden.
 
-*    *   D562F
 
-    *   (weggefallen)
+9   Frequenzen aus dem Frequenzbereich 26 560 – 27 410 kHz können für CB-
+    Funkanlagen mitgenutzt werden.
 
 
-*    *   D562G
+10  Die Frequenzbereiche 6 765 – 6 795 kHz, 13 553 – 13 567 kHz, 26 957 –
+    27 283 kHz, 40,66 – 40,70 MHz, 433,05 – 434,79 MHz, 2 400 – 2 483,5
+    MHz, 5 725 – 5 875 MHz, 24 – 24,25 GHz, 61 – 61,5 GHz, 122 – 123 GHz
+    und 244 – 246 GHz können durch Funkanlagen geringer Reichweite
+    mitgenutzt werden.
 
-    *   (weggefallen)
 
+11  Die Frequenzteilbereiche 30,3 – 30,5 MHz und 32,15 – 32,45 MHz werden
+    durch das Bundesministerium der Verteidigung verwaltet.
 
-*    *   D563B
 
-    *   Der Frequenzbereich 237,9 – 238 GHz ist auch dem
-        Erderkundungsfunkdienst über Satelliten (aktiv) und dem
-        Weltraumforschungsfunkdienst (aktiv) für den Betrieb von Radargeräten
-        zur Wolkenbeobachtung in Weltraumfunkstellen zugewiesen.
+12  Der Frequenzbereich 70 - 70,5 MHz können für Aussendungen durch den
+    Amateurfunkdienst genutzt werden. Diese Nutzungen genießen keinerlei
+    Schutz vor militärischen Funkdiensten und dürfen keine schädlichen
+    Störungen bei diesen Funkdiensten hervorrufen.
 
 
-*    *   D564A
+13  In den Frequenzbereichen 70 – 74,2 MHz, 78,7 – 84 MHz, 138 – 144 MHz,
+    272 – 273 MHz, 1 215 – 1 250 MHz, 1 260 – 1 340 MHz, 1 429 – 1 452
+    MHz, 1 492 – 1 518 MHz, 2 900 – 3 300 MHz, 4 800 – 5 000 MHz, 5 650 –
+    5 755 MHz, 7 750 – 7 850 MHz, 8 025 – 8 400 MHz, 9 500 – 9 900 MHz, 10
+    – 10,4 GHz, 13,4 – 13,75 GHz, 15,7 – 17,3 GHz, 36 – 37 GHz, 43,5 – 47
+    GHz, 81 – 84 GHz und 95 – 100 GHz werden Einzelfrequenzen für zivile
+    Zwecke genutzt.
 
-    *   Für die Nutzung von Funkanwendungen des Festen Funkdienstes und des
-        Mobilen Landfunkdienstes im Bereich von 275 bis 450 GHz ist Folgendes
-        vorgesehen:
-        (1) Die Frequenzbereiche 275 – 296 GHz, 306 – 313 GHz, 318 – 333 GHz
-        und 356 – 450 GHz werden für die Implementierung des Mobilen
-        Landfunkdienstes und des Festen Funkdienstes, in denen keine
-        besonderen Bedingungen zum Schutz der Erderkundungsfunkdienstes über
-        Satelliten (passiv) erforderlich sind, festgelegt.
-        (2) Die Frequenzbereiche 296 – 306 GHz, 313 – 318 GHz und 333 – 356
-        GHz dürfen nur durch den Festen Funkdienst und den Mobilen
-        Landfunkdienst genutzt werden, wenn bestimmte Bedingungen zum Schutz
-        von (passiven) Anwendungen des Erderkundungsfunkdienstes über
-        Satelliten eingehalten werden.
-        (3) In den Teilen des Frequenzbereichs 275 – 450 GHz, die durch den
-        Radioastronomiefunkdienst genutzt werden, können bestimmte Bedingungen
-        (z. B. Mindestabstände, Minderungstechniken oder beides) erforderlich
-        sein, um Empfangsfunkstellen des Radioastronomiefunkdienstes vor
-        Aussendungen des Festen Funkdienstes und des Mobilen Landfunkdienstes
-        zu schützen.
-        (4) Die Nutzung der oben genannten Frequenzbereiche durch den Mobilen
-        Landfunkdienst und den Festen Funkdienst schließt die Nutzung durch
-        andere Funkanwendungen im Bereich von 275 bis 450 GHz nicht aus und
-        legt keine Priorität fest.
 
+14  Frequenzen aus den Frequenzbereichen 87,5 – 108 MHz, 174 – 223 MHz und
+    470 – 694 MHz können für nichtöffentliche, ortsfeste Übertragungen
+    innerhalb eines Grundstückes mit einer Sendeleistung von maximal 50 mW
+    ERP und mit der im jeweiligen Frequenzbereich verwendeten
+    Rundfunkübertragungstechnik genutzt werden. Diese Nutzungen genießen
+    keinerlei Schutz gegenüber dem Rundfunkdienst und dürfen keine
+    schädlichen Störungen des Rundfunkdienstes verursachen.
 
-*    *   D565
 
-    *   (1) Der Frequenzbereich 275 – 3 000 GHz kann für Infrarotfunkanlagen
-        und optische Funkanlagen sowie für Versuche zur Entwicklung von
-        Funksystemen genutzt werden. Es dürfen keine Störungen beim
-        Radioastronomiefunkdienst, Erderkundungsfunkdienst über Satelliten
-        (passiv) und Weltraumforschungsfunkdienst (passiv) hervorgerufen
-        werden, wenn diese Funkdienste Frequenzbereiche nach Absatz 3 nutzen.
-        Schutz vor Störungen durch Frequenznutzungen nach Absatz 2 kann nicht
-        beansprucht werden.
-        (2) Die Frequenzbereiche 444 – 453 GHz, 510 – 546 GHz, 711 – 730 GHz,
-        909 – 926 GHz, 945 – 951 GHz und Frequenzen oberhalb von 956 GHz
-        können auch von Amateurfunkstellen genutzt werden. Amateurfunkstellen
-        können keinen Schutz vor Störungen durch Frequenznutzungen nach Absatz
-        1 beanspruchen.
-        (3) Die folgenden Frequenzbereiche sind für
-        Spektrallinienbeobachtungen für passive Funkdienste von Interesse:
-        Radioastronomiefunkdienst: 275 – 323 GHz, 327 – 371 GHz, 388 – 424
-        GHz, 426 – 442 GHz, 453 – 510 GHz, 623 – 711 GHz, 795 – 909 GHz und
-        926 – 945 GHz; Erderkundungsfunkdienst über Satelliten (passiv) und
-        Weltraumforschungsfunkdienst (passiv): 275 – 286 GHz, 296 – 306 GHz,
-        313 – 356 GHz, 361 – 365 GHz, 369 – 392 GHz, 397 – 399 GHz, 409 – 411
-        GHz, 416 – 434 GHz, 439 – 464 GHz, 477 – 502 GHz, 523 – 527 GHz, 538 –
-        581 GHz, 611 – 630 GHz, 634 – 654 GHz, 657 – 692 GHz, 713 – 854 GHz,
-        857 – 862 GHz, 866 – 882 GHz, 905 – 928 GHz, 951 – 956 GHz, 968 – 973
-        GHz und 985 – 990 GHz.
+15  Für Such- und Rettungszwecke können militärische Luftfunkstellen die
+    Frequenzen 156,3 MHz, 156,375 MHz, 156,5 MHz und 156,675 MHz des UKW-
+    Seefunkdienstes mitbenutzen.
 
 
+16  nicht genutzt
 
 
+17  Die Frequenzbereiche 380 – 390 MHz und 390 – 399,9 MHz werden durch
+    Behörden und Organisationen mit Sicherheitsaufgaben (BOS) zivil
+    mitgenutzt.
 
-**2. Nationale Nutzungsbestimmungen**
 
-*    *   1
+18  Der Frequenzbereich 460 – 470 MHz darf durch den Wetterfunkdienst über
+    Satelliten und durch den Erderkundungsfunkdienst auf sekundärer Basis
+    genutzt werden.
 
-    *   Für Geräte zur Notfallortung von Verschütteten und für Geräte zur
-        Ortung von Wertgegenständen kann der Frequenzbereich 456,9 – 457,1 kHz
-        genutzt werden.
 
+19  nicht genutzt
 
-*    *   2
 
-    *   Für Induktionsfunkanlagen können Frequenzen bis 30 000 kHz genutzt
-        werden. Die Grenzwerte der störrelevanten Parameter von
-        Induktionsfunkanlagen werden im Frequenzplan oder der erforderlichen
-        Frequenzzuteilung festgelegt. Induktionsfunkanlagen dürfen keine
-        Störungen bei anderen gegenwärtig und zukünftig betriebenen
-        Funkanlagen und Funkdiensten, denen die entsprechenden
-        Frequenzbereiche auf primärer oder sekundärer Basis zugewiesen sind,
-        verursachen. Störungen durch diese anderen Funkanlagen und Funkdienste
-        müssen von Induktionsfunkanlagen hingenommen werden.
+20  Die Frequenzbereiche 443,6 – 444,9625 MHz und 448,6 – 449,9625 MHz
+    sind zusätzlich dem festen Funkdienst auf sekundärer Basis zur
+    Verwendung für Festfunkzubringer der BOS zugewiesen.
 
 
-*    *   3
+21  Bei Nutzung des Kanals 38 (606 – 614 MHz) durch den Fernsehrundfunk
+    ist der Schutz der Radioastronomiefunkstelle Effelsberg
+    sicherzustellen.
 
-    *   In den Frequenzbereichen 9 – 14 kHz, 72 – 112 kHz, 115 – 126 kHz,
-        3 500 – 3 800 kHz, 4 063 – 4 438 kHz, 5 900 – 6 525 kHz, 7 300 – 7 350
-        kHz, 8 195 – 8 815 kHz, 9 400 – 9 900 kHz, 11 600 – 11 650 kHz, 12 050
-        – 12 100 kHz, 12 330 – 13 200 kHz, 13 570 – 13 600 kHz, 13 800 –
-        13 870 kHz, 15 600 – 15 800 kHz, 16 460 – 17 360 kHz, 17 480 – 17 550
-        kHz, 18 900 – 19 020 kHz, 22 000 – 22 720 kHz, 25 070 – 25 110 kHz,
-        26 100 – 26 175 kHz, 28 000 – 29 700 kHz, 34,35 – 36,55 MHz, 38,45 –
-        39 MHz, 137 – 138 MHz, 144 – 223 MHz, 410 – 430 MHz, 440 – 862 MHz,
-        1 525 – 1 535 MHz, 1 660,5 – 1690 MHz, 2 290 – 2 300 MHz, 3 400 –
-        3 600 MHz, 5 150 – 5 255 MHz, 5 850 – 6 525 MHz, 14 – 14,62 GHz, 15,23
-        – 15,35 GHz, 17,3 – 17,7 GHz, 23 – 23,6 GHz, 31 – 31,3 GHz und 66 – 71
-        GHz werden Einzelfrequenzen für militärische Zwecke genutzt.
 
+22  nicht genutzt
 
-*    *   4
 
-    *   Der Frequenzbereich 420 – 430 MHz ist zusätzlich dem
-        nichtnavigatorischen Ortungsfunkdienst auf sekundärer Basis
-        zugewiesen.
+23  Der Frequenzbereich 1 270 – 1 295 MHz (vorzugsweise die Frequenz 1 290
+    MHz) kann auch durch Windprofil-Messradaranlagen auf sekundärer Basis
+    genutzt werden.
 
 
-*    *   5
+24  Im Frequenzbereich 1 559 – 1 610 MHz gewährleistet der militärische
+    Bedarfsträger zivilen Nutzern den Schutz des Empfangs von Aussendungen
+    des Global Positioning System (GPS) und künftiger europäischer Systeme
+    des Navigationsfunkdienstes über Satelliten.
 
-    *   ISM-Anwendungen können Frequenzbereiche mitbenutzen, die Funkdiensten
-        im Frequenzbereich 9 kHz – 300 GHz zugewiesen sind, wenn die für diese
-        Nutzung erforderlichen Frequenzen aufgrund des gewünschten
-        physikalischen Effekts vorgegeben und nicht frei wählbar sind. Die
-        Grenzwerte der zulässigen Abstrahlung und sonstigen störrelevanten
-        Parameter für diese ISM-Anwendungen werden aus der Sicht der
-        Funkverträglichkeit in der erforderlichen Frequenzzuteilung
-        festgelegt. Die ISM-Nutzungen nach dieser Nutzungsbestimmung dürfen
-        keine Störungen bei anderen gegenwärtig und zukünftig betriebenen
-        Funkanlagen und Funkdiensten verursachen. Die Mitnutzung von
-        Frequenzen durch ISM-Anwendungen in Frequenzbereichen, die
-        sicherheitsrelevanten Funkanwendungen gewidmet sind, ist
-        ausgeschlossen.
 
+25  Die Zuweisung an den festen Funkdienst ist auf den Frequenzbereich
+    1 690 – 1 805 MHz begrenzt. Die Zuweisung ist für Frequenznutzungen
+    der BOS und des militärischen Bedarfsträgers vorgesehen.
 
-*    *   6
 
-    *   Der Betrieb einzelner Rundfunksendeanlagen der Truppen der
-        Entsendestaaten in den Frequenzbereichen 526,5 – 1 606,5 kHz, 87,5 –
-        108 MHz und 470 – 694 MHz richtet sich nach Artikel 60 Abs. (5) (a)
-        des Zusatzabkommens zum NATO-Truppenstatut, zuletzt geändert durch das
-        Gesetz zu dem Abkommen vom 18. März 1993 zur Änderung des
-        Zusatzabkommens zum NATO-Truppenstatut und zu weiteren Übereinkünften
-        (BGBl. 1994 II S. 2594).
+26  Die Frequenzbereiche 2 400 – 2 483,5 MHz, 17,1 – 17,3 GHz und 61 –
+    61,5 GHz können für Funkanlagen für breitbandige Datenübertragung
+    (WLAN) mitgenutzt werden. WLAN genießen keinen Schutz vor Störungen
+    durch in diesem Frequenzbereich primär oder sekundär zugewiesene
+    Funkdienste und dürfen diese Funkdienste nicht stören.
 
 
-*    *   7
+27  nicht genutzt
 
-    *   Für Induktionsfunkanlagen als Hörhilfen können Frequenzen aus dem
-        Frequenzbereich 3 155 – 3 400 kHz genutzt werden.
 
+28  nicht genutzt
 
-*    *   8
 
-    *   Für militärische Funkdienste können Frequenzen aus den
-        Frequenzbereichen 21 000 – 21 850 kHz, 22 000 – 22 720 kHz, 25 070 –
-        25 110 kHz, 25 550 – 26 175 kHz und 28 000 – 29 700 kHz im 25-kHz-
-        Raster unter Beachtung bevorrechtigter ziviler Funkstellen bzw.
-        Frequenzteilbereiche sowie der UKW-Grenzabkommen benutzt werden.
+29  Der Frequenzbereich 7 300 – 7 725 MHz darf von militärischen
+    Funkstellen im festen Funkdienst über Satelliten benutzt werden.
+    Bewegbare militärische Funkstellen mit Senderichtung Erde – Weltraum
+    dürfen bei Funkstellen anderer Funkdienste, denen dieser
+    Frequenzbereich zugewiesen ist, keine Störungen verursachen.
 
 
-*    *   9
+30  nicht genutzt
 
-    *   Frequenzen aus dem Frequenzbereich 26 560 – 27 410 kHz können für CB-
-        Funkanlagen mitgenutzt werden.
 
+31  Die Frequenzbereiche oberhalb von 30 MHz können von Funkanlagen
+    geringster Leistung mitgenutzt werden. Bei der Auswahl der
+    Frequenzbereiche sind die erhöhten Schutzanforderungen von
+    sicherheitsrelevanten Funkanwendungen zu gewährleisten. Die
+    Frequenzbereiche, Grenzwerte der zulässigen Strahlungsleistung und
+    sonstigen störrelevanten Parameter von Funkanlagen geringster Leistung
+    werden im Frequenzplan oder der erforderlichen Frequenzzuteilung
+    festgelegt. Funkanlagen geringster Leistung dürfen keine Störungen bei
+    anderen gegenwärtig und zukünftig betriebenen Funkanlagen und
+    Funkdiensten, denen die entsprechenden Frequenzbereiche auf primärer
+    oder sekundärer Basis zugewiesen sind, verursachen. Störungen durch
+    diese anderen Funkanlagen und Funkdienste müssen von Funkanlagen
+    geringster Leistung hingenommen werden.
 
-*    *   10
 
-    *   Die Frequenzbereiche 6 765 – 6 795 kHz, 13 553 – 13 567 kHz, 26 957 –
-        27 283 kHz, 40,66 – 40,70 MHz, 433,05 – 434,79 MHz, 2 400 – 2 483,5
-        MHz, 5 725 – 5 875 MHz, 24 – 24,25 GHz, 61 – 61,5 GHz, 122 – 123 GHz
-        und 244 – 246 GHz können durch Funkanlagen geringer Reichweite
-        mitgenutzt werden.
+32  nicht genutzt
 
 
-*    *   11
+33  Einzelfrequenzen aus den Frequenzbereichen 2 700 – 2 900 MHz und 3 400
+    – 3 600 MHz können durch drahtlose Kameras mitgenutzt werden. Diese
+    Nutzungen genießen keinerlei Schutz gegenüber Funkdiensten, denen
+    diese Frequenzbereiche zugewiesen sind, und dürfen keine schädlichen
+    Störungen bei diesen Diensten verursachen.
 
-    *   Die Frequenzteilbereiche 30,3 – 30,5 MHz und 32,15 – 32,45 MHz werden
-        durch das Bundesministerium der Verteidigung verwaltet.
 
+34  Der Frequenzbereich 21,65 – 26,65 GHz darf durch Kraftfahrzeug-
+    Kurzstreckenradare mitgenutzt werden. Die Mitnutzung ist bis zum 31.
+    Dezember 2021 befristet.
 
-*    *   12
 
-    *   nicht genutzt
+35  Die Frequenzbereiche 4 825 – 4 835 MHz und 4 950 – 4 990 MHz sind von
+    der Zuweisung an den Mobilfunkdienst ausgenommen.
 
 
-*    *   13
+36  Im Frequenzbereich 22 – 23,6 GHz dürfen im Festen Funkdienst und im
+    Mobilfunkdienst keine Systeme mit hoher Funkstellendichte betrieben
+    werden, um im Frequenzbereich 23,6 – 24 GHz die passiven Dienste zu
+    schützen.
 
-    *   In den Frequenzbereichen 70 – 74,2 MHz, 78,7 – 84 MHz, 138 – 144 MHz,
-        272 – 273 MHz, 1 215 – 1 250 MHz, 1 260 – 1 340 MHz, 1 492 – 1 518
-        MHz, 4 800 – 5 000 MHz, 5 650 – 5 755 MHz, 7 750 – 7 850 MHz, 8 025 –
-        8 400 MHz, 9 500 – 9 900 MHz, 10 – 10,4 GHz, 13,4 – 13,75 GHz, 15,7 –
-        17,3 GHz, 36 – 37 GHz, 43,5 – 47 GHz, 81 – 84 GHz und 95 – 100 GHz
-        werden Einzelfrequenzen für zivile Zwecke genutzt.
 
+36A nicht genutzt
 
-*    *   14
 
-    *   Frequenzen aus den Frequenzbereichen 87,5 – 108 MHz, 174 – 223 MHz und
-        470 – 694 MHz können für nichtöffentliche, ortsfeste Übertragungen
-        innerhalb eines Grundstückes mit einer Sendeleistung von maximal 50 mW
-        ERP und mit der im jeweiligen Frequenzbereich verwendeten
-        Rundfunkübertragungstechnik genutzt werden. Diese Nutzungen genießen
-        keinerlei Schutz gegenüber dem Rundfunkdienst und dürfen keine
-        schädlichen Störungen des Rundfunkdienstes verursachen.
+37  Eine Zuweisung an den Mobilfunkdienst im Frequenzbereich 2 500 – 2 690
+    MHz ermöglicht sowohl mobile, nomadische als auch feste Anwendungen.
+    Frequenznutzungen zwischen ortsfesten Funkstellen an beliebigen,
+    unbestimmten Punkten sind auch zugelassen.
 
 
-*    *   15
+38  Frequenzen aus den Frequenzbereichen 1 350 – 1 400 MHz, 1 452 – 1 492
+    MHz und 1 518 – 1 525 MHz können für Funkmikrofone genutzt werden.
 
-    *   Für Such- und Rettungszwecke können militärische Luftfunkstellen die
-        Frequenzen 156,3 MHz, 156,375 MHz, 156,5 MHz und 156,675 MHz des UKW-
-        Seefunkdienstes mitbenutzen.
 
+39  nicht genutzt
 
-*    *   16
 
-    *   nicht genutzt
+40  nicht genutzt
 
 
-*    *   17
+41  Der Frequenzbereich 694 – 790 MHz kann für Anwendungen der drahtlosen
+    Produktionstechnik im Zusammenhang mit Rundfunk und zur
+    professionellen drahtlosen Produktion genutzt werden. Funkstellen
+    dieser Anwendungen dürfen bei gegenwärtig oder zukünftig betriebenen
+    Funkstellen primärer Funkdienste keine schädlichen Störungen
+    verursachen und genießen keinerlei Schutz gegenüber diesen.
 
-    *   Die Frequenzbereiche 380 – 390 MHz und 390 – 399,9 MHz werden durch
-        Behörden und Organisationen mit Sicherheitsaufgaben (BOS) zivil
-        mitgenutzt.
 
 
-*    *   18
 
-    *   Der Frequenzbereich 460 – 470 MHz darf durch den Wetterfunkdienst über
-        Satelliten und durch den Erderkundungsfunkdienst auf sekundärer Basis
-        genutzt werden.
-
-
-*    *   19
-
-    *   nicht genutzt
-
-
-*    *   20
-
-    *   Die Frequenzbereiche 443,6 – 444,9625 MHz und 448,6 – 449,9625 MHz
-        sind zusätzlich dem festen Funkdienst auf sekundärer Basis zur
-        Verwendung für Festfunkzubringer der BOS zugewiesen.
-
-
-*    *   21
-
-    *   Bei Nutzung des Kanals 38 (606 – 614 MHz) durch den Fernsehrundfunk
-        ist der Schutz der Radioastronomiefunkstelle Effelsberg
-        sicherzustellen.
-
-
-*    *   22
-
-    *   nicht genutzt
-
-
-*    *   23
-
-    *   Der Frequenzbereich 1 270 – 1 295 MHz (vorzugsweise die Frequenz 1 290
-        MHz) kann auch durch Windprofil-Messradaranlagen auf sekundärer Basis
-        genutzt werden.
-
-
-*    *   24
-
-    *   Im Frequenzbereich 1 559 – 1 610 MHz gewährleistet der militärische
-        Bedarfsträger zivilen Nutzern den Schutz des Empfangs von Aussendungen
-        des Global Positioning System (GPS) und künftiger europäischer Systeme
-        des Navigationsfunkdienstes über Satelliten.
-
-
-*    *   25
-
-    *   Die Zuweisung an den festen Funkdienst ist auf den Frequenzbereich
-        1 690 – 1 805 MHz begrenzt. Die Zuweisung ist für Frequenznutzungen
-        der BOS und des militärischen Bedarfsträgers vorgesehen.
-
-
-*    *   26
-
-    *   Die Frequenzbereiche 2 400 – 2 483,5 MHz, 17,1 – 17,3 GHz und 61 –
-        61,5 GHz können für Funkanlagen für breitbandige Datenübertragung
-        (WLANs) mitgenutzt werden. WLANs genießen keinen Schutz vor Störungen
-        durch in diesem Frequenzbereich primär oder sekundär zugewiesene
-        Funkdienste und dürfen diese Funkdienste nicht stören.
-
-
-*    *   27
-
-    *   nicht genutzt
-
-
-*    *   28
-
-    *   nicht genutzt
-
-
-*    *   29
-
-    *   Der Frequenzbereich 7 300 – 7 725 MHz darf vom festen Funkdienst über
-        Satelliten (Richtung Weltraum – Erde) für bewegbare militärische
-        Erdfunkstellen benutzt werden. Diese Funkstellen dürfen bei
-        Funkstellen anderer Funkdienste, denen dieser Frequenzbereich
-        zugewiesen ist, keine Störungen verursachen.
-
-
-*    *   30
-
-    *   nicht genutzt
-
-
-*    *   31
-
-    *   Die Frequenzbereiche oberhalb von 30 MHz können von Funkanlagen
-        geringster Leistung mitgenutzt werden. Bei der Auswahl der
-        Frequenzbereiche sind die erhöhten Schutzanforderungen von
-        sicherheitsrelevanten Funkanwendungen zu gewährleisten. Die
-        Frequenzbereiche, Grenzwerte der zulässigen Strahlungsleistung und
-        sonstigen störrelevanten Parameter von Funkanlagen geringster Leistung
-        werden im Frequenzplan oder der erforderlichen Frequenzzuteilung
-        festgelegt. Funkanlagen geringster Leistung dürfen keine Störungen bei
-        anderen gegenwärtig und zukünftig betriebenen Funkanlagen und
-        Funkdiensten, denen die entsprechenden Frequenzbereiche auf primärer
-        oder sekundärer Basis zugewiesen sind, verursachen. Störungen durch
-        diese anderen Funkanlagen und Funkdienste müssen von Funkanlagen
-        geringster Leistung hingenommen werden.
-
-
-*    *   32
-
-    *   nicht genutzt
-
-
-*    *   33
-
-    *   Einzelfrequenzen aus den Frequenzbereichen 2 700 – 2 900 MHz und 3 400
-        – 3 600 MHz können durch drahtlose Kameras mitgenutzt werden. Diese
-        Nutzungen genießen keinerlei Schutz gegenüber Funkdiensten, denen
-        diese Frequenzbereiche zugewiesen sind, und dürfen keine schädlichen
-        Störungen bei diesen Diensten verursachen.
-
-
-*    *   34
-
-    *   Der Frequenzbereich 21,65 – 26,65 GHz darf durch Kraftfahrzeug-
-        Kurzstreckenradare mitgenutzt werden. Die Mitnutzung ist bis zum 31.
-        Dezember 2021 befristet.
-
-
-*    *   35
-
-    *   Die Frequenzbereiche 4 825 – 4 835 MHz und 4 950 – 4 990 MHz sind von
-        der Zuweisung an den Mobilfunkdienst ausgenommen.
-
-
-*    *   36
-
-    *   Im Frequenzbereich 22 – 23,6 GHz dürfen im Festen Funkdienst und im
-        Mobilfunkdienst keine Systeme mit hoher Funkstellendichte betrieben
-        werden, um im Frequenzbereich 23,6 – 24 GHz die passiven Dienste zu
-        schützen.
-
-
-*    *   36A
-
-    *   Der Frequenzbereich 694 – 790 MHz ist im Benehmen mit den Ländern so
-        bald wie möglich für die mobile breitbandige Internetversorgung zu
-        nutzen. Der Mobilfunkdienst im Frequenzbereich 694 – 790 MHz darf
-        keine Störungen des Rundfunkdienstes verursachen.
-
-
-*    *   37
-
-    *   Eine Zuweisung an den Mobilfunkdienst im Frequenzbereich 2 500 – 2 690
-        MHz ermöglicht sowohl mobile, nomadische als auch feste Anwendungen.
-        Frequenznutzungen zwischen ortsfesten Funkstellen an beliebigen,
-        unbestimmten Punkten sind auch zugelassen.
-
-
-*    *   38
-
-    *   Frequenzen aus den Frequenzbereichen 1 350 – 1 400 MHz, 1 452 – 1 492
-        MHz und 1 518 – 1 525 MHz können für Funkmikrofone genutzt werden.
-
-
-*    *   39
-
-    *   nicht genutzt
-
-
-*    *   40
-
-    *   nicht genutzt
-
-
-*    *   41
-
-    *   Der Frequenzbereich 694 – 790 MHz kann für Anwendungen der drahtlosen
-        Produktionstechnik im Zusammenhang mit Rundfunk und zur
-        professionellen drahtlosen Produktion genutzt werden. Funkstellen
-        dieser Anwendungen dürfen bei gegenwärtig oder zukünftig betriebenen
-        Funkstellen primärer Funkdienste keine schädlichen Störungen
-        verursachen und genießen keinerlei Schutz gegenüber diesen.
-
-
-
-
-    Nutzungsbestimmungen, die Festlegungen des Artikels 5 der
-    Vollzugsordnung für den Funkdienst (VO Funk) enthalten, ist der
-    Buchstabe „D“ vorangestellt.
-[^f780695_02_BJNR332600013BJNE000804119]: 
