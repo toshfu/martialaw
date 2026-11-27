@@ -19,10 +19,7 @@ Neugefasst durch
 :   Bek. v. 16.4.1987 I 1218;
 
 Zuletzt geändert durch
-:   Art. 1 V v. 20.3.2024 I Nr. 99
-
-Änderung durch
-:   Art. 1 G v. 22.7.2026 I Nr. 225 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+:   Art. 1 G v. 22.7.2026 I Nr. 225
 
 
 ## I. - Der ärztliche Beruf
