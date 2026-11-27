@@ -19,6 +19,9 @@ Fundstelle
 Zuletzt geändert durch
 :   Art. 3 Abs. 2 V v. 6.7.2021 I 2514
 
+Änderung durch
+:   Art. 6 V v. 19.11.2026 I Nr. 352 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+
 
 ## § 1 Begriffsbestimmung
 
@@ -176,15 +179,7 @@ der Prüfungen sind der Behörde auf deren Verlangen vorzulegen.
 
 ## § 7 Berichte
 
-(1) Betreiber von EMAS-Anlagen können der zuständigen Behörde anstelle
-einer Emissionserklärung gemäß der Verordnung über
-Emissionserklärungen eine vom Umweltgutachter validierte
-Umwelterklärung vorlegen, die den Anforderungen des § 27 Abs. 1 des
-Bundes-Immissionsschutzgesetzes sowie der Verordnung über
-Emissionserklärungen genügt. In der Umwelterklärung ist zu erklären,
-dass die Voraussetzungen nach Satz 1 eingehalten sind.
-
-(2) Der Betreiber einer EMAS-Anlage hat
+Der Betreiber einer EMAS-Anlage hat
 
 1.  eine Durchschrift des Berichts nach § 12 Abs. 6 der Verordnung zur
     Emissionsbegrenzung von leichtflüchtigen halogenierten organischen
