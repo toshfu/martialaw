@@ -16,7 +16,7 @@ Fundstelle
 :   BGBl I: 2010, 1643, 1644
 
 Zuletzt geändert durch
-:   Art. 1 V v. 17.12.2025 I Nr. 337; 2026 I Nr. 44
+:   Art. 1 V v. 19.11.2026 I Nr. 351
 
 [^F774705_01_BJNR164400010]:     Diese Verordnung dient der Umsetzung folgender Richtlinien:
     –                                    Richtlinie 98/24/EG des Rates vom
@@ -2716,11 +2716,6 @@ Chemikaliengesetzes handelt, wer vorsätzlich oder fahrlässig
     vollständig oder nicht rechtzeitig erstattet,
 
 
-3c. entgegen § 11a Absatz 4a Satz 1 in Verbindung mit Anhang I Nummer 3.5
-    Absatz 2a eine Genehmigung nicht, nicht richtig, nicht vollständig
-    oder nicht rechtzeitig beantragt,
-
-
 4.  entgegen § 15c Absatz 2 Satz 1 oder Satz 3, § 15d Absatz 3 Satz 1, §
     15g Absatz 3 Satz 3 oder § 18 Absatz 1 eine Anzeige nicht, nicht
     richtig, nicht vollständig oder nicht rechtzeitig erstattet oder
@@ -2833,12 +2828,16 @@ Chemikaliengesetzes handelt, wer vorsätzlich oder fahrlässig
     Verfügung stellt,
 
 
-17f. entgegen § 11a Absatz 5 Satz 1 Nummer 1 erster Halbsatz nicht
+17f. ohne Genehmigung nach § 11a Absatz 4a Satz 1 Abbrucharbeiten
+    durchführt,
+
+
+17g. entgegen § 11a Absatz 5 Satz 1 Nummer 1 erster Halbsatz nicht
     sicherstellt, dass eine dort genannte Aufgabe durch eine dort genannte
     Person erfolgt,
 
 
-17g. entgegen § 11a Absatz 5 Satz 1 Nummer 2 erster Halbsatz nicht
+17h. entgegen § 11a Absatz 5 Satz 1 Nummer 2 erster Halbsatz nicht
     sicherstellt, dass eine Tätigkeit durch eine dort genannte Person
     beaufsichtigt wird
 
@@ -3013,7 +3012,7 @@ Erkenntnisse zu berücksichtigen.
 
 (2) Für eine Verwendung von Biozid-Produkten nach § 15c Absatz 1 oder
 nach § 15d, die bis zum 30. September 2021 ohne Sachkunde ausgeübt
-werden konnte, ist die Sachkunde spätestens bis zum 28. Juli 2027
+werden konnte, ist die Sachkunde spätestens bis zum 28. Juli 2030
 nachzuweisen.
 
 (3) § 10 Absatz 6 findet ab dem 1. Januar 2024 Anwendung, frühestens
@@ -3047,11 +3046,15 @@ zum 28. Juli 2027 nachzuweisen.
 
 (8) Zulassungen, die nach Anhang I Nummer 2.4.2 in der am 1. Januar
 2022 geltenden Fassung erteilt wurden, gelten fort bis zum 5. Dezember
-2028\. Betriebe, die mit dem 5. Dezember 2024 erstmals einer Zulassung
-nach § 11a Absatz 3 bedürfen, haben diese spätestens bis zum 5.
-Dezember 2025 zu beantragen. Die zulassungsrelevanten Anforderungen
-der nach § 20 Absatz 4 bekannt gegebenen Regeln und Erkenntnisse sind
-bereits während der Übergangsfrist zu berücksichtigen.
+2028\. Dies gilt auch für unbefristete Zulassungen für Abbruch- und
+Sanierungsarbeiten bei Gegenwart von Asbest in schwach gebundener
+Form, die bis zum 31. Dezember 2021 auf Grundlage der
+Gefahrstoffverordnung erteilt wurden. Betriebe, die mit dem 5.
+Dezember 2024 erstmals einer Zulassung nach § 11a Absatz 3 bedürfen,
+haben diese spätestens bis zum 5. Dezember 2025 zu beantragen. Die
+zulassungsrelevanten Anforderungen der nach § 20 Absatz 4 bekannt
+gegebenen Regeln und Erkenntnisse sind bereits während der
+Übergangsfrist zu berücksichtigen.
 
 (9) Bei Abbrucharbeiten mit Asbest im Bereich niedrigen und mittleren
 Risikos ist eine Genehmigung nach § 11a Absatz 4a bis zum Ablauf des
