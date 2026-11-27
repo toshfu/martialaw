@@ -17,7 +17,7 @@ Fundstelle
 :   BGBl I: 1976, 1616
 
 Zuletzt geändert durch
-:   Art. 8 G v. 11.10.2002 I 3970; 2003, 1957
+:   Art. 8 G v. 11.10.2002 I 3970; 2003 I 1957
 
 
 ## Eingangsformel
