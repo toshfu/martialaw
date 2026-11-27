@@ -770,9 +770,9 @@ Schießstätten ist darüber hinaus ohne Schießerlaubnis nur zulässig
 3.  mit Schusswaffen, aus denen nur Kartuschenmunition verschossen werden
     kann,
 
+    a)  durch Mitwirkende an Theateraufführungen und diesen gleich zu
+        achtenden Vorführungen,
 
-a)  durch Mitwirkende an Theateraufführungen und diesen gleich zu
-    achtenden Vorführungen,
 
     b)  zum Vertreiben von Vögeln in landwirtschaftlichen Betrieben,
 
