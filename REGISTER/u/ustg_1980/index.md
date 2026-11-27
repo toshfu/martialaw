@@ -1338,7 +1338,7 @@ Von den unter § 1 Abs. 1 Nr. 1 fallenden Umsätzen sind steuerfrei:
     Reisende. Die Voraussetzungen der Steuerbefreiung müssen vom
     Unternehmer nachgewiesen sein. Das Bundesministerium der Finanzen kann
     mit Zustimmung des Bundesrates durch Rechtsverordnung bestimmen, wie
-    der Unternehmer den Nachweis zu führen hat,
+    der Unternehmer den Nachweis zu führen hat;
 
 
 6.
@@ -1405,7 +1405,7 @@ Von den unter § 1 Abs. 1 Nr. 1 fallenden Umsätzen sind steuerfrei:
         Begleitpersonals oder für die Versorgung ihrer Kasinos oder Kantinen
         bestimmt sind und die Streitkräfte an einer Verteidigungsanstrengung
         teilnehmen, die zur Durchführung einer Tätigkeit der Union im Rahmen
-        der Gemeinsamen Sicherheits-und Verteidigungspolitik unternommen wird
+        der Gemeinsamen Sicherheits- und Verteidigungspolitik unternommen wird
         und
 
 
