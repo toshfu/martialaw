@@ -1002,8 +1002,6 @@ Verbindung mit Absatz 2, so können Verpflichtete beantragen, dass ihre
 jeweilige energetische Menge auf den Mindestanteil des folgenden
 Verpflichtungsjahrs angerechnet wird.
 
-(5) (weggefallen)
-
 
 ### § 15 Nachweis der Einhaltung der Regelungen zu indirekten Landnutzungsänderungen
 
