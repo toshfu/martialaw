@@ -21,6 +21,9 @@ Neugefasst durch
 Zuletzt geändert durch
 :   Art. 7 G v. 13.10.2026 I Nr. 304
 
+Änderung durch
+:   Art. 5 V v. 19.11.2026 I Nr. 352 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+
 
 ## Erster Teil - Allgemeine Vorschriften
 
@@ -129,7 +132,9 @@ geplante Vorhaben unterrichtet, soll diese ihn im Hinblick auf die
 Antragstellung beraten und mit ihm den zeitlichen Ablauf des
 Genehmigungsverfahrens sowie sonstige für die Durchführung dieses
 Verfahrens erhebliche Fragen erörtern. Sie kann andere Behörden
-hinzuziehen, soweit dies für Zwecke des Satzes 1 erforderlich ist. Die
+hinzuziehen, soweit dies für Zwecke des Satzes 1 erforderlich ist. Für
+die hinzugezogenen Behörden ist die Teilnahme verpflichtend, wenn die
+Genehmigungsbehörde dies festlegt und schriftlich mitteilt. Die
 Erörterung soll insbesondere der Klärung dienen,
 
 1.  welche Antragsunterlagen bei Antragstellung vorgelegt werden müssen,
@@ -344,8 +349,9 @@ bei UVP-pflichtigen Anlagen erstreckt sich die Kurzbeschreibung auch
 auf die allgemein verständliche, nichttechnische Zusammenfassung des
 UVP-Berichts nach § 4e Absatz 1 Satz 1 Nummer 7. Er hat ferner ein
 Verzeichnis der dem Antrag beigefügten Unterlagen vorzulegen, in dem
-die Unterlagen, die Geschäfts- oder Betriebsgeheimnisse enthalten,
-besonders gekennzeichnet sind.
+die Unterlagen, die schutzbedürftige Informationen nach § 10 Absatz 2
+des Bundes-Immissionsschutzgesetzes enthalten, besonders
+gekennzeichnet sind.
 
 (4) Bedarf das Vorhaben der Zulassung durch mehrere Behörden und ist
 auf Grund des § 31 Absatz 1 und 2 Satz 1 und 2 des Gesetzes über die
@@ -358,7 +364,7 @@ auch der federführenden Behörde zuzuleiten.
 
 #### § 4a Angaben zur Anlage und zum Anlagenbetrieb
 
-(1) Die Unterlagen müssen die für die Entscheidung nach § 20 oder § 21
+(1) Die Unterlagen müssen die für die Entscheidung nach § 20 und § 21
 erforderlichen Angaben enthalten über
 
 1.  die Anlagenteile, Verfahrensschritte und Nebeneinrichtungen, auf die
@@ -366,7 +372,8 @@ erforderlichen Angaben enthalten über
     über genehmigungsbedürftige Anlagen erstreckt,
 
 
-2.  den Bedarf an Grund und Boden und den Zustand des Anlagengrundstückes,
+2.  den Bedarf an Grund und Boden und an Wasser sowie den Zustand des
+    Anlagengrundstückes,
 
 
 3.  das vorgesehene Verfahren oder die vorgesehenen Verfahrenstypen
@@ -447,6 +454,14 @@ müssen die Unterlagen auch enthalten:
 
 
 
+(2a) Bei Mehrzweck-, Vielstoffanlagen oder modularen Anlagen sind die
+in Absatz 1 geforderten Angaben anhand von Angaben zu Betriebsweisen,
+Stoffbeschreibungen, modularen Prozesseinheiten oder
+Verschaltungsmöglichkeiten der modularen Prozesseinheiten jeweils so
+zu erbringen, dass die für eine Entscheidung nach § 20 und § 21
+erforderlichen Angaben enthalten sind. Eine Darstellung aller
+möglichen Varianten ist nicht notwendig.
+
 (3) Für Anlagen, auf die die Verordnung über die Verbrennung und die
 Mitverbrennung von Abfällen anzuwenden ist, müssen die Unterlagen über
 Absatz 1 hinaus Angaben enthalten über
@@ -516,6 +531,50 @@ freigesetzt werden oder wenn mit der Änderung erstmals relevante
 gefährliche Stoffe verwendet, erzeugt oder freigesetzt werden; ein
 bereits vorhandener Bericht über den Ausgangszustand ist zu ergänzen.
 § 25 Absatz 2 bleibt unberührt.
+
+(5) Bei Beantragung einer Ausnahme nach § 12a Absatz 1 des Bundes-
+Immissionsschutzgesetzes und im Fall des § 12a Absatz 5 des Bundes-
+Immissionsschutzgesetzes müssen die Unterlagen zusätzlich zu den
+Angaben nach Absatz 1 auch folgende Angaben enthalten:
+
+1.  eine Bewertung der gesamten Emissionsbandbreite, in der analysiert
+    wird, ob die Werte am strengsten Ende der Emissionsbandbreite erreicht
+    werden können, und
+
+
+2.  eine Darstellung der bestmöglichen Gesamtleistung der Anlage bei
+    Anwendung der in den BVT-Schlussfolgerungen beschriebenen besten
+    verfügbaren Techniken, wobei mögliche medienübergreifende Auswirkungen
+    zu berücksichtigen sind.
+
+
+
+
+(6) Im Fall des § 12a Absatz 4 des Bundes-Immissionsschutzgesetzes
+müssen die Unterlagen zusätzlich zu den Angaben nach Absatz 1 auch
+folgende Angaben enthalten:
+
+1.  einen Vergleich der Emissionsbegrenzung, die in Bezug auf Werte,
+    Zeiträume oder Referenzbedingungen von den in einer Rechtsverordnung
+    nach § 7a Absatz 2 des Bundes-Immissionsschutzgesetzes festgelegten
+    Emissionsgrenzwerten oder von den in einer Verwaltungsvorschrift nach
+    § 48 Absatz 1a des Bundes-Immissionsschutzgesetzes festgelegten
+    Emissionswerten abweichen, mit Prozess- und Abgasreinigungstechniken,
+    die dem in der Rechtsverordnung oder Verwaltungsvorschrift
+    festgelegten Stand der Technik entsprechen, und
+
+
+2.  einen Nachweis, dass durch die Festlegung von Emissionsbegrenzungen,
+    die in Bezug auf Werte, Zeiträume oder Referenzbedingungen von den in
+    einer Rechtsverordnung nach § 7a Absatz 2 des Bundes-
+    Immissionsschutzgesetzes festgelegten Emissionsgrenzwerten oder von
+    den in einer Verwaltungsvorschrift nach § 48 Absatz 1a des Bundes-
+    Immissionsschutzgesetzes festgelegten Emissionswerten abweichen, keine
+    höheren Emissionsmassenströme auftreten und sich die
+    Immissionssituation nicht verschlechtert.
+
+
+
 
 
 #### § 4b Angaben zu den Schutzmaßnahmen
@@ -893,20 +952,16 @@ Bestimmungen des Bundes und der Länder über den Zugang zu
 Umweltinformationen zugänglich zu machen. Betrifft das Vorhaben eine
 UVP-pflichtige Anlage, so ist auch der vom Antragsteller zur
 Durchführung einer Umweltverträglichkeitsprüfung zusätzlich beigefügte
-UVP-Bericht nach § 4e auszulegen; ferner sind der Antrag und die
-Unterlagen auch in den Gemeinden auszulegen, in denen sich das
-Vorhaben voraussichtlich auswirkt. Soweit eine Auslegung der
-Unterlagen nach § 4b Absatz 1 und 2 zu einer Störung im Sinne des § 4b
-Absatz 3 führen kann, ist an Stelle dieser Unterlagen die Darstellung
-nach § 4b Absatz 3 auszulegen. In den Antrag und die Unterlagen nach
-den Sätzen 1, 2 und 4 sowie in die Darstellung nach § 4b Absatz 3 ist
-während der Dienststunden Einsicht zu gewähren. Bei UVP-pflichtigen
-Vorhaben hat der Träger des Vorhabens den UVP-Bericht sowie die das
-Vorhaben betreffenden entscheidungserheblichen Berichte und
-Empfehlungen, die der Genehmigungsbehörde zum Zeitpunkt des Beginns
-des Beteiligungsverfahrens vorgelegen haben, auch elektronisch
-vorzulegen. § 8 Absatz 1 Satz 3 gilt bei UVP-pflichtigen Vorhaben für
-diese Unterlagen entsprechend.
+UVP-Bericht nach § 4e auszulegen. Soweit eine Auslegung der Unterlagen
+nach § 4b Absatz 1 und 2 zu einer Störung im Sinne des § 4b Absatz 3
+führen kann, ist an Stelle dieser Unterlagen die Darstellung nach § 4b
+Absatz 3 auszulegen. Bei UVP-pflichtigen Vorhaben hat der Träger des
+Vorhabens den UVP-Bericht sowie die das Vorhaben betreffenden
+entscheidungserheblichen Berichte und Empfehlungen, die der
+Genehmigungsbehörde zum Zeitpunkt des Beginns des
+Beteiligungsverfahrens vorgelegen haben, auch elektronisch vorzulegen.
+§ 8 Absatz 1 Satz 3 gilt bei UVP-pflichtigen Vorhaben für diese
+Unterlagen entsprechend.
 
 (2) Auf Anforderung eines Dritten ist diesem eine elektronische
 Fassung der Kurzbeschreibung nach § 4 Absatz 3 Satz 1 zu überlassen.
@@ -967,12 +1022,12 @@ Immissionsschutzgesetzes die Vorschriften der Abschnitte 1 und 3 des
 Teils 5 des Gesetzes über die Umweltverträglichkeitsprüfung sinngemäß.
 
 (3) Rechtsvorschriften zur Geheimhaltung, insbesondere gemäß § 30 des
-Verwaltungsverfahrensgesetzes sowie zum Schutz von Geschäfts- oder
-Betriebsgeheimnissen gemäß § 10 Absatz 2 des Bundes-
-Immissionsschutzgesetzes sowie gemäß § 10 Absatz 3 bleiben unberührt;
-entgegenstehende Rechte Dritter sind zu beachten. Ebenfalls unberührt
-bleiben die Vorschriften zur Datenübermittlung an Stellen im Ausland
-sowie an über- und zwischenstaatliche Stellen.
+Verwaltungsverfahrensgesetzes, sowie zum Schutz von Informationen
+gemäß § 10 Absatz 2 des Bundes-Immissionsschutzgesetzes sowie gemäß §
+10 Absatz 3 bleiben unberührt; entgegenstehende Rechte Dritter sind zu
+beachten. Ebenfalls unberührt bleiben die Vorschriften zur
+Datenübermittlung an Stellen im Ausland sowie an über- und
+zwischenstaatliche Stellen.
 
 (4) Die Genehmigungsbehörde übermittelt den beteiligten Behörden des
 anderen Staates die Bezeichnung des für die betreffende Anlage
@@ -986,13 +1041,12 @@ den Bestimmungen über den Zugang zu Umweltinformationen zugänglich.
 #### § 12 Einwendungen
 
 (1) Einwendungen können bei der Genehmigungsbehörde erhoben werden.
-Bei UVP-pflichtigen Vorhaben gilt eine Einwendungsfrist von einem
-Monat nach Ablauf der Auslegungsfrist. Nach Ablauf der
-Einwendungsfrist entscheidet die Genehmigungsbehörde unter
-Berücksichtigung von § 14, ob im Genehmigungsverfahren ein
-Erörterungstermin nach § 10 Absatz 6 des Bundes-
-Immissionsschutzgesetzes durchgeführt wird. Das gilt auch für UVP-
-pflichtige Anlagen. Die Entscheidung ist öffentlich bekannt zu machen.
+Nach Ablauf der Einwendungsfrist entscheidet die Genehmigungsbehörde
+auf Antrag des Antragstellers unter Berücksichtigung von § 14, ob im
+Genehmigungsverfahren ein Erörterungstermin nach § 10 Absatz 6 des
+Bundes-Immissionsschutzgesetzes durchgeführt wird. Das gilt auch für
+UVP-pflichtige Anlagen. Die Entscheidung ist öffentlich bekannt zu
+machen.
 
 (2) Die Einwendungen sind dem Antragsteller bekanntzugeben. Den nach §
 11 beteiligten Behörden sind die Einwendungen bekanntzugeben, die
@@ -1266,8 +1320,8 @@ Immissionsschutzgesetzes gilt entsprechend.
 
 3a. die Festlegung der erforderlichen Emissionsbegrenzungen einschließlich
     der Begründung für die Festlegung weniger strenger
-    Emissionsbegrenzungen nach § 7 Absatz 1b Satz 1 Nummer 2, § 12 Absatz
-    1b oder § 48 Absatz 1b Satz 1 Nummer 2 des Bundes-
+    Emissionsbegrenzungen und weniger strenger Umweltleistungsbegrenzungen
+    nach § 12a Absatz 2 Satz 1 Nummer 1 und 2, Absatz 3 des Bundes-
     Immissionsschutzgesetzes,
 
 
@@ -1304,10 +1358,10 @@ Angaben enthalten:
 
     c)  eine Erläuterung, wie die begründete Bewertung nach § 20 Absatz 1b,
         insbesondere die Angaben des UVP-Berichts nach § 4e, die behördlichen
-        Stellungnahmen nach den §§ 11 und 11a sowie die Äußerungen der
-        Öffentlichkeit nach den §§ 11a und 12, in der Entscheidung
-        berücksichtigt wurden oder wie ihnen anderweitig Rechnung getragen
-        wurde.
+        Stellungnahmen nach den §§ 11 und 11a sowie die Äußerungen der von dem
+        Vorhaben betroffenen Öffentlichkeit nach den §§ 11a und 12, in der
+        Entscheidung berücksichtigt wurden oder wie ihnen anderweitig Rechnung
+        getragen wurde.
 
 
 
@@ -1335,11 +1389,16 @@ Richtlinie folgende Angaben enthalten:
         Bewertungsverfahren zur Überwachung der Emissionen,
 
 
-    b)  die Vorgabe, dass in den Fällen, in denen ein Wert außerhalb der in
-        den BVT-Schlussfolgerungen genannten Emissionsbandbreiten festgelegt
-        wurde, die Ergebnisse der Emissionsüberwachung für die gleichen
-        Zeiträume und Referenzbedingungen verfügbar sein müssen wie sie für
-        die Emissionsbandbreiten der BVT-Schlussfolgerungen gelten,
+    b)  die Vorgabe, dass in den Fällen, in denen Werte, Zeiträume oder
+        Referenzbedingungen gemäß § 12a Absatz 4 des Bundes-
+        Immissionsschutzgesetzes abweichend von den in einer Rechtsverordnung
+        nach § 7a Absatz 2 des Bundes-Immissionsschutzgesetzes festgelegten
+        Emissionsgrenzwerten oder von den in einer Verwaltungsvorschrift nach
+        § 48 Absatz 1a des Bundes-Immissionsschutzgesetzes festgelegten
+        Emissionswerten festgelegt wurden, die Zusammenfassung der Ergebnisse
+        der Emissionsüberwachung einen Vergleich mit den in der
+        Rechtsverordnung genannten Emissionsgrenzwerten oder in der
+        Verwaltungsvorschrift genannten Emissionswerten ermöglicht,
 
 
 
@@ -1375,8 +1434,8 @@ Richtlinie folgende Angaben enthalten:
 
 
 In den Fällen von Nummer 3 Buchstabe c sind die Zeiträume für die
-Überwachung so festzulegen, dass sie mindestens alle fünf Jahre für
-das Grundwasser und mindestens alle zehn Jahre für den Boden betragen,
+Überwachung so festzulegen, dass sie mindestens alle vier Jahre für
+das Grundwasser und mindestens alle neun Jahre für den Boden betragen,
 es sei denn, diese Überwachung erfolgt anhand einer systematischen
 Beurteilung des Verschmutzungsrisikos.
 
