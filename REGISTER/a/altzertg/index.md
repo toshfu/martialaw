@@ -91,98 +91,99 @@ eine Vereinbarung in deutscher Sprache geschlossen wird,
         5 gilt entsprechend;
 
 
-    5.  die einen Erwerb weiterer Geschäftsanteile an einer eingetragenen
-        Genossenschaft nur zulässt, wenn der Vertragspartner im Zeitpunkt des
-        Abschlusses des Altersvorsorgevertrags sowie in den neun Monaten davor
-        eine Genossenschaftswohnung des Anbieters durchgehend selbst genutzt
-        hat und bei Erwerb weiterer Geschäftsanteile an einer eingetragenen
-        Genossenschaft vorsieht, dass
-
-        a)  im Fall der Aufgabe der Selbstnutzung der Genossenschaftswohnung, des
-            Ausschlusses, des Ausscheidens des Mitglieds oder der Auflösung der
-            Genossenschaft die Möglichkeit eingeräumt wird, dass mindestens die
-            eingezahlten Altersvorsorgebeiträge und die gutgeschriebenen Erträge
-            auf einen vom Vertragspartner zu bestimmenden Altersvorsorgevertrag
-            übertragen werden, und
-
-
-        b)  die auf die weiteren Geschäftsanteile entfallenden Erträge nicht
-            ausgezahlt, sondern für den Erwerb weiterer Geschäftsanteile verwendet
-            werden;
 
 
 
+5.  die einen Erwerb weiterer Geschäftsanteile an einer eingetragenen
+    Genossenschaft nur zulässt, wenn der Vertragspartner im Zeitpunkt des
+    Abschlusses des Altersvorsorgevertrags sowie in den neun Monaten davor
+    eine Genossenschaftswohnung des Anbieters durchgehend selbst genutzt
+    hat und bei Erwerb weiterer Geschäftsanteile an einer eingetragenen
+    Genossenschaft vorsieht, dass
+
+    a)  im Fall der Aufgabe der Selbstnutzung der Genossenschaftswohnung, des
+        Ausschlusses, des Ausscheidens des Mitglieds oder der Auflösung der
+        Genossenschaft die Möglichkeit eingeräumt wird, dass mindestens die
+        eingezahlten Altersvorsorgebeiträge und die gutgeschriebenen Erträge
+        auf einen vom Vertragspartner zu bestimmenden Altersvorsorgevertrag
+        übertragen werden, und
 
 
-    6. und 7. (weggefallen)
-
-
-    8.  die vorsieht, dass die angesetzten Abschluss- und Vertriebskosten
-        gleichmäßig mindestens auf die ersten fünf Vertragsjahre verteilt
-        werden, soweit sie nicht als Prozentsatz von den
-        Altersvorsorgebeiträgen abgezogen werden;
-
-
-    9.  (weggefallen)
-
-
-    10. die dem Vertragspartner bis zum Beginn der Auszahlungsphase einen
-        Anspruch gewährt,
-
-        a)  den Vertrag ruhen zu lassen,
-
-
-        b)  den Vertrag mit einer Frist von drei Monaten zum Ende eines
-            Kalendervierteljahres oder zum Beginn der Auszahlungsphase zu
-            kündigen, um das gebildete Kapital auf einen anderen auf seinen Namen
-            lautenden Altersvorsorgevertrag mit einer Vertragsgestaltung nach
-            diesem Absatz desselben oder eines anderen Anbieters übertragen zu
-            lassen, oder
-
-
-        c)  mit einer Frist von drei Monaten zum Ende eines Kalendervierteljahres
-            eine Auszahlung des gebildeten Kapitals für eine Verwendung im Sinne
-            des § 92a des Einkommensteuergesetzes zu verlangen;
+    b)  die auf die weiteren Geschäftsanteile entfallenden Erträge nicht
+        ausgezahlt, sondern für den Erwerb weiterer Geschäftsanteile verwendet
+        werden;
 
 
 
-        soweit es sich um den Erwerb weiterer Geschäftsanteile an einer
-        Genossenschaft handelt, gilt der erste Halbsatz mit der Maßgabe, dass
-        die weiteren Geschäftsanteile mit einer Frist von drei Monaten zum
-        Ende des Geschäftsjahres gekündigt werden können und die Auszahlung
-        des auf die weiteren Geschäftsanteile entfallenden Geschäftsguthabens
-        binnen sechs Monaten nach Wirksamwerden der Kündigung verlangt werden
-        kann;
 
 
-    11. die im Fall der Verminderung des monatlichen Nutzungsentgelts für eine
-        vom Vertragspartner selbst genutzte Genossenschaftswohnung dem
-        Vertragspartner bei Aufgabe der Selbstnutzung der
-        Genossenschaftswohnung in der Auszahlungsphase einen Anspruch gewährt,
-        den Vertrag mit einer Frist von nicht mehr als drei Monaten zum Ende
-        des Geschäftsjahres zu kündigen, um spätestens binnen sechs Monaten
-        nach Wirksamwerden der Kündigung das noch nicht verbrauchte Kapital
-        auf einen anderen auf seinen Namen lautenden Altersvorsorgevertrag
-        desselben oder eines anderen Anbieters übertragen zu lassen.
+6. und 7. (weggefallen)
 
 
+8.  die vorsieht, dass die angesetzten Abschluss- und Vertriebskosten
+    gleichmäßig mindestens auf die ersten fünf Vertragsjahre verteilt
+    werden, soweit sie nicht als Prozentsatz von den
+    Altersvorsorgebeiträgen abgezogen werden;
 
-    Ein Altersvorsorgevertrag im Sinne dieses Gesetzes kann zwischen dem
-    Anbieter und dem Vertragspartner auch auf Grundlage einer
-    rahmenvertraglichen Vereinbarung mit einer Vereinigung geschlossen
-    werden, wenn der begünstigte Personenkreis die Voraussetzungen des §
-    10a des Einkommensteuergesetzes erfüllt. Bei einer Übertragung des
-    nach Satz 1 Nummer 10 Buchstabe b gekündigten Kapitals ist es
-    unzulässig, dass der Anbieter des bisherigen Altersvorsorgevertrags
-    dem Vertragspartner Kosten in Höhe von mehr als 150 Euro in Rechnung
-    stellt. Bei der Berechnung der Abschluss- und Vertriebskosten sind vom
-    Anbieter des neuen Altersvorsorgevertrags maximal 50 Prozent des
-    übertragenen, im Zeitpunkt der Übertragung nach § 10a oder Abschnitt
-    XI des Einkommensteuergesetzes geförderten Kapitals zu
-    berücksichtigen.
+
+9.  (weggefallen)
+
+
+10. die dem Vertragspartner bis zum Beginn der Auszahlungsphase einen
+    Anspruch gewährt,
+
+    a)  den Vertrag ruhen zu lassen,
+
+
+    b)  den Vertrag mit einer Frist von drei Monaten zum Ende eines
+        Kalendervierteljahres oder zum Beginn der Auszahlungsphase zu
+        kündigen, um das gebildete Kapital auf einen anderen auf seinen Namen
+        lautenden Altersvorsorgevertrag mit einer Vertragsgestaltung nach
+        diesem Absatz desselben oder eines anderen Anbieters übertragen zu
+        lassen, oder
+
+
+    c)  mit einer Frist von drei Monaten zum Ende eines Kalendervierteljahres
+        eine Auszahlung des gebildeten Kapitals für eine Verwendung im Sinne
+        des § 92a des Einkommensteuergesetzes zu verlangen;
 
 
 
+    soweit es sich um den Erwerb weiterer Geschäftsanteile an einer
+    Genossenschaft handelt, gilt der erste Halbsatz mit der Maßgabe, dass
+    die weiteren Geschäftsanteile mit einer Frist von drei Monaten zum
+    Ende des Geschäftsjahres gekündigt werden können und die Auszahlung
+    des auf die weiteren Geschäftsanteile entfallenden Geschäftsguthabens
+    binnen sechs Monaten nach Wirksamwerden der Kündigung verlangt werden
+    kann;
+
+
+11. die im Fall der Verminderung des monatlichen Nutzungsentgelts für eine
+    vom Vertragspartner selbst genutzte Genossenschaftswohnung dem
+    Vertragspartner bei Aufgabe der Selbstnutzung der
+    Genossenschaftswohnung in der Auszahlungsphase einen Anspruch gewährt,
+    den Vertrag mit einer Frist von nicht mehr als drei Monaten zum Ende
+    des Geschäftsjahres zu kündigen, um spätestens binnen sechs Monaten
+    nach Wirksamwerden der Kündigung das noch nicht verbrauchte Kapital
+    auf einen anderen auf seinen Namen lautenden Altersvorsorgevertrag
+    desselben oder eines anderen Anbieters übertragen zu lassen.
+
+
+
+
+Ein Altersvorsorgevertrag im Sinne dieses Gesetzes kann zwischen dem
+Anbieter und dem Vertragspartner auch auf Grundlage einer
+rahmenvertraglichen Vereinbarung mit einer Vereinigung geschlossen
+werden, wenn der begünstigte Personenkreis die Voraussetzungen des §
+10a des Einkommensteuergesetzes erfüllt. Bei einer Übertragung des
+nach Satz 1 Nummer 10 Buchstabe b gekündigten Kapitals ist es
+unzulässig, dass der Anbieter des bisherigen Altersvorsorgevertrags
+dem Vertragspartner Kosten in Höhe von mehr als 150 Euro in Rechnung
+stellt. Bei der Berechnung der Abschluss- und Vertriebskosten sind vom
+Anbieter des neuen Altersvorsorgevertrags maximal 50 Prozent des
+übertragenen, im Zeitpunkt der Übertragung nach § 10a oder Abschnitt
+XI des Einkommensteuergesetzes geförderten Kapitals zu
+berücksichtigen.
 
 (1a) Als Altersvorsorgevertrag gilt auch ein Vertrag,
 
