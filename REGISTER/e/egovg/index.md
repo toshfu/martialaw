@@ -13,11 +13,12 @@ Ausfertigungsdatum
 :   2013-07-25
 
 Fundstelle
-:   BGBl I: 2013, 2749
+:   BGBl I: 2013, 2749; 2015, 678
 
 Zuletzt geändert durch
 :   Art. 11 G v. 2.12.2025 I Nr. 301
 
+Stand: § 2 Abs. 2 ist gem. Bek. v. 21.4.2015 I 678 mWv 24.3.2016 in Kraft getreten.
 
 ## § 1 Geltungsbereich
 
